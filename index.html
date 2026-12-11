@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>how-to-do</title>
+  <meta name="description" content="Plain how-tos for your phone, computer, and apps. One step at a time.">
+  <meta name="theme-color" content="#eef4fb">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css?v=6">
+  <script>!function(){try{var e=localStorage.getItem("theme-preference")||"system",t="dark"===e||"light"!==e&&matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",t?"dark":"light");var m=document.querySelector('meta[name="theme-color"]');m&&m.setAttribute("content",t?"#0c1830":"#eef4fb")}catch(e){document.documentElement.setAttribute("data-theme","light")}}()</script>
+</head>
+<body>
+  <header class="header site-header">
+    <a class="logo" href="#/">how-to-do</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+      </svg>
+    </button>
+    <nav id="site-nav" class="nav site-nav" aria-label="Main">
+      <a href="#/" data-nav="/">Home</a>
+      <a href="#/guides" data-nav="/guides">Guides</a>
+      <a href="#/topics" data-nav="/topics">Topics</a>
+      <a href="#/rss" data-nav="/rss">RSS</a>
+    </nav>
+    <div class="header-actions">
+      <form class="nav-search" role="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" name="q" placeholder="Try “screenshot” or “AirPods”" autocomplete="off" aria-label="Search guides" aria-controls="search-drop">
+        <div class="nav-search-dropdown" id="search-drop" hidden></div>
+      </form>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <nav>
+      <a href="#/about">About</a>
+      <a href="#/contact">Contact us</a>
+      <a href="#/privacy">Privacy policy</a>
+      <a href="#/terms">Terms &amp; conditions</a>
+    </nav>
+    <div class="themes" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-label="Light theme">Light</button>
+      <button type="button" data-theme="system" aria-label="Follow system theme">System</button>
+      <button type="button" data-theme="dark" aria-label="Dark theme">Dark</button>
+    </div>
+  </footer>
+
+  <div class="toast-wrap" id="toasts" aria-live="polite"></div>
+  <script>
+    (function () {
+      function themeInit() {
+        const pref = localStorage.getItem("theme-preference") || "system";
+        const dark = pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", dark ? "#0c1830" : "#eef4fb");
+        document.querySelectorAll(".themes button").forEach((b) => {
+          b.setAttribute("aria-pressed", b.dataset.theme === pref ? "true" : "false");
+        });
+      }
+      themeInit();
+      matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themeInit);
+      document.querySelectorAll(".themes button").forEach((b) => {
+        b.addEventListener("click", () => {
+          localStorage.setItem("theme-preference", b.dataset.theme);
+          themeInit();
+        });
+      });
+    })();
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/more.js"></script>
+  <script src="js/app.js?v=5"></script>
+</body>
+</html>
