@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../css/site.css?v=4">
+<script>!function(){try{var e=localStorage.getItem("theme-preference")||"system",t="dark"===e||"light"!==e&&matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",t?"dark":"light");var m=document.querySelector('meta[name="theme-color"]');m&&m.setAttribute("content",t?"#0c1830":"#eef4fb")}catch(e){document.documentElement.setAttribute("data-theme","dark")}}()</script>
+</head>
+<body data-kind="legal">
+<header class="header">
+      <a class="logo" href="../index.html">WS</a>
+      <a class="rating" href="index.html" title="Local feedback">★ 8.4</a>
+      <nav class="nav"><a href="../index.html" data-i18n="colors" class="">Colors</a><a href="../hacker-screen/index.html" data-i18n="pranks" class="">Pranks</a><a href="../fake-windows-10-update-screen/index.html" data-i18n="updates" class="">Fake updates</a><a href="../dvd-screensaver/index.html" data-i18n="savers" class="">Screensavers</a></nav>
+      <div class="header-actions">
+        <button class="share-btn" id="share-btn" type="button" data-i18n="share">Share</button>
+        <span class="share-status" id="share-status" hidden data-i18n="copied">Copied</span>
+        <div class="lang"><button class="lang-btn" id="lang-btn" type="button">English</button><div class="lang-menu"><button type="button" data-lang="en">English</button><button type="button" data-lang="de">Deutsch</button><button type="button" data-lang="fr">Français</button><button type="button" data-lang="es">Español</button><button type="button" data-lang="uk">Українська</button><button type="button" data-lang="pl">Polski</button><button type="button" data-lang="it">Italiano</button><button type="button" data-lang="tr">Türkçe</button><button type="button" data-lang="pt">Português</button><button type="button" data-lang="sv">Svenska</button><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="ms">Malay</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="vi">Tiếng Việt</button></div></div>
+      </div>
+    </header>
+<main class="legal"><h1>Contact</h1>
+      <form class="card" id="contact-form">
+        <label class="field">Name<input class="wide" name="name" required></label>
+        <label class="field">Note<textarea class="wide" name="note" rows="5" required></textarea></label>
+        <button class="solid" type="submit">Save on this device</button>
+        <p class="small" id="contact-note" hidden>Saved in this browser. Nothing was emailed.</p>
+      </form>
+      <script>
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var data = new FormData(e.target);
+          localStorage.setItem("ws-contact", JSON.stringify({name: data.get("name"), note: data.get("note"), at: Date.now()}));
+          document.getElementById("contact-note").hidden = false;
+        });
+      </script>
+    </main>
+<footer class="footer">
+      <nav>
+        <a href="../calcs/combination-sum-calculator/index.html">Combination Sum Calculator</a>
+        <a href="../calcs/money-weight-calculator/index.html">Money Weight Calculator</a>
+        <a href="../privacy-policy/index.html" data-i18n="privacy">Privacy policy</a>
+        <a href="../terms-and-conditions/index.html" data-i18n="terms">Terms &amp; conditions</a>
+        <a href="index.html" data-i18n="contact">Contact us</a>
+      </nav>
+      <div class="themes" role="group" aria-label="Theme">
+        <button type="button" data-theme="light" aria-label="Light theme">Light</button>
+        <button type="button" data-theme="system" aria-label="Follow system theme">System</button>
+        <button type="button" data-theme="dark" aria-label="Dark theme">Dark</button>
+      </div>
+    </footer>
+    <dialog id="popup-warning"><h2>Please allow pop-ups</h2><p>The browser blocked the extra window. Allow pop-ups for this site, then try Open on all screens again.</p><button class="solid" type="button">OK, got it</button></dialog>
+<script src="../js/shell.js?v=4"></script>
+</body>
+</html>
