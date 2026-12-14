@@ -1,11 +1,5 @@
 (function () {
   const { categories, series, guides } = window.SITE;
-  const app = document.getElementById("app");
-  const searchInput = document.querySelector(".nav-search input");
-  const searchDrop = document.getElementById("search-drop");
-  const header = document.querySelector(".site-header");
-  const navToggle = document.querySelector(".nav-toggle");
-
   const catBy = Object.fromEntries(categories.map((c) => [c.slug, c]));
   const seriesBy = Object.fromEntries(series.map((s) => [s.slug, s]));
   const guideBy = Object.fromEntries(guides.map((g) => [g.slug, g]));
@@ -30,13 +24,13 @@
     return `<div class="pills"><span class="pill ${a}">${esc(catName(g.category))}</span><span class="pill ${b}">${esc(g.level)} · ${esc(time)}</span></div>`;
   }
 
-  function cover(g, inner) {
-    return `<div class="cover tone-${g.tone}"><img src="assets/img/${g.slug}.jpg" alt="">${inner || ""}</div>`;
+  function cover(g, inner, priority = false) {
+    return `<div class="cover tone-${g.tone}"><img src="/assets/img/${g.slug}.jpg" alt="" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>${inner || ""}</div>`;
   }
 
-  function guideHref(slug) { return `#/guide/${slug}`; }
-  function catHref(slug) { return `#/category/${slug}`; }
-  function seriesHref(slug) { return `#/series/${slug}`; }
+  function guideHref(slug) { return `/guide/${slug}/`; }
+  function catHref(slug) { return `/category/${slug}/`; }
+  function seriesHref(slug) { return `/series/${slug}/`; }
 
   function featuredCard(g) {
     return `<a class="card-link featured" href="${guideHref(g.slug)}">
@@ -82,7 +76,7 @@
     const n = inCat(c.slug).length;
     const sample = inCat(c.slug)[0];
     return `<a class="card-link topic-card" href="${catHref(c.slug)}">
-      <div class="cover"><img src="assets/img/${sample.slug}.jpg" alt=""></div>
+      <div class="cover"><img src="/assets/img/${sample.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="shade"></div>
       <div class="overlay-copy">
         <div class="topic-name">${esc(c.name)}</div>
@@ -130,7 +124,7 @@
 
   function tileCard(g) {
     return `<div class="tile"><a href="${guideHref(g.slug)}">
-      <div class="tile-shot"><img src="assets/img/${g.slug}.jpg" alt=""></div>
+      <div class="tile-shot"><img src="/assets/img/${g.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
       <div>${esc(g.title)}</div>
     </a></div>`;
   }
@@ -166,7 +160,7 @@
           ${categories.map((c) => `<a href="${catHref(c.slug)}"><span class="chip-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}"></span>${esc(c.name)}</a>`).join("")}
         </aside>
         <a class="preview-card" href="${guideHref(feature.slug)}">
-          ${cover(feature)}
+          ${cover(feature, "", true)}
           <div class="shade"></div>
           <div class="overlay-copy">
             ${pills(feature, true)}
@@ -231,7 +225,7 @@
     if (!c) return missing();
     const list = inCat(slug);
     return `
-      <nav class="crumbs"><a href="#/">Home</a><span>/</span><a href="#/topics">Topics</a><span>/</span><span>${esc(c.name)}</span></nav>
+      <nav class="crumbs"><a href="/">Home</a><span>/</span><a href="/topics/">Topics</a><span>/</span><span>${esc(c.name)}</span></nav>
       <p class="kicker">Topic</p>
       <h1 class="page-title">${esc(c.name)}</h1>
       <p class="lede">${esc(c.blurb)}</p>
@@ -243,7 +237,7 @@
     if (!s) return missing();
     const list = inSeries(slug);
     return `
-      <nav class="crumbs"><a href="#/">Home</a><span>/</span><a href="#/topics">Topics</a><span>/</span><span>${esc(s.name)}</span></nav>
+      <nav class="crumbs"><a href="/">Home</a><span>/</span><a href="/topics/">Topics</a><span>/</span><span>${esc(s.name)}</span></nav>
       <p class="kicker">${esc(catName(s.category))}</p>
       <h1 class="page-title">${esc(s.name)}</h1>
       <p class="lede">${esc(s.blurb)}</p>
@@ -259,7 +253,7 @@
       <article class="article">
         <div>
           <nav class="crumbs" aria-label="Breadcrumb">
-            <a href="#/">Home</a><span>/</span>
+            <a href="/">Home</a><span>/</span>
             <a href="${catHref(g.category)}">${esc(catName(g.category))}</a>
             ${g.series ? `<span>/</span><a href="${seriesHref(g.series)}">${esc(seriesName(g.series))}</a>` : ""}
           </nav>
@@ -267,7 +261,7 @@
           <h1>${esc(g.title)}</h1>
           <p class="lede">${esc(g.dek)}</p>
           <p class="meta">${fmtDate(g.date)} · ${g.stepsCount} steps</p>
-          <figure class="guide-hero"><img src="assets/img/${g.slug}.jpg" alt=""></figure>
+          <figure class="guide-hero"><img src="/assets/img/${g.slug}.jpg" alt="" fetchpriority="high"></figure>
           <p class="outcome">${esc(g.outcome)}</p>
           <div class="prose"><p>${esc(g.intro)}</p></div>
           ${g.steps.map((step, i) => `<section class="step"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${esc(step.p)}</p></div></section>`).join("")}
@@ -337,7 +331,7 @@
 
   function rssPage() {
     const items = guides.slice(0, 6);
-    const xml = items.map((g) => `  <item>\n    <title>${g.title}</title>\n    <link>#/guide/${g.slug}</link>\n    <category>${catName(g.category)}</category>\n  </item>`).join("\n");
+    const xml = items.map((g) => `  <item>\n    <title>${g.title}</title>\n    <link>https://how-to-do.one/guide/${g.slug}/</link>\n    <category>${catName(g.category)}</category>\n  </item>`).join("\n");
     return staticPage("RSS widget", "Drop the latest guides on another page", `
       <p class="lede">A small list of the newest guides. Copy the markup into a sidebar, or use the preview as-is.</p>
       <div class="widget-preview">
@@ -347,7 +341,7 @@
   }
 
   function missing() {
-    return staticPage("That page is not on the desk", "404", `<p class="lede">The guide or topic in the address bar is not in this copy. Head back to the library.</p><p style="margin-top:16px"><a class="btn" href="#/guides" style="display:inline-grid;place-items:center;padding:0 16px">Browse guides</a></p>`);
+    return staticPage("That page is not on the desk", "404", `<p class="lede">The guide or topic in the address bar is not in this copy. Head back to the library.</p><p style="margin-top:16px"><a class="btn" href="/guides/" style="display:inline-grid;place-items:center;padding:0 16px">Browse guides</a></p>`);
   }
 
   const routes = {
@@ -371,22 +365,11 @@
     "/rss": "RSS Widget · how-to-do"
   };
 
-  function parse() {
-    const raw = (location.hash || "#/").replace(/^#/, "");
-    const [pathPart, queryPart] = raw.split("?");
-    const bits = pathPart.split("/").filter(Boolean);
-    const params = new URLSearchParams(queryPart || "");
-    return { bits, params, path: "/" + (bits[0] || "") };
-  }
-
-  function render() {
-    const { bits, params } = parse();
+  function page(path, params = new URLSearchParams()) {
+    const bits = path.split("/").filter(Boolean);
     const key = bits[0] || "";
     let html = "";
     let title = "how-to-do · The Guide";
-    header.classList.remove("open");
-    navToggle.setAttribute("aria-expanded", "false");
-    searchDrop.hidden = true;
 
     if (!key) {
       html = home();
@@ -414,9 +397,44 @@
       title = "Not found · how-to-do";
     }
 
-    app.innerHTML = html;
-    document.title = title;
-    window.scrollTo(0, 0);
+    const descriptions = {
+      guides: "Browse practical step-by-step guides for your phone, computer, and apps.",
+      topics: "Find how-to guides by topic, from iPhone and Windows to apps and accounts."
+    };
+    const description = (key === "guide" && guideBy[bits[1]]?.dek)
+      || (key === "category" && catBy[bits[1]]?.blurb)
+      || (key === "series" && `Browse ${seriesName(bits[1])} guides on how-to-do.`)
+      || descriptions[key] || "Plain how-tos for your phone, computer, and apps. One step at a time.";
+    return { html, title, description };
+  }
+
+  if (typeof document === "undefined") {
+    window.renderPage = page;
+    return;
+  }
+
+  const app = document.getElementById("app");
+  const searchInput = document.querySelector(".nav-search input");
+  const searchDrop = document.getElementById("search-drop");
+  const header = document.querySelector(".site-header");
+  const navToggle = document.querySelector(".nav-toggle");
+
+  function init() {
+    if (location.hash.startsWith("#/")) {
+      const legacy = new URL(location.hash.slice(1), location.origin);
+      if (legacy.origin === location.origin) {
+        legacy.pathname = legacy.pathname.replace(/\/?$/, "/");
+        location.replace(legacy.href);
+        return;
+      }
+    }
+
+    const key = location.pathname.split("/")[1];
+    if (key === "guides" && location.search) {
+      const params = new URLSearchParams(location.search);
+      app.innerHTML = page(location.pathname, params).html;
+      searchInput.value = params.get("q") || "";
+    }
     document.querySelectorAll(".site-nav a").forEach((a) => {
       const nav = a.getAttribute("data-nav");
       const active = nav === "/" ? !key
@@ -465,7 +483,7 @@
     }
     searchDrop.hidden = false;
     searchDrop.innerHTML = hits.length
-      ? hits.map((g) => `<a href="${guideHref(g.slug)}"><small>${esc(catName(g.category))}</small>${esc(g.title)}</a>`).join("") + `<a href="#/guides?q=${encodeURIComponent(q.trim())}">See all results</a>`
+      ? hits.map((g) => `<a href="${guideHref(g.slug)}"><small>${esc(catName(g.category))}</small>${esc(g.title)}</a>`).join("") + `<a href="/guides/?q=${encodeURIComponent(q.trim())}">See all results</a>`
       : `<p>No guides for “${esc(q.trim())}”.</p>`;
   }
 
@@ -480,7 +498,7 @@
     e.preventDefault();
     const q = searchInput.value.trim();
     searchDrop.hidden = true;
-    if (q) location.hash = `#/guides?q=${encodeURIComponent(q)}`;
+    if (q) location.assign(`/guides/?q=${encodeURIComponent(q)}`);
   });
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".nav-search")) searchDrop.hidden = true;
@@ -489,15 +507,13 @@
     const chip = e.target.closest("[data-chip]");
     if (chip) {
       const slug = chip.getAttribute("data-chip");
-      const params = parse().params;
+      const params = new URLSearchParams(location.search);
       const next = new URLSearchParams();
       if (params.get("q")) next.set("q", params.get("q"));
       if (slug) next.set("cat", slug);
       const qs = next.toString();
-      location.hash = qs ? `#/guides?${qs}` : "#/guides";
+      location.assign(qs ? `/guides/?${qs}` : "/guides/");
     }
-    const form = e.target.closest("form");
-    if (e.type === "submit") return;
   });
   app.addEventListener("submit", (e) => {
     const form = e.target;
@@ -516,7 +532,6 @@
     if (e.key === "Escape") searchDrop.hidden = true;
   });
 
-  window.addEventListener("hashchange", render);
-  if (!location.hash) location.hash = "#/";
-  render();
+  window.addEventListener("hashchange", init);
+  init();
 })();
