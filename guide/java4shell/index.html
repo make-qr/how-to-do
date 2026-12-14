@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Check and Patch Java4Shell (CVE-2026-114938) · how-to-do</title>
+  <meta name="description" content="Find the Java runtime your app really uses, then install the fixed release from the vendor.">
+  <link rel="canonical" href="https://how-to-do.one/guide/java4shell/">
+  <meta name="theme-color" content="#eef4fb">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/site.css?v=6">
+  <script>!function(){try{var e=localStorage.getItem("theme-preference")||"system",t="dark"===e||"light"!==e&&matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",t?"dark":"light");var m=document.querySelector('meta[name="theme-color"]');m&&m.setAttribute("content",t?"#0c1830":"#eef4fb")}catch(e){document.documentElement.setAttribute("data-theme","light")}}()</script>
+</head>
+<body>
+  <header class="header site-header">
+    <a class="logo" href="/">how-to-do</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+      </svg>
+    </button>
+    <nav id="site-nav" class="nav site-nav" aria-label="Main">
+      <a href="/" data-nav="/">Home</a>
+      <a href="/guides/" data-nav="/guides">Guides</a>
+      <a href="/topics/" data-nav="/topics">Topics</a>
+      <a href="/rss/" data-nav="/rss">RSS</a>
+    </nav>
+    <div class="header-actions">
+      <form class="nav-search" role="search" action="/guides/">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" name="q" placeholder="Try “screenshot” or “AirPods”" autocomplete="off" aria-label="Search guides" aria-controls="search-drop">
+        <div class="nav-search-dropdown" id="search-drop" hidden></div>
+      </form>
+    </div>
+  </header>
+
+  <main id="app">
+      <article class="article">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a><span>/</span>
+            <a href="/category/internet-files/">Internet &amp; Files</a>
+            <span>/</span><a href="/series/tech-troubleshooting/">Tech Troubleshooting Basics</a>
+          </nav>
+          <div class="pills"><span class="pill solid">Internet &amp; Files</span><span class="pill ghost">Hard · 12 min</span></div>
+          <h1>How to Check and Patch Java4Shell (CVE-2026-114938)</h1>
+          <p class="lede">Find the Java runtime your app really uses, then install the fixed release from the vendor.</p>
+          <p class="meta">Sep 18, 2026 · 4 steps</p>
+          <figure class="guide-hero"><img src="/assets/img/java4shell.jpg" alt="" fetchpriority="high"></figure>
+          <p class="outcome">The app reports a Java version the vendor lists as fixed, after a restart.</p>
+          <div class="prose"><p>This is a patch check, not a breakdown of the bug. You only need to know whether Java is installed, which build it is, and whether the vendor has a newer build for CVE-2026-114938.</p></div>
+          <section class="step"><h2><span class="step-no">1</span>See if Java is on the machine</h2><div class="prose"><p>Open a terminal and run java -version. Also check the app&#39;s own settings or install folder. A PC can have one Java for the terminal and another bundled inside a server.</p></div></section><section class="step"><h2><span class="step-no">2</span>Read the vendor advisory</h2><div class="prose"><p>Open the advisory for CVE-2026-114938 from the Java vendor or the app maker. Note the release they say is fixed. Ignore posts that offer a demo of the bug.</p></div></section><section class="step"><h2><span class="step-no">3</span>Install that release</h2><div class="prose"><p>Download the update from the vendor site that matches your app. Replace the runtime the app is configured to use. A second, unused Java install does not patch the one that is running.</p></div></section><section class="step"><h2><span class="step-no">4</span>Restart and read the version again</h2><div class="prose"><p>Restart the app or service. Run java -version, or the app&#39;s version page, and confirm the string matches the fixed release. If it does not, the old runtime is still first on PATH.</p></div></section>
+          <div class="callout"><strong>Good to know. </strong>If you do not run Java at all, there is nothing to patch. The version after a restart is the check that counts.</div>
+          <section class="faq">
+            <p class="section-sub">Questions we get asked</p>
+            <h2>From the desk, not a textbook.</h2>
+            <div class="faq-item"><button type="button">A scanner only printed the CVE name. <span>+</span></button><p>That is a hint to look, not a finished update. Confirm the running version against the advisory.</p></div><div class="faq-item"><button type="button">Should I turn Java off instead? <span>+</span></button><p>If nothing you use needs it, uninstalling the unused runtime is fine. If an app needs Java, update it rather than deleting it.</p></div>
+          </section>
+          <section class="block"><div class="section-label">Keep going</div><div class="page-grid" style="margin-top:12px"><a class="card-link guide-card" href="/guide/ruby2shell/">
+      <div class="cover tone-3"><img src="/assets/img/ruby2shell.jpg" alt="" loading="lazy" decoding="async"><div class="pills"><span class="pill solid">Internet &amp; Files</span><span class="pill ghost">Hard · 12 min · 4 steps</span></div></div>
+      <div class="card-body"><h3 class="card-title">How to Check and Patch Ruby2Shell (CVE-2026-132825)</h3></div>
+    </a><a class="card-link guide-card" href="/guide/nginx2root/">
+      <div class="cover tone-4"><img src="/assets/img/nginx2root.jpg" alt="" loading="lazy" decoding="async"><div class="pills"><span class="pill solid">Internet &amp; Files</span><span class="pill ghost">Hard · 15 min · 4 steps</span></div></div>
+      <div class="card-body"><h3 class="card-title">How to Check and Patch NGINX2Root (CVE-2026-123007)</h3></div>
+    </a><a class="card-link guide-card" href="/guide/windows-update/">
+      <div class="cover tone-1"><img src="/assets/img/windows-update.jpg" alt="" loading="lazy" decoding="async"><div class="pills"><span class="pill solid">Windows &amp; PC</span><span class="pill ghost">Medium · 12 min · 5 steps</span></div></div>
+      <div class="card-body"><h3 class="card-title">How to Fix a Windows Update Error</h3></div>
+    </a></div></section>
+          <section class="newsletter" aria-label="Newsletter">
+      <div class="newsletter-card">
+        <div class="newsletter-inner">
+          <div>
+            <p class="newsletter-pre">Get the next one</p>
+            <h2>New guides, straight to your inbox.</h2>
+            <p class="newsletter-desc">Subscribe and get new tech guides by email. Read the ones you need and skip the rest.</p>
+          </div>
+          <form class="newsletter-form" data-newsletter>
+            <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
+            <button type="submit">Subscribe for free</button>
+            <span class="fine">Free to join. This demo stays on your device.</span>
+          </form>
+        </div>
+      </div>
+    </section>
+        </div>
+        <aside class="side-box">
+          <p class="section-label">In this series</p>
+          <h3>Tech Troubleshooting Basics</h3>
+          <p class="series-desc">The first fixes worth trying before you reinstall anything.</p>
+          <ol><li><a href="/guide/java4shell/">How to Check and Patch Java4Shell (CVE-2026-114938)</a></li><li><a href="/guide/ruby2shell/">How to Check and Patch Ruby2Shell (CVE-2026-132825)</a></li><li><a href="/guide/nginx2root/">How to Check and Patch NGINX2Root (CVE-2026-123007)</a></li><li><a href="/guide/windows-update/">How to Fix a Windows Update Error</a></li><li><a href="/guide/debloat-windows/">How to Debloat Windows 11</a></li><li><a href="/guide/reset-network-iphone/">How to Reset Network Settings on iPhone</a></li><li><a href="/guide/force-quit-mac/">How to Force Quit on a Mac</a></li><li><a href="/guide/clear-cache-iphone/">How to Clear Cache on iPhone</a></li><li><a href="/guide/fix-gps/">How to Fix GPS on iPhone</a></li><li><a href="/guide/motherboard/">How to Check Your Motherboard Model</a></li><li><a href="/guide/slow-dns/">How to Fix a Slow DNS Lookup</a></li><li><a href="/guide/slow-boot-mac/">How to Fix a Slow Mac Startup</a></li><li><a href="/guide/unresponsive-touch/">How to Fix a Phone Screen That Will Not Respond</a></li><li><a href="/guide/overheating/">How to Fix a Laptop That Overheats</a></li></ol>
+        </aside>
+      </article></main>
+
+  <footer class="footer">
+    <nav>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact us</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/terms/">Terms &amp; conditions</a>
+    </nav>
+    <div class="themes" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-label="Light theme">Light</button>
+      <button type="button" data-theme="system" aria-label="Follow system theme">System</button>
+      <button type="button" data-theme="dark" aria-label="Dark theme">Dark</button>
+    </div>
+  </footer>
+
+  <div class="toast-wrap" id="toasts" aria-live="polite"></div>
+  <script>
+    (function () {
+      function themeInit() {
+        const pref = localStorage.getItem("theme-preference") || "system";
+        const dark = pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", dark ? "#0c1830" : "#eef4fb");
+        document.querySelectorAll(".themes button").forEach((b) => {
+          b.setAttribute("aria-pressed", b.dataset.theme === pref ? "true" : "false");
+        });
+      }
+      themeInit();
+      matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themeInit);
+      document.querySelectorAll(".themes button").forEach((b) => {
+        b.addEventListener("click", () => {
+          localStorage.setItem("theme-preference", b.dataset.theme);
+          themeInit();
+        });
+      });
+    })();
+  </script>
+  <script defer src="/js/data.js"></script>
+  <script defer src="/js/more.js"></script>
+  <script defer src="/js/app.js?v=6"></script>
+</body>
+</html>
