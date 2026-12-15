@@ -25,7 +25,7 @@
   }
 
   function cover(g, inner, priority = false) {
-    return `<div class="cover tone-${g.tone}"><img src="/assets/img/${g.slug}.jpg" alt="" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>${inner || ""}</div>`;
+    return `<div class="cover tone-${g.tone}"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>${inner || ""}</div>`;
   }
 
   function guideHref(slug) { return `/guide/${slug}/`; }
@@ -76,7 +76,7 @@
     const n = inCat(c.slug).length;
     const sample = inCat(c.slug)[0];
     return `<a class="card-link topic-card" href="${catHref(c.slug)}">
-      <div class="cover"><img src="/assets/img/${sample.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="cover"><img src="/assets/img/${sample.image || sample.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="shade"></div>
       <div class="overlay-copy">
         <div class="topic-name">${esc(c.name)}</div>
@@ -124,7 +124,7 @@
 
   function tileCard(g) {
     return `<div class="tile"><a href="${guideHref(g.slug)}">
-      <div class="tile-shot"><img src="/assets/img/${g.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="tile-shot"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
       <div>${esc(g.title)}</div>
     </a></div>`;
   }
@@ -261,7 +261,7 @@
           <h1>${esc(g.title)}</h1>
           <p class="lede">${esc(g.dek)}</p>
           <p class="meta">${fmtDate(g.date)} · ${g.stepsCount} steps</p>
-          <figure class="guide-hero"><img src="/assets/img/${g.slug}.jpg" alt="" fetchpriority="high"></figure>
+          <figure class="guide-hero"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" fetchpriority="high"></figure>
           <p class="outcome">${esc(g.outcome)}</p>
           <div class="prose"><p>${esc(g.intro)}</p></div>
           ${g.steps.map((step, i) => `<section class="step"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${esc(step.p)}</p></div></section>`).join("")}
@@ -271,6 +271,7 @@
             <h2>From the desk, not a textbook.</h2>
             ${g.faqs.map((f) => `<div class="faq-item"><button type="button">${esc(f.q)} <span>+</span></button><p>${esc(f.a)}</p></div>`).join("")}
           </section>
+          ${g.sources?.length ? `<section class="block prose"><h2>Sources</h2><ul>${g.sources.map(({ label, url }) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></section>` : ""}
           ${related.length ? `<section class="block"><div class="section-label">Keep going</div><div class="page-grid" style="margin-top:12px">${related.map(guideCard).join("")}</div></section>` : ""}
           ${newsletter()}
         </div>

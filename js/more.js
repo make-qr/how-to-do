@@ -797,6 +797,171 @@
     ]
   });
 
+  add({
+    "slug": "record-screen-windows-11",
+    "title": "How to Screen Record on Windows 11",
+    "dek": "Record part of your screen with Snipping Tool, or capture one app with Xbox Game Bar.",
+    "category": "windows-pc",
+    "series": "screenshot-mastery",
+    "image": "screenshot-windows",
+    "mark": "Record",
+    "outcome": "You’ll have a video you can replay and share.",
+    "intro": "Use Snipping Tool to record a rectangle on your desktop, including areas where you switch between apps. Use Xbox Game Bar for a clip of one game or app.",
+    "tip": "Record a few seconds first and play it back before recording anything lengthy. Close notifications and move private information outside the capture area.",
+    "minutes": 5,
+    "level": "Easy",
+    "date": "2026-12-15",
+    "tone": 1,
+    "steps": [
+      {
+        "h": "Open the recording overlay",
+        "p": "Press Windows + Shift + R. You can also open Snipping Tool from Start, switch to Record, and choose New."
+      },
+      {
+        "h": "Select what to capture",
+        "p": "Drag a rectangle around the area you want to record. Check that it includes the menus or dialogs you’ll use, then choose Start."
+      },
+      {
+        "h": "Stop and review the video",
+        "p": "Choose Stop in the recording bar. Play the clip in Snipping Tool to check the framing and sound, then use Save as to choose a folder you can find again."
+      },
+      {
+        "h": "Use Game Bar for one app",
+        "p": "Open the game or app you want to capture. Press Windows + Alt + R to start and press it again to stop. Windows saves the MP4 in Videos → Captures."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why can’t Game Bar record my desktop or File Explorer?",
+        "a": "Game Bar is designed to capture a game or app. Use Snipping Tool to select the part of the desktop you need."
+      },
+      {
+        "q": "What if Snipping Tool has no Record button?",
+        "a": "On Windows 11, check Microsoft Store → Library for a Snipping Tool update, then try opening the app again."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft · Snipping Tool",
+        "url": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots"
+      },
+      {
+        "label": "Microsoft · Xbox Game Bar recording",
+        "url": "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar"
+      }
+    ]
+  });
+
+  add({
+    "slug": "full-page-screenshot-iphone",
+    "title": "How to Take a Full-Page Screenshot on iPhone",
+    "dek": "Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.",
+    "category": "iphone-ipad",
+    "series": "screenshot-mastery",
+    "image": "screen-record-iphone",
+    "mark": "Capture",
+    "outcome": "A copy of the page you can read or share without reopening Safari.",
+    "intro": "A normal screenshot captures the visible screen. Safari’s Full Page option can include content below the fold, which is useful for long articles and instructions.",
+    "tip": "To share only one part of a long page, crop it before saving. Check that the preview includes everything you intended to send.",
+    "minutes": 5,
+    "level": "Easy",
+    "date": "2026-12-15",
+    "tone": 2,
+    "steps": [
+      {
+        "h": "Open the page in Safari",
+        "p": "Wait for the text and images you need to load. Close any pop-up that covers the page before capturing it."
+      },
+      {
+        "h": "Take a screenshot",
+        "p": "On a Face ID iPhone, briefly press the side button and Volume Up together. On a model with a Home button, press Home and the side button together. If a thumbnail appears, tap it before it disappears."
+      },
+      {
+        "h": "Switch to Full Page",
+        "p": "Tap Full Page in the screenshot editor. Drag through the preview on the right to check the bottom of the page. Use the crop control if you need only a section."
+      },
+      {
+        "h": "Save and check the result",
+        "p": "Choose Done, then Save PDF to Files. Pick a folder and open the saved PDF from Files to check it. If Save to Photos appears, you can choose it for an image instead."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why don’t I see Full Page?",
+        "a": "Try a regular webpage in Safari and open the screenshot editor immediately. Other screens and apps may only provide a normal screenshot."
+      },
+      {
+        "q": "Where did my full-page screenshot go?",
+        "a": "A PDF is in the folder you selected in Files. If you saved it as an image, look in Photos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple · Take a screenshot on iPhone",
+        "url": "https://support.apple.com/en-gb/guide/iphone/iphc872c0115/ios"
+      }
+    ]
+  });
+
+  add({
+    "slug": "airpods-not-connecting-windows-11",
+    "title": "How to Fix AirPods Not Connecting to Windows 11",
+    "dek": "Get AirPods to appear in Bluetooth, clear a failed pairing, or fix a connection with no sound.",
+    "category": "airpods-watch",
+    "series": "tech-troubleshooting",
+    "image": "airpods-laptop",
+    "mark": "Fix",
+    "outcome": "You’ll know whether the problem is discovery, pairing, or audio output.",
+    "intro": "Start with the symptom you see. If Windows already says Connected, check audio output first. If the AirPods never appear, check pairing mode before changing drivers.",
+    "tip": "While pairing, disconnect the AirPods on nearby devices you’ve already paired. This helps you tell whether the PC is holding the connection on its own.",
+    "minutes": 5,
+    "level": "Easy",
+    "date": "2026-12-15",
+    "tone": 3,
+    "steps": [
+      {
+        "h": "If the AirPods don’t appear, check the white light",
+        "p": "Charge the earbuds and case and keep them near the PC. Open the case with both earbuds inside. On a case with a setup button, hold it until the light flashes white. For AirPods 4, AirPods 5, or AirPods Pro 3, double-tap the front of the open case. For AirPods Max, hold the listening mode button until the light flashes white."
+      },
+      {
+        "h": "If a saved connection fails, pair again",
+        "p": "In Settings → Bluetooth & devices → Devices, open the menu next to your AirPods and choose Remove device. Put them back in pairing mode. Choose Add device → Bluetooth and select the AirPods when they appear."
+      },
+      {
+        "h": "If they connect without sound, check the output",
+        "p": "Go to Settings → System → Sound and select the AirPods under Output. Play a clip. For a call, check the app’s own audio settings too, because it may still be using a different speaker or microphone."
+      },
+      {
+        "h": "If no Bluetooth headphones connect, check Windows",
+        "p": "Turn Bluetooth off, wait 10 seconds, and turn it on again. If another Bluetooth headset also fails, run the Bluetooth troubleshooter in Windows Get Help. For an adapter or driver problem, check Windows Update and the PC manufacturer’s support page."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a full AirPods reset first?",
+        "a": "Start by removing the saved Windows pairing and adding it again. That’s enough to test whether the saved connection was the issue."
+      },
+      {
+        "q": "Why does the sound change during calls?",
+        "a": "Windows or the calling app may switch audio modes when it starts using the AirPods microphone. Try selecting the laptop microphone while leaving AirPods as the output."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple · Pair AirPods with a non-Apple device",
+        "url": "https://support.apple.com/en-gb/108786"
+      },
+      {
+        "label": "Microsoft · Troubleshoot Bluetooth not connecting",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/bluetooth/troubleshoot-bluetooth-not-connecting-in-windows"
+      },
+      {
+        "label": "Microsoft · Bluetooth connected but no sound",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-connected-but-no-sound-issue-on-windows"
+      }
+    ]
+  });
+
   window.SITE.series = [
     { slug: "screenshot-mastery", name: "Screenshot Mastery", blurb: "Every everyday way to grab the screen, from a full desktop to a phone recording.", category: "mac-chromebook" },
     { slug: "apple-device-tips", name: "Apple Device Tips", blurb: "Short setups for iPhone, AirPods, Apple Watch, and Apple Pencil.", category: "iphone-ipad" },
@@ -806,6 +971,9 @@
   ];
 
   const order = [
+    "record-screen-windows-11",
+    "full-page-screenshot-iphone",
+    "airpods-not-connecting-windows-11",
     "record-iphone-call",
     "delete-instagram",
     "screenshot-windows",
