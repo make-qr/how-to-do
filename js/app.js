@@ -413,6 +413,21 @@
     return;
   }
 
+  const analyticsId = "G-47CEJ9LCSD";
+  const analyticsTag = document.createElement("script");
+  analyticsTag.async = true;
+  analyticsTag.src = "https://www.googletagmanager.com/gtag/js?id=" + analyticsId;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    window.dataLayer.push(arguments);
+  }
+  const pageUrl = new URL(window.location.href);
+  pageUrl.search = "";
+  pageUrl.hash = "";
+  gtag("js", new Date());
+  gtag("config", analyticsId, { page_location: pageUrl.href });
+  document.head.appendChild(analyticsTag);
+
   const app = document.getElementById("app");
   const searchInput = document.querySelector(".nav-search input");
   const searchDrop = document.getElementById("search-drop");
