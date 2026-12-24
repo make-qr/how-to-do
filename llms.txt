@@ -1,6 +1,6 @@
 # how-to-do
 
-> 53 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 56 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
@@ -41,6 +41,9 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Apps, Social & Accounts
 
+- [How to Add Highlights on TikTok](https://how-to-do.one/guide/add-highlights-tiktok/): Save TikTok Stories to your profile as Highlights, then change the cover, name, or clips later.
+- [How to Use GIFs in YouTube Comments](https://how-to-do.one/guide/gifs-youtube-comments/): Post a GIF from YouTube’s own picker on iPhone or Android, and find out why the button may be missing.
+- [How to Turn Off Active Status on TikTok](https://how-to-do.one/guide/turn-off-active-status-tiktok/): Hide the green dot and your last active time in TikTok, and see what still shows when you’re online.
 - [How to Turn Off Mutual Friends on Snapchat](https://how-to-do.one/guide/turn-off-mutual-friends-snapchat/): Hide your Mutual Friends list in Snapchat settings, then limit who finds you through shared contacts.
 - [How to Delete Your Instagram Account](https://how-to-do.one/guide/delete-instagram/): Close the account from a browser, not only the app, and decide what to download first.
 - [How to Cancel YouTube TV](https://how-to-do.one/guide/cancel-youtube-tv/): End the membership from the account that pays, before the next bill.

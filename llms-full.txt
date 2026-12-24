@@ -1,6 +1,236 @@
 # how-to-do: full guides
 
-> 53 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.
+> 56 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.
+
+## How to Add Highlights on TikTok
+
+URL: https://how-to-do.one/guide/add-highlights-tiktok/
+Published: 2026-12-24
+
+Save TikTok Stories to your profile as Highlights, then change the cover, name, or clips later.
+
+Quick answer: To add Highlights on TikTok, open your profile and tap Create Story Highlights. Select the Stories you want from your Story archive, tap Add, choose a cover image, type a name, and publish. The Highlight stays on your profile after the usual 24 hours. You need at least one Story, past or current, to make one.
+
+A TikTok Story disappears after 24 hours. A Highlight keeps it on your profile for as long as you want, in a small collection with its own cover and name. If you’ve used Highlights on Instagram, the idea is the same. The part that confuses people is that Highlights are built from Stories, so your regular videos don’t show up when you go to pick clips.
+
+- Highlights come from your Story archive, so post a Story first if you’ve never made one.
+- You can start from your profile or from a Story that’s still live.
+- A Highlight keeps the privacy setting of the original Story.
+
+1. Post a Story if you don’t have one: Tap the Add post + button at the bottom of TikTok and choose Story. Take a photo, record a video, or tap Upload to use something from your phone. Then tap Your Story to post it. Skip this step if you’ve posted Stories before. TikTok keeps them in your Story archive, and you can use them even though they’ve disappeared from your profile.
+2. Open your profile and tap Create Story Highlights: Tap Profile at the bottom, then tap Create Story Highlights. You can also start from a Story that’s still up. Open your profile, tap the Story, and tap Create Story Highlights at the bottom of the screen.
+3. Choose the Stories: Your Story archive opens. Select each Story you want in this Highlight, then tap Add at the bottom. Keep each Highlight to one theme, such as a trip, a recipe, or answers to common questions. Someone who taps it wants to know what they’re about to watch.
+4. Pick a cover and a name, then publish: Choose a cover image, enter a short name, and publish the Highlight to your profile. Open your profile and tap it once to check how it plays.
+
+Result: A named Highlight appears on your profile, and visitors can open it at any time.
+
+Good to know: Make the cover images in one color or style. They sit side by side on your profile, and a matching set looks tidier.
+
+### How to edit or delete a Highlight
+
+Both options are in the same hidden menu. Go to your profile, then press and hold the Highlight.
+- To change it, tap Edit Highlight. You can update the cover image, the name, or the Stories inside. Tap Done when you finish.
+- To remove it, tap Delete Highlight, then Delete to confirm.
+
+### Story, Highlight, or regular video?
+
+TikTok now has three ways to put something on your profile. They suit different jobs.
+|  | How long it stays | Where it appears | Good for |
+| --- | --- | --- | --- |
+| Story | 24 hours | Your profile, inboxes, and the For You and Following feeds | Quick updates |
+| Highlight | Until you delete it | Your profile | Stories worth keeping |
+| Regular video | Until you delete it | Your profile and feeds | Reaching new people |
+
+### Why you can’t see Create Story Highlights
+
+The feature reached accounts gradually during 2026, so the first two reasons below are worth checking before anything else.
+- Your app is old. Update TikTok from the App Store or Google Play, then close it and open it again.
+- Your account doesn’t have it yet. There’s no switch that turns it on early.
+- You have no Stories. Post one, then look at your profile again.
+- You’re on someone else’s profile, or using TikTok in a browser. Use your own profile in the phone app.
+
+### Who can see your Highlights?
+
+TikTok says a Highlight matches the visibility of the original Story. A Story you shared only with friends stays limited to friends inside a Highlight, even though the Highlight sits on your profile.
+This works in your favor if you’re careful about privacy, but it can surprise you if you want everyone to see it. In that case, post a new Story with the audience set to everyone and add that one.
+If you’re going through your privacy options anyway, you can also turn off your active status on TikTok or block someone.
+
+### Ideas for your first Highlights
+
+Think about what a new visitor would ask, and answer it with a Highlight.
+- Start here: who you are and what you post about.
+- Questions: short answers to things people keep asking in the comments.
+- Behind the scenes: the setup, the mistakes, and the parts that didn’t make the final video.
+- Events: a trip, a launch, or clips from the last time you went live on TikTok.
+
+Q: Can I add Highlights on TikTok without posting a new Story?
+A: Yes, if you’ve posted Stories before. Create the Highlight from your profile and pick old Stories from your archive.
+
+Q: Can I add regular TikTok videos to a Highlight?
+A: TikTok’s help page describes Highlights as saved Stories and doesn’t mention regular videos. You can upload a clip from your phone as a Story first, then add that Story.
+
+Q: How long do TikTok Highlights last?
+A: They stay on your profile until you delete them. Stories on their own disappear after 24 hours.
+
+Q: How do I change a Highlight cover?
+A: Press and hold the Highlight on your profile, tap Edit Highlight, choose a new cover image, and tap Done.
+
+Q: Why is my Highlight not visible to other people?
+A: Check who could see the original Story. A Highlight uses the same visibility setting, so a Story for friends isn’t shown to everyone.
+
+Source: TikTok Support · TikTok Stories and Highlights, https://support.tiktok.com/en/using-tiktok/creating-videos/tiktok-stories
+Source: PiunikaWeb · TikTok rolls out Story Highlights, https://piunikaweb.com/2026/05/27/how-to-create-tiktok-story-highlights/
+
+## How to Use GIFs in YouTube Comments
+
+URL: https://how-to-do.one/guide/gifs-youtube-comments/
+Published: 2026-12-24
+
+Post a GIF from YouTube’s own picker on iPhone or Android, and find out why the button may be missing.
+
+Quick answer: To use a GIF in a YouTube comment, open the YouTube app on your phone and sign in. Open a video, Short, or post, tap the comment box, and tap the GIF button on YouTube’s comment bar. Search for a GIF, select it, add text if you like, and post. The GIF button on your keyboard won’t work.
+
+YouTube announced GIF comments in September 2026 and began adding them to accounts in October. Google’s developer notes said support would reach all users in November, but people were still reporting a missing button in December. If you have the button, posting a GIF takes a few seconds. If you don’t, the second half of this guide explains what you can check and what you can only wait for.
+
+- Use the GIF button inside YouTube’s comment bar, not the one on your keyboard.
+- It works in the iPhone and Android apps. YouTube’s help page for computers doesn’t list it.
+- Seeing other people’s GIFs doesn’t mean your account can post them yet.
+
+1. Open a video in the YouTube app: Open YouTube on your iPhone, iPad, or Android phone and make sure you’re signed in. Pick a video, a Short, or a post that allows comments. On a video, tap the Comments section below the player. On a Short, tap the speech bubble on the side.
+2. Tap the comment box, then GIF: Tap Add a comment. Look along YouTube’s own comment bar for the GIF button and tap it. This is where most people go wrong. Many phone keyboards have a GIF button too, and it sits very close. If you use that one, you may see a message such as “Can’t enter this content here”.
+3. Search and select a GIF: Type a word or a feeling, such as “applause” or “mind blown”, and tap the GIF you want. Short searches usually give you more to choose from.
+4. Add text if you like, then post: You can post the GIF alone or write something with it. Check it once and tap the send button. If you change your mind, you can delete it like any other comment. Find your comment, open its menu, and choose Delete.
+
+Result: Your comment appears with a moving GIF, with or without text.
+
+Good to know: If the button isn’t there today, check again after the next app update. Trying a second video takes less time than reinstalling the app.
+
+### Why the GIF button is missing
+
+Work through these in order. The first four you can fix yourself.
+- You’re not signed in. You can read comments while signed out, but you can’t post one.
+- You’re in a browser. Open the same video in the YouTube app.
+- The app is out of date. Update it, close it fully, and open it again.
+- The creator has turned off comments or limited who can post. Try a second video.
+- Your account doesn’t have the feature yet. No setting turns it on, and reinstalling the app won’t speed it up.
+
+### What works and what doesn’t
+
+GIFs in comments have a few limits that aren’t obvious from the app.
+| What you want to do | Does it work? | What to do instead |
+| --- | --- | --- |
+| Pick a GIF from YouTube’s library | Yes, in the phone app | – |
+| Insert a GIF from your keyboard | No | Use the GIF button on the comment bar |
+| Upload a GIF from your photos | Not described by YouTube | Search for something similar in the picker |
+| Paste a GIF link | It stays a link | Use the picker |
+| Post a GIF from a computer | Not listed for computers | Open the video on your phone |
+
+### How to comment with a GIF when you’re on a computer
+
+YouTube’s instructions for computers cover text, replies, and formatting, with no mention of a GIF button. The easiest way around it is to move to your phone for a moment.
+On your computer, save the video to Watch Later. Then open the YouTube app on your phone with the same account, open Watch Later, and comment from there. Some browser extensions promise GIF comments on a computer. Be careful with those: an extension that changes YouTube can often read what’s on the page, and other viewers may see only a link.
+
+### A few manners worth keeping
+
+GIFs take up more room than text, so one is enough. If you’re asking a real question, write it out, because the creator can’t search for a GIF or answer it later.
+Creators can remove comments and limit who posts on their videos. If your comment disappears on one channel only, the reason is more likely there than in your app. If a person seems to have vanished as well, here’s how to tell if someone blocked you.
+
+### Want to save something from YouTube instead?
+
+Posting a GIF doesn’t save anything to your phone. If you want to listen to a video later, see how to save audio from YouTube legally. If you want to keep a clip of something on your own screen, you can record your iPhone screen, as long as you have the right to use what you record.
+
+Q: Why can I see GIFs in YouTube comments but not post them?
+A: YouTube added the feature to accounts in stages. You can see other people’s GIFs before your own account gets the button.
+
+Q: Do I need YouTube Premium to post GIFs?
+A: YouTube’s help page doesn’t list Premium as a requirement, and reports from the rollout say people without Premium have the button too.
+
+Q: Can I post my own GIF in a YouTube comment?
+A: YouTube’s instructions only cover selecting or searching for a GIF in its picker. They don’t describe uploading a file.
+
+Q: Why does my keyboard say “Can’t enter this content here”?
+A: The comment box doesn’t accept GIFs from a keyboard. Close the keyboard’s GIF panel and use the GIF button on YouTube’s comment bar.
+
+Q: Can I use GIFs on YouTube Shorts?
+A: Yes. YouTube’s help page lists videos, posts, and Shorts. On a Short, tap the speech bubble to open the comments first.
+
+Source: YouTube Help · Post and interact with comments, https://support.google.com/youtube/answer/6000964?hl=en&co=GENIE.Platform%3DAndroid
+Source: YouTube Community · I can see GIF comments but can’t post them, https://support.google.com/youtube/thread/478424359/i-can-see-gif-comments-on-youtube-but-i-cannot-post-gifs?hl=en
+Source: TechRepublic · YouTube rolls out GIF comments, https://www.techrepublic.com/article/news-youtube-gif-comments-rollout/
+
+## How to Turn Off Active Status on TikTok
+
+URL: https://how-to-do.one/guide/turn-off-active-status-tiktok/
+Published: 2026-12-24
+
+Hide the green dot and your last active time in TikTok, and see what still shows when you’re online.
+
+Quick answer: To turn off active status on TikTok, tap Profile, tap the Menu button, and choose Settings and privacy. Tap Direct messages, tap Activity status, and choose that no one can see when you’re active. In some versions, Activity status is under Privacy instead. You also stop seeing when your friends are active.
+
+TikTok calls this setting Activity status. When it’s on, people you follow who also follow you back can see a green dot while you’re using the app, and a note about when you were last active. TikTok says it’s off by default, so if people can see you, it was switched on at some point, perhaps from a prompt in your inbox. Turning it off again takes less than a minute.
+
+- The setting is called Activity status. Look under Direct messages first, then Privacy.
+- It works both ways: turn yours off and you can’t see anyone else’s.
+- The green dot can stay for a while after you stop using the app.
+
+1. Open Settings and privacy: In the TikTok app, tap Profile at the bottom. Tap the Menu button (three lines) at the top, then tap Settings and privacy.
+2. Find Activity status: Tap Direct messages, then tap Activity status. You may need to scroll to find Direct messages. TikTok moves its settings around, and many tutorials show an older layout. If Activity status isn’t under Direct messages, go back and tap Privacy. It’s the same setting. Some versions also have a shortcut: tap Inbox, then tap the status dot or arrow near the top of the screen. TikTok’s help page doesn’t mention it, so use the settings menu if you don’t see it.
+3. Choose who can see when you’re active: Select the option that lets no one see it. If your version has a simple switch instead, turn it off.
+4. Check that it worked: Ask a friend who follows you, and who you follow back, to look at your profile photo in their inbox. Give it some time first, because TikTok says the green dot may still be visible after you become inactive.
+
+Result: The green dot and your last active time stop showing to other people.
+
+Good to know: Before you turn it back on, remember that it’s mutual. The friends whose status you want to see will be able to see yours.
+
+### What people can see when activity status is on
+
+Only mutual followers can see it, and only if they’ve turned on activity status as well. Strangers and people you don’t follow back never see it.
+| What they see | What it means | Where it shows |
+| --- | --- | --- |
+| Green dot | You’re active now, or you were very recently | Inbox, message threads, your profile, and the list for tagging or sharing |
+| Last active time | When you last used TikTok | Inbox and message threads |
+| Nothing | You were last active more than 2 days ago, or the setting is off | – |
+
+### What turning it off doesn’t hide
+
+Activity status is one setting among several. People can still work out that you’ve been on TikTok in other ways.
+- New posts, comments, and reposts still appear as usual, with their dates.
+- Story views still count. TikTok shows people who viewed their Story, whatever your activity status is.
+- Profile views have their own setting: Settings and privacy → Privacy → Profile views. Turning it off also hides who has viewed you.
+
+### Can you hide it from one person only?
+
+TikTok describes a setting for who can see your status, with no option to exclude a single person. Since only mutual followers can see it, you could unfollow that person, but they may notice.
+If someone is watching when you’re online and it makes you uncomfortable, blocking is the clearer choice. Here’s how to block someone on TikTok. It removes their access to your profile and your messages, not only the green dot.
+
+### Why you can’t find Activity status
+
+There are two common reasons.
+- Your age. TikTok says you must be 18 or older to have this feature. If the birth date on your account makes you younger, you won’t see it, and nobody can see your status either.
+- Your app version. Update TikTok, then look under both Direct messages and Privacy.
+
+### Turn off activity status in your other apps
+
+People often want the same privacy everywhere. Snapchat has an Activity Indicator in its privacy settings, close to the option that lets you turn off Mutual Friends on Snapchat.
+If you’d rather take a longer break, you don’t have to hide one app at a time. You can delete your TikTok account instead, but read the steps first, because it affects your videos and messages too.
+
+Q: Is TikTok activity status on by default?
+A: No. TikTok’s help page says the setting is off by default.
+
+Q: Can I see others if I turn my active status off?
+A: No. When you turn it off, you and your mutual followers can’t see each other’s status, even if theirs is on.
+
+Q: Why does TikTok still show a green dot after I closed the app?
+A: TikTok says the dot may stay visible for some time after someone becomes inactive. It isn’t a live signal.
+
+Q: Who can see when I’m active on TikTok?
+A: Only mutual followers who have activity status turned on too. If either of you has it off, neither of you sees it.
+
+Q: Does TikTok notify people when I turn it off?
+A: TikTok’s help page doesn’t mention a notification. A friend may still notice that your dot is gone.
+
+Source: TikTok Support · Activity status on TikTok, https://support.tiktok.com/en/account-and-privacy/account-privacy-settings/activity-status-on-tiktok
+Source: TikTok Support · Profile view history, https://support.tiktok.com/en/account-and-privacy/account-privacy-settings/tiktok-profile-visit-history
 
 ## How to Turn Off Mutual Friends on Snapchat
 
