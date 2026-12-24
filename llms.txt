@@ -1,11 +1,12 @@
 # how-to-do
 
-> 57 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 60 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## iPhone & iPad
 
+- [How to Remove Liquid Glass from iPhone](https://how-to-do.one/guide/remove-liquid-glass-iphone/): There’s no off switch, but three settings make iOS 27 and iOS 26 look flat, solid, and easier to read.
 - [How to Change Siri’s Name on iPhone](https://how-to-do.one/guide/change-siri-name/): Give Siri a custom wake name with Vocal Shortcuts, and learn what the workaround can’t do.
 - [How to Turn Off Encrypted Messages on iPhone](https://how-to-do.one/guide/turn-off-encrypted-messages-iphone/): Switch off RCS encryption or iMessage in Settings, and see what you give up with each one.
 - [How to Take a Full-Page Screenshot on iPhone](https://how-to-do.one/guide/full-page-screenshot-iphone/): Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.
@@ -41,6 +42,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Apps, Social & Accounts
 
+- [How to Remove Open to Work on LinkedIn](https://how-to-do.one/guide/remove-open-to-work-linkedin/): Take the green #OpenToWork frame off your photo, or delete the whole feature, on a computer or phone.
 - [How to Add Highlights on TikTok](https://how-to-do.one/guide/add-highlights-tiktok/): Save TikTok Stories to your profile as Highlights, then change the cover, name, or clips later.
 - [How to Use GIFs in YouTube Comments](https://how-to-do.one/guide/gifs-youtube-comments/): Post a GIF from YouTube’s own picker on iPhone or Android, and find out why the button may be missing.
 - [How to Turn Off Active Status on TikTok](https://how-to-do.one/guide/turn-off-active-status-tiktok/): Hide the green dot and your last active time in TikTok, and see what still shows when you’re online.
@@ -59,6 +61,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Internet & Files
 
+- [How to Remove Yahoo Search from Chrome](https://how-to-do.one/guide/remove-yahoo-search-chrome/): Set your own search engine again, delete Yahoo, and stop the extension or app that keeps bringing it back.
 - [How to Check and Patch Java4Shell (CVE-2026-114938)](https://how-to-do.one/guide/java4shell/): Find the Java runtime your app really uses, then install the fixed release from the vendor.
 - [How to Check and Patch Ruby2Shell (CVE-2026-132825)](https://how-to-do.one/guide/ruby2shell/): Check the Ruby your project loads, then move to the release the advisory marks as fixed.
 - [How to Check and Patch NGINX2Root (CVE-2026-123007)](https://how-to-do.one/guide/nginx2root/): Read the nginx version that is actually serving traffic, then install the vendor package.

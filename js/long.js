@@ -6,6 +6,217 @@
 
   const long = [
     {
+      slug: "remove-open-to-work-linkedin",
+      keyword: "how to remove open to work on linkedin",
+      title: "How to Remove Open to Work on LinkedIn",
+      dek: "Take the green #OpenToWork frame off your photo, or delete the whole feature, on a computer or phone.",
+      category: "apps-accounts", series: null, minutes: 3, level: "Easy", date: "2026-12-24", tone: 2, mark: "Badge",
+      answer: "To remove Open to Work on LinkedIn, open your profile and select the pencil icon on the Open to work box near the top. Scroll down, select Delete or Delete from profile, and confirm. This removes the green photo frame and stops recruiters from seeing your status. LinkedIn doesn’t keep your job preferences after you delete it.",
+      outcome: "The green frame is gone from your photo and the Open to work box no longer appears on your profile.",
+      intro: "You found a job, or you’d rather your boss didn’t see that green frame. LinkedIn lets you take it off at any time, but the button is easy to miss because it sits at the bottom of an edit window. You also have a choice to make first. You can delete the feature completely, or remove only the frame and stay visible to recruiters.",
+      takeaways: [
+        "Delete turns off the whole feature, including what recruiters see.",
+        "Recruiters only removes the green frame and keeps you in recruiter searches.",
+        "Deleting clears your saved job preferences, so note them down if you may need them again."
+      ],
+      steps: [
+        { h: "Open your LinkedIn profile", p: "On a computer, click the Me icon at the top of the page, then click your profile card. In the phone app, tap your profile photo, then tap your profile card." },
+        { h: "Edit the Open to work box", p: "Find the Open to work box near the top of your profile, just under your name and headline. Select the pencil icon on it.",
+          more: ["Can’t find the box? Make sure you’re looking at your own profile and not a preview of it. On a computer you can also go to the Jobs tab, click Preferences, and click the arrow next to Open to work."],
+          fig: { src: "linkedin-open-box", alt: "Drawing of a LinkedIn profile with the pencil icon on the Open to work box highlighted", cap: "The box sits below your name and headline." } },
+        { h: "Select Delete and confirm", p: "Scroll to the bottom of the window and select Delete. Some versions call it Delete from profile. Confirm if LinkedIn asks.",
+          more: ["If you only want to hide the frame, don’t delete anything. Use the option in the next section instead."],
+          fig: { src: "linkedin-open-delete", alt: "Drawing of the job preferences window with the Delete from profile button highlighted at the bottom", cap: "Scroll past your job titles and locations to reach the button." } },
+        { h: "Check your profile", p: "Refresh your profile page and look at your photo. If the green frame is still there, close the app or browser tab and open LinkedIn again. A change can take a few minutes to show everywhere." }
+      ],
+      sections: [
+        { h: "How to remove only the green frame", p: ["LinkedIn adds the frame when your status is shared with all members. Change who can see it, and the frame goes away while recruiters can still find you."],
+          list: [
+            "Open the Open to work box on your profile and select the pencil icon.",
+            "Find the setting for who can see that you’re open to work.",
+            "Choose Recruiters only, then select Save."
+          ] },
+        { h: "Which option should you choose?", p: ["LinkedIn has three levels of visibility, plus deleting the feature. This is what each one means for you."],
+          table: { head: ["Option", "Green frame", "Who can tell you’re looking"], rows: [
+            ["All LinkedIn members", "Yes", "Everyone, including people at your company"],
+            ["Recruiters only", "No", "People who use LinkedIn Recruiter"],
+            ["Visible only to you", "No", "Nobody. LinkedIn uses it for your job suggestions"],
+            ["Delete", "No", "Nobody, and your preferences are cleared"]
+          ] } },
+        { h: "Can your employer still see it?", p: [
+          "With All LinkedIn members, yes. Anyone who opens your profile can see the frame, including your manager.",
+          "With Recruiters only, LinkedIn says it takes steps to hide your status from recruiters at your current company, but can’t guarantee complete privacy. It works out who to hide it from using the company you’ve marked as your current job. If that part of your profile is out of date, the protection can miss the right people.",
+          "If nobody at work can know, Visible only to you or Delete is the safer choice."
+        ] },
+        { h: "If Open to Work won’t go away", p: ["Most cases come down to one of these."],
+          list: [
+            "You removed the frame in the photo editor but left the status on. Go back to the Open to work box and check its visibility.",
+            "You’re seeing an old copy of the page. Refresh it, or look at your profile in a private window.",
+            "The app is out of date. Update LinkedIn, or make the change on a computer instead.",
+            "The green words are part of your photo. Some people upload a picture with the frame already in it. Replace the photo."
+          ] },
+        { h: "After you’ve started a new job", p: [
+          "Add the new position to your experience section, update your headline, and check that your old job has an end date. Recruiters look at those first, and an old headline can keep the messages coming even without the frame.",
+          "If you sent an application or a reply by mistake while job hunting, here’s [how to recall an email in Outlook](/guide/recall-outlook/). And if you’re tidying up other accounts too, you may want to [turn off your active status on TikTok](/guide/turn-off-active-status-tiktok/) or see [how to delete your Instagram account](/guide/delete-instagram/)."
+        ] }
+      ],
+      tip: "Take a screenshot of your job titles and locations before you delete. If you turn the feature on again later, you’ll have to enter them from scratch.",
+      faqs: [
+        { q: "Does LinkedIn tell people when I remove Open to Work?", a: "LinkedIn’s help page doesn’t mention any notification. People who look at your profile will simply no longer see the frame." },
+        { q: "Can I turn Open to Work back on later?", a: "Yes, at any time. LinkedIn says your previous preferences won’t be saved, so you’ll need to fill them in again." },
+        { q: "How do I hide Open to Work from my boss?", a: "Delete it or choose Visible only to you. Recruiters only hides the frame, but LinkedIn can’t guarantee that recruiters at your company won’t see it." },
+        { q: "Why did Open to Work disappear by itself?", a: "If you stop replying to messages from recruiters, LinkedIn emails you to ask if you’re still looking. It removes the feature if you don’t confirm." },
+        { q: "Can I remove Open to Work on my phone?", a: "Yes. Tap your profile photo, open your profile, tap the pencil on the Open to work box, and choose Delete from profile." }
+      ],
+      related: ["recall-outlook", "turn-off-active-status-tiktok", "delete-instagram"],
+      sources: [
+        { label: "LinkedIn Help · Let recruiters know you’re Open to Work", url: "https://www.linkedin.com/help/linkedin/answer/a507508" },
+        { label: "LinkedIn Help · Change your profile photo frames", url: "https://www.linkedin.com/help/linkedin/answer/a566495/change-your-profile-photo-frames" },
+        { label: "Resume Worded · How to turn off Open to Work", url: "https://resumeworded.com/open-to-work-linkedin-key-advice" }
+      ],
+      alt: "Drawing of a profile photo with a green frame next to the same photo without it"
+    },
+    {
+      slug: "remove-yahoo-search-chrome",
+      keyword: "how to remove yahoo search from chrome",
+      title: "How to Remove Yahoo Search from Chrome",
+      dek: "Set your own search engine again, delete Yahoo, and stop the extension or app that keeps bringing it back.",
+      category: "internet-files", series: "tech-troubleshooting", minutes: 8, level: "Medium", date: "2026-12-24", tone: 3, mark: "Search",
+      answer: "To remove Yahoo Search from Chrome, open Settings, select Search engine, and change it to Google or another engine. Then open Manage search engines and site search and delete Yahoo from the list. If Yahoo comes back, remove extensions you don’t recognize, check your installed apps, including McAfee WebAdvisor, and reset Chrome’s settings.",
+      outcome: "Searches from the address bar open in the search engine you chose, and stay that way after you restart Chrome.",
+      intro: "If Chrome suddenly searches with Yahoo and you never asked for it, something changed the setting. Yahoo itself is a normal search engine and isn’t a virus. The usual cause is a browser extension or a program that came along with another download. That’s why changing the search engine often works for a day and then stops working. The first two steps fix the setting, and the others remove whatever keeps changing it.",
+      takeaways: [
+        "Change the search engine first. If it sticks after a restart, you’re done.",
+        "If Yahoo returns, look for an extension or app that is changing the setting.",
+        "Resetting Chrome keeps your bookmarks and passwords but turns off your extensions."
+      ],
+      steps: [
+        { h: "Choose another search engine", p: "In Chrome, click the three dots at the top right and select Settings. Select Search engine, click Change, and pick the one you want.",
+          fig: { src: "chrome-search-engine", alt: "Drawing of Chrome settings with the Change button next to the search engine highlighted", cap: "Settings → Search engine → Change." } },
+        { h: "Delete Yahoo from the list", p: "Still under Search engine, open Manage search engines and site search. Find Yahoo, click the three dots beside it, and select Delete.",
+          more: ["If Delete isn’t available, Yahoo is probably still the default. Go back to step 1 and choose another engine first."] },
+        { h: "Remove extensions you don’t recognize", p: "Click the three dots, then Extensions, then Manage extensions. Look at every item and remove anything you didn’t install on purpose.",
+          more: ["The guilty extension rarely has Yahoo in its name. It’s more likely to be a coupon finder, a PDF tool, a “safe search” add-on, or a new tab page. If you’re unsure about one, turn it off, restart Chrome, and run a search."],
+          fig: { src: "chrome-extensions", alt: "Drawing of the Chrome extensions page with an unknown search helper highlighted", cap: "Turn off or remove anything you can’t explain." } },
+        { h: "Check the apps on your computer", p: "On Windows, open Settings → Apps → Installed apps. On a Mac, open Finder → Applications. Uninstall programs you don’t recognize, especially ones added around the day Yahoo appeared.",
+          more: ["Search the web for a program’s name before you remove it if you aren’t sure. Some unfamiliar names belong to your printer, sound card, or graphics card."] },
+        { h: "Reset Chrome’s settings", p: "If Yahoo still returns, open Chrome’s Settings, select Reset settings, and choose Restore settings to their original defaults. Confirm with Reset settings.",
+          more: ["Google says your bookmarks and saved passwords aren’t deleted. The reset does clear cookies, unpin tabs, and turn off extensions, so you’ll have to sign in to some sites again. Afterward, turn on only the extensions you trust."] }
+      ],
+      sections: [
+        { h: "Does McAfee change Chrome to Yahoo?", p: [
+          "It can. McAfee WebAdvisor includes a feature called Secure Search, which uses Yahoo. Many new Windows computers come with McAfee installed, and it’s easy to accept the search change without noticing.",
+          "Click the McAfee WebAdvisor icon in Chrome, open its options, and turn off Secure Search or choose to use any search engine. Then set your search engine again in Chrome. If you don’t use McAfee at all, you can uninstall it. Check first that another antivirus is on. On Windows, that’s usually Microsoft Defender, which you’ll find in the Windows Security app."
+        ] },
+        { h: "What’s bringing Yahoo back?", p: ["What you see in Chrome is a good clue to the cause."],
+          table: { head: ["What you see", "Likely cause", "What to do"], rows: [
+            ["Yahoo returns after every restart", "An app on your computer", "Steps 4 and 5"],
+            ["Settings say Google, but searches open Yahoo", "An extension", "Step 3"],
+            ["Yahoo opens only when Chrome starts", "A startup page", "Settings → On startup, then remove the Yahoo page"],
+            ["“Managed by your organization” in Chrome’s menu", "A work or school rule, or a program that set one", "Ask your admin. On your own PC, check installed apps"],
+            ["It returns on every computer you use", "An extension that syncs with your account", "Remove it on one computer while signed in"]
+          ] } },
+        { h: "How to remove Yahoo from Chrome on your phone", p: ["Phones are simpler, because the Chrome app doesn’t run the same extensions."],
+          list: [
+            "Open Chrome and tap the three dots.",
+            "Tap Settings, then Search engine.",
+            "Choose Google or another engine from the list."
+          ] },
+        { h: "Is it a virus?", p: [
+          "Usually not a virus in the strict sense, but you should take it seriously. Google lists a search engine that keeps changing without your permission as a sign of unwanted software. The same program may also show ads or watch what you search for.",
+          "Run a full scan with the antivirus you already have. On Windows, open Windows Security → Virus & threat protection → Scan options → Full scan. Don’t download a “Yahoo removal tool” from an ad or a pop-up. Some of them cause the very problem they promise to fix."
+        ] },
+        { h: "How to keep it from happening again", p: [
+          "Most of these changes arrive with a free download. Get programs from the maker’s own site, choose Custom or Advanced during setup, and untick any offer to change your search engine or home page.",
+          "While you’re cleaning up, you can also [remove the extra apps that come with Windows 11](/guide/debloat-windows/), or [block websites in Chrome](/guide/block-sites-chrome/) that keep sending you to bad downloads. If pages are slow to open even after this, the cause may be [a slow DNS lookup](/guide/slow-dns/) instead."
+        ] }
+      ],
+      tip: "Restart Chrome after each step and run one search. When Yahoo stops coming back, you know which step fixed it, and you can skip the rest.",
+      faqs: [
+        { q: "Why does my Chrome keep switching to Yahoo?", a: "An extension or a program on your computer is probably changing the setting. Remove extensions you don’t recognize, then check your installed apps." },
+        { q: "Will resetting Chrome delete my bookmarks?", a: "No. Google says saved bookmarks and passwords won’t be deleted or changed. Cookies are cleared and extensions are turned off." },
+        { q: "Is Yahoo Search a virus?", a: "No. Yahoo is a real search engine. The problem is the software that switched you to it without a clear request." },
+        { q: "Why can’t I delete Yahoo from the search engine list?", a: "Chrome doesn’t let you delete the engine that’s currently the default. Make another one the default, then delete Yahoo." },
+        { q: "What if Chrome says it’s managed by your organization?", a: "On a work or school computer, your admin may have chosen the search engine. On your own computer, a program may have set that rule, so check your installed apps." }
+      ],
+      related: ["block-sites-chrome", "debloat-windows", "slow-dns"],
+      sources: [
+        { label: "Google Chrome Help · Set your default search engine", url: "https://support.google.com/chrome/answer/95426?hl=en&co=GENIE.Platform%3DDesktop" },
+        { label: "Google Chrome Help · Remove unwanted ads, pop-ups and malware", url: "https://support.google.com/chrome/answer/2765944?hl=en&co=GENIE.Platform%3DDesktop" },
+        { label: "Google Chrome Help · Reset Chrome settings to default", url: "https://support.google.com/chrome/answer/3296214?hl=en&co=GENIE.Platform%3DDesktop" },
+        { label: "McAfee · WebAdvisor", url: "https://www.mcafee.com/en-us/safe-browser/mcafee-webadvisor.html" }
+      ],
+      alt: "Drawing of a browser window whose search engine is being switched, with an unwanted one crossed out"
+    },
+    {
+      slug: "remove-liquid-glass-iphone",
+      keyword: "how to remove liquid glass from iphone",
+      title: "How to Remove Liquid Glass from iPhone",
+      dek: "There’s no off switch, but three settings make iOS 27 and iOS 26 look flat, solid, and easier to read.",
+      category: "iphone-ipad", series: "apple-device-tips", minutes: 3, level: "Easy", date: "2026-12-24", tone: 4, mark: "Glass",
+      answer: "You can’t remove Liquid Glass from an iPhone completely, but you can hide most of it. Go to Settings → Accessibility → Display & Text Size and turn on Reduce Transparency. For a lighter change on iOS 27, go to Settings → Appearance → Liquid Glass and drag the slider to the right. On iOS 26, choose Tinted under Display & Brightness.",
+      outcome: "Menus, notifications, and Control Center have solid or heavily tinted backgrounds, and text is easier to read.",
+      intro: "Liquid Glass is the see-through design Apple introduced with iOS 26. Buttons and menus let the wallpaper show through, and some people find that tiring or hard to read. Apple doesn’t offer a way to switch it off and get the old look back. It does give you two different controls, and they work very differently, so it helps to know which one to use first.",
+      takeaways: [
+        "Reduce Transparency gives you the flattest look and takes about 20 seconds.",
+        "The Liquid Glass slider in iOS 27 is for people who want less glass, not none.",
+        "Use one or the other. Apple says the slider needs Reduce Transparency turned off."
+      ],
+      steps: [
+        { h: "Try the Liquid Glass setting first", p: "On iOS 27, go to Settings → Appearance → Liquid Glass and drag the slider to the right. The preview changes as you drag, so stop when text looks clear to you.",
+          more: ["On iOS 26.1 or later, go to Settings → Display & Brightness → Liquid Glass and choose Tinted. There’s no slider in that version, only Clear and Tinted.", "Happy with the result? You can stop here."],
+          fig: { src: "liquid-glass-slider", alt: "Drawing of the Liquid Glass setting with the slider dragged to the tinted side", cap: "Right means more tint. Left means more see-through." } },
+        { h: "Turn on Reduce Transparency for a flat look", p: "If the glass still bothers you, go to Settings → Accessibility → Display & Text Size and turn on Reduce Transparency. Backgrounds that were see-through become solid.",
+          fig: { src: "liquid-glass-reduce", alt: "Drawing of the Display and Text Size screen with the Reduce Transparency switch turned on", cap: "This one switch makes the biggest difference." } },
+        { h: "Add Increase Contrast if edges are hard to see", p: "On the same screen, turn on Increase Contrast. It draws clearer lines between buttons, text, and the background.",
+          more: ["Try this for a day before you decide. Some people like the outlines, and others find them heavy."] },
+        { h: "Calm the movement", p: "Go to Settings → Accessibility → Motion and turn on Reduce Motion. Screens fade instead of zooming, and icons stop shifting when you tilt the phone." }
+      ],
+      sections: [
+        { h: "Which setting does what?", p: ["All of these can be undone at any time, and none of them deletes anything."],
+          table: { head: ["Setting", "What changes", "Best for"], rows: [
+            ["Liquid Glass slider (iOS 27)", "More or less tint across the system", "You like the design but want to read it"],
+            ["Tinted (iOS 26.1 or later)", "One fixed step darker or more solid", "The same, on the older version"],
+            ["Reduce Transparency", "Solid backgrounds almost everywhere", "You want the glass gone"],
+            ["Increase Contrast", "Clearer edges and stronger colors", "Low vision, or using the phone in sunlight"],
+            ["Reduce Motion", "Fewer moving effects", "Motion makes you dizzy"]
+          ] } },
+        { h: "Make the Home Screen and Lock Screen less glassy", p: ["These two have their own controls, and the settings above don’t cover everything on them."],
+          list: [
+            "App icons: touch and hold an empty spot on the Home Screen, tap Edit, then Customize. Choose Default or Dark instead of Clear.",
+            "Lock Screen clock: touch and hold the Lock Screen, tap Customize, then tap the clock. Choose the Solid style if it’s there.",
+            "Wallpaper: pick a plain or dark picture. Glass effects stand out most over a busy photo, so this helps more than you’d expect."
+          ] },
+        { h: "Why the Liquid Glass setting doesn’t respond", p: [
+          "Check your accessibility settings. Apple says that if you’ve turned on Reduce Transparency or Increase Contrast, you need to turn them off before you can change the look of Liquid Glass. The two controls aren’t meant to be used together.",
+          "If you don’t see a Liquid Glass option at all, check your version under Settings → General → About. The first version of iOS 26 came without it, and Apple added the choice in iOS 26.1."
+        ] },
+        { h: "Can you go back to iOS 18?", p: [
+          "Not in a normal way. Apple only lets you install iOS versions it still approves, and it usually stops approving an old one soon after a new one comes out. Be careful with websites and tools that promise a downgrade. They can wipe your phone, and many of them don’t work.",
+          "Staying on an old version isn’t a good answer either, because you miss security fixes. The settings on this page get you most of the way without that risk."
+        ] },
+        { h: "Will it save battery or make the phone faster?", p: [
+          "Don’t expect much. These settings are made for comfort and reading, and Apple doesn’t promise a longer battery life from them. If your iPhone feels slow, [clearing the cache on your iPhone](/guide/clear-cache-iphone/) is a better place to start.",
+          "If an app seems to have gone missing after you changed the look of your Home Screen, it may only be hidden. Here’s [how to unhide apps on iPhone](/guide/unhide-apps/). You can personalize other parts of the phone too, such as [the name Siri answers to](/guide/change-siri-name/)."
+        ] }
+      ],
+      tip: "Want glass sometimes and solid at other times? Go to Settings → Accessibility → Accessibility Shortcut and choose Reduce Transparency. Then triple-click the side button to switch it on or off.",
+      faqs: [
+        { q: "Can I turn off Liquid Glass completely?", a: "No. Apple has no off switch for it. Reduce Transparency comes closest, because it replaces most see-through backgrounds with solid ones." },
+        { q: "Where is the Liquid Glass slider in iOS 27?", a: "Go to Settings → Appearance → Liquid Glass. In iOS 26.1 and later, the choice is under Settings → Display & Brightness → Liquid Glass." },
+        { q: "Does Reduce Transparency affect my apps or photos?", a: "It changes the backgrounds of menus, bars, and panels. Your photos and app data stay the same." },
+        { q: "Does this work on an iPad or Mac?", a: "Yes, both have similar controls. On an iPad with iPadOS 27 they’re in the same place, and on a Mac you’ll find them in System Settings." },
+        { q: "How do I get Liquid Glass back?", a: "Turn off Reduce Transparency and Increase Contrast, then move the Liquid Glass slider back to the middle, which is Apple’s default." }
+      ],
+      related: ["change-siri-name", "unhide-apps", "clear-cache-iphone"],
+      sources: [
+        { label: "Apple · Adjust iPhone display and text settings", url: "https://support.apple.com/guide/iphone/adjust-iphone-display-and-text-settings-iphd6804774e/ios" },
+        { label: "Apple · Change display colors on iPhone", url: "https://support.apple.com/guide/iphone/iph3e2e1fb0/ios" },
+        { label: "MacRumors · Tone down Liquid Glass in iOS 27", url: "https://www.macrumors.com/how-to/ios-27-tone-down-liquid-glass-transparency/" }
+      ],
+      alt: "Drawing of an iPhone with see-through panels next to one with solid panels"
+    },
+    {
       slug: "how-to-tie-a-tie",
       keyword: "how to tie a tie",
       title: "How to Tie a Tie (Easy Four-in-Hand Knot)",
@@ -508,6 +719,10 @@
 
   // Older guides that should point readers to the new ones.
   const links = {
+    "recall-outlook": ["remove-open-to-work-linkedin", "schedule-text", "delete-instagram"],
+    "block-sites-chrome": ["remove-yahoo-search-chrome", "slow-dns", "magnet-links"],
+    "debloat-windows": ["remove-yahoo-search-chrome", "windows-update", "overheating"],
+    "clear-cache-iphone": ["remove-liquid-glass-iphone", "unhide-apps", "reset-network-iphone"],
     "blocked-you": ["turn-off-mutual-friends-snapchat", "block-tiktok", "turn-off-encrypted-messages-iphone"],
     "block-tiktok": ["turn-off-active-status-tiktok", "blocked-you", "delete-tiktok"],
     "delete-tiktok": ["turn-off-active-status-tiktok", "block-tiktok", "delete-instagram"],
