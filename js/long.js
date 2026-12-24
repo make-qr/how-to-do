@@ -1,5 +1,5 @@
 // Longer guides. Text fields accept [link text](/guide/slug/) links.
-// Extra fields: answer, takeaways, step.more, step.fig { src, alt, cap, note }, sections, related, video { id, title, date, duration }.
+// Extra fields: answer, takeaways, step.more, step.fig { src, alt, cap, note }, sections, related, video { id, title, date, duration }. A section can have its own video, with an extra "about" line.
 // fig.note replaces the default "your screen may look different" line; use "" for none.
 (function () {
   const { guides } = window.SITE;
@@ -220,11 +220,11 @@
       slug: "how-to-tie-a-tie",
       keyword: "how to tie a tie",
       title: "How to Tie a Tie (Easy Four-in-Hand Knot)",
-      dek: "Learn the four-in-hand, the easiest tie knot, with a short video, a picture for every step, and fixes for the usual mistakes.",
+      dek: "Learn the four-in-hand, the easiest tie knot, with two short videos, a picture for every step, and fixes for the usual mistakes.",
       category: "everyday-skills", series: null, minutes: 5, level: "Easy", date: "2026-12-24", tone: 2, mark: "Tie",
       answer: "To tie a tie, drape it around your neck with the wide end on your right, about 12 inches lower than the narrow end. Cross the wide end over the narrow end, wrap it behind, and bring it across the front again. Push it up through the neck loop, tuck it down through the loop at the front, and slide the knot up to your collar.",
       outcome: "You’ll have a neat four-in-hand knot with the tip of the tie at your belt buckle.",
-      intro: "This is the four-in-hand knot. It’s the one most guides suggest learning first, because it has only a few moves and works with an ordinary shirt and an ordinary tie. Stand in front of a mirror and leave your top button for the end if your collar feels tight. The pictures and video below work like a mirror too: when the wide end is on the right of the picture, it’s on your right.",
+      intro: "This is the four-in-hand knot. It’s the one most guides suggest learning first, because it has only a few moves and works with an ordinary shirt and an ordinary tie. Stand in front of a mirror and leave your top button for the end if your collar feels tight. The pictures and video below work like a mirror too: when the wide end is on the right of the picture, it’s on your right. If you’d rather follow along looking down at your own shirt, there’s [a second video for that](/guide/how-to-tie-a-tie/#more-1).",
       takeaways: [
         "Start with the wide end about 12 inches (30 cm) lower than the narrow end.",
         "Only the wide end moves. The narrow end hangs still until you tighten.",
@@ -254,6 +254,10 @@
           fig: { src: "tie-step-7", alt: "Finished tie on a white shirt with the collar down and the tip at the belt buckle", cap: "The finished knot, with the tip at the belt buckle.", note: "" } }
       ],
       sections: [
+        { h: "How to tie your own tie, looking down", p: [
+          "A mirror helps, but it’s easy to lose track of which end is which. This video shows the same knot from where your eyes are, with a small mirror picture in the corner so you can compare the two.",
+          "Two things look different from up here. Your belt is at the top of the view and your collar is at the bottom, so pushing the tip up through the neck loop means bringing it toward your chin. Left and right don’t change: the wide end starts on your right in both views."],
+          video: { id: "Lv94z560WvE", title: "How to Tie Your Own Tie (First-Person View + Mirror)", date: "2026-12-24T17:34:00+07:00", duration: "PT1M15S", about: "Tie a four-in-hand knot on yourself, seen from your own eyes, with a small mirror view in the corner." } },
         { h: "How long should a tie be?", p: [
           "The tip should finish around your belt buckle. Guides differ by a small amount: The Art of Manliness says right above the buckle, while Paul Fredrick says it should never pass the middle of it. Anywhere in that range looks right.",
           "If it’s off, undo the knot and change your starting point by an inch or so."],

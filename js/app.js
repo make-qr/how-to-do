@@ -269,16 +269,18 @@
     return `<figure class="shot"><img src="${base}-1200.webp" srcset="${base}-480.webp 480w, ${base}-1200.webp 1200w" sizes="(max-width: 980px) 100vw, 720px" width="1200" height="800" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${esc(cap)}${esc(note)}</figcaption></figure>`;
   }
 
+  const player = (v) => `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+
   function section(s, i) {
     const cell = (tag, attrs = "") => (value) => `<${tag}${attrs}>${rich(value)}</${tag}>`;
-    return `<section class="block prose more" id="more-${i + 1}"><h2>${esc(s.h)}</h2>${paras(s.p)}
+    return `<section class="block prose more${s.video ? " video" : ""}" id="more-${i + 1}"><h2>${esc(s.h)}</h2>${paras(s.p)}${s.video ? player(s.video) : ""}
       ${s.list ? `<ul>${s.list.map(cell("li")).join("")}</ul>` : ""}
       ${s.table ? `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(s.h)}"><table><thead><tr>${s.table.head.map(cell("th", ' scope="col"')).join("")}</tr></thead><tbody>${s.table.rows.map(([first, ...rest]) => `<tr>${cell("th", ' scope="row"')(first)}${rest.map(cell("td")).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
     </section>`;
   }
 
   function videoBlock(v) {
-    return `<section class="block video"><h2>Watch the steps</h2><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></section>`;
+    return `<section class="block video"><h2>Watch the steps</h2>${player(v)}</section>`;
   }
 
   function guidePage(slug) {

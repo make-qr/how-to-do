@@ -98,13 +98,14 @@ function structuredData(route, title, description) {
         "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a }
       }))
     });
-    if (guide.video) {
+    // The main video, then any videos placed inside sections.
+    [guide.video, ...(guide.sections || []).map((s) => s.video)].filter(Boolean).forEach((v, i) => {
       graph.push({
-        "@type": "VideoObject", "@id": `${url}#video`, name: guide.video.title, description: guide.dek,
-        uploadDate: guide.video.date, ...(guide.video.duration && { duration: guide.video.duration }), thumbnailUrl: `https://i.ytimg.com/vi/${guide.video.id}/maxresdefault.jpg`,
-        embedUrl: `https://www.youtube-nocookie.com/embed/${guide.video.id}`
+        "@type": "VideoObject", "@id": `${url}#video${i ? `-${i + 1}` : ""}`, name: v.title, description: v.about || guide.dek,
+        uploadDate: v.date, ...(v.duration && { duration: v.duration }), thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`
       });
-    }
+    });
   } else {
     const list = listed(route);
     const type = list ? "CollectionPage" : { about: "AboutPage", contact: "ContactPage" }[kind] || "WebPage";

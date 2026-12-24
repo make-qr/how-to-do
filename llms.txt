@@ -83,7 +83,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Everyday Skills
 
-- [How to Tie a Tie (Easy Four-in-Hand Knot)](https://how-to-do.one/guide/how-to-tie-a-tie/): Learn the four-in-hand, the easiest tie knot, with a short video, a picture for every step, and fixes for the usual mistakes.
+- [How to Tie a Tie (Easy Four-in-Hand Knot)](https://how-to-do.one/guide/how-to-tie-a-tie/): Learn the four-in-hand, the easiest tie knot, with two short videos, a picture for every step, and fixes for the usual mistakes.
 
 ## About
 
