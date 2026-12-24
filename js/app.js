@@ -24,8 +24,16 @@
     return `<div class="pills"><span class="pill ${a}">${esc(catName(g.category))}</span><span class="pill ${b}">${esc(g.level)} · ${esc(time)}</span></div>`;
   }
 
+  // Card photos sit beside the guide title, so their alt text stays empty.
+  function photo(g, large, alt = "") {
+    const base = `/assets/img/${g.image || g.slug}`;
+    return large
+      ? `<img src="${base}-1200.webp" srcset="${base}-480.webp 480w, ${base}-1200.webp 1200w" sizes="(max-width: 980px) 100vw, 720px" width="1200" height="800" alt="${esc(alt)}" fetchpriority="high">`
+      : `<img src="${base}-480.webp" width="480" height="320" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+  }
+
   function cover(g, inner, priority = false) {
-    return `<div class="cover tone-${g.tone}"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>${inner || ""}</div>`;
+    return `<div class="cover tone-${g.tone}">${photo(g, priority)}${inner || ""}</div>`;
   }
 
   function guideHref(slug) { return `/guide/${slug}/`; }
@@ -76,7 +84,7 @@
     const n = inCat(c.slug).length;
     const sample = inCat(c.slug)[0];
     return `<a class="card-link topic-card" href="${catHref(c.slug)}">
-      <div class="cover"><img src="/assets/img/${sample.image || sample.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="cover">${photo(sample)}</div>
       <div class="shade"></div>
       <div class="overlay-copy">
         <div class="topic-name">${esc(c.name)}</div>
@@ -108,7 +116,7 @@
 
   function section(label, sub, inner) {
     return `<section class="block">
-      <div class="section-header"><div class="section-label">${esc(label)}</div><p class="section-sub">${esc(sub)}</p></div>
+      <div class="section-header"><h2 class="section-label">${esc(label)}</h2><p class="section-sub">${esc(sub)}</p></div>
       ${inner}
     </section>`;
   }
@@ -119,30 +127,34 @@
     "mac-chromebook": "#5B5FC7",
     "apps-accounts": "#E23B6A",
     "internet-files": "#0F9F8A",
-    "airpods-watch": "#E2B340"
+    "airpods-watch": "#B7791F"
+  };
+  const CAT_ICON = {
+    "iphone-ipad": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/></svg>',
+    "windows-pc": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+    "mac-chromebook": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.500"/><path d="M2.500 19h19"/></svg>',
+    "apps-accounts": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c1-4 4-6 7.500-6s6.500 2 7.500 6"/></svg>',
+    "internet-files": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.500 3 3.500 15 0 18M12 3c-3.500 3-3.500 15 0 18"/></svg>',
+    "airpods-watch": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="7" width="11" height="10" rx="3"/><path d="M9 7l.7-4h4.600l.7 4M9 17l.7 4h4.600l.7-4"/></svg>'
   };
 
   function tileCard(g) {
     return `<div class="tile"><a href="${guideHref(g.slug)}">
-      <div class="tile-shot"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="tile-shot">${photo(g)}</div>
       <div>${esc(g.title)}</div>
     </a></div>`;
   }
 
-  function newsletter() {
-    return `<section class="newsletter" aria-label="Newsletter">
+  function follow() {
+    return `<section class="newsletter" aria-label="Follow new guides">
       <div class="newsletter-card">
         <div class="newsletter-inner">
           <div>
             <p class="newsletter-pre">Get the next one</p>
-            <h2>New guides, straight to your inbox.</h2>
-            <p class="newsletter-desc">Subscribe and get new tech guides by email. Read the ones you need and skip the rest.</p>
+            <h2>New guides in your feed reader.</h2>
+            <p class="newsletter-desc">Add the RSS feed to any reader. No account or email address needed.</p>
           </div>
-          <form class="newsletter-form" data-newsletter>
-            <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
-            <button type="submit">Subscribe for free</button>
-            <span class="fine">Free to join. This demo stays on your device.</span>
-          </form>
+          <a class="btn link" href="/feed.xml">Open the RSS feed</a>
         </div>
       </div>
     </section>`;
@@ -151,13 +163,13 @@
   function home() {
     const feature = guides[0];
     const sides = guides.slice(1, 6);
-    const recent = guides.slice(0, 12);
+    const recent = guides.slice(6, 18);
     return `
-      <h1>How to do</h1>
-      <p class="lede center">${guides.length} plain guides for your phone, computer, and apps. One step at a time.</p>
+      <h1>How to do it, step by step</h1>
+      <p class="lede center">${guides.length} plain how-to guides for iPhone, Windows, Mac, and the apps you use every day.</p>
       <div class="stage-row">
         <aside class="topic-rail">
-          ${categories.map((c) => `<a href="${catHref(c.slug)}"><span class="chip-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}"></span>${esc(c.name)}</a>`).join("")}
+          ${categories.map((c) => `<a href="${catHref(c.slug)}"><span class="chip-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}">${CAT_ICON[c.slug] || ""}</span>${esc(c.name)}</a>`).join("")}
         </aside>
         <a class="preview-card" href="${guideHref(feature.slug)}">
           ${cover(feature, "", true)}
@@ -173,16 +185,16 @@
           ${sides.map((g) => `<a href="${guideHref(g.slug)}"><span>${esc(g.title)}</span><small>${g.minutes} min</small></a>`).join("")}
         </aside>
       </div>
-      <p class="section-label">Recent guides</p>
+      <h2 class="section-label">More how-to guides</h2>
       <div class="tiles">${recent.map(tileCard).join("")}</div>
-      <p class="section-label">Popular series</p>
+      <h2 class="section-label">Popular series</h2>
       <div class="series-grid">${series.map(seriesCard).join("")}</div>
-      <p class="section-label">Browse by topic</p>
+      <h2 class="section-label">Browse by topic</h2>
       <div class="swatches">${categories.map((c) => {
         const n = inCat(c.slug).length;
-        return `<div class="swatch"><a href="${catHref(c.slug)}"><div class="swatch-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}"></div><div>${esc(c.name)}</div><small>${n} guides</small></a></div>`;
+        return `<div class="swatch"><a href="${catHref(c.slug)}"><div class="swatch-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}">${CAT_ICON[c.slug] || ""}</div><div>${esc(c.name)}</div><small>${n} guides</small></a></div>`;
       }).join("")}</div>
-      ${newsletter()}`;
+      ${follow()}`;
   }
 
   function guidesPage(query, cat) {
@@ -215,7 +227,7 @@
       <h1 class="page-title">Pick a topic, start reading.</h1>
       <p class="lede">Six desks. Each one collects the guides that belong together.</p>
       <div class="topic-grid" style="margin-top:22px">
-        ${categories.map((c) => `<a class="plain-card" href="${catHref(c.slug)}"><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><p class="card-kicker">${inCat(c.slug).length} guides</p></a>`).join("")}
+        ${categories.map((c) => `<a class="plain-card" href="${catHref(c.slug)}"><h2>${esc(c.name)}</h2><p>${esc(c.blurb)}</p><p class="card-kicker">${inCat(c.slug).length} guides</p></a>`).join("")}
       </div>
       ${section("Series", "Guides that go together", `<div class="page-grid">${series.map(seriesCard).join("")}</div>`)}`;
   }
@@ -229,7 +241,8 @@
       <p class="kicker">Topic</p>
       <h1 class="page-title">${esc(c.name)}</h1>
       <p class="lede">${esc(c.blurb)}</p>
-      <div class="page-grid" style="margin-top:22px">${list.map(guideCard).join("")}</div>`;
+      <h2 class="section-label start">${list.length} ${esc(c.name)} guides</h2>
+      <div class="page-grid">${list.map(guideCard).join("")}</div>`;
   }
 
   function seriesPage(slug) {
@@ -247,8 +260,10 @@
   function guidePage(slug) {
     const g = guideBy[slug];
     if (!g) return missing();
-    const siblings = g.series ? inSeries(g.series) : inCat(g.category).filter((x) => x.slug !== g.slug).slice(0, 4);
-    const related = guides.filter((x) => x.slug !== g.slug && (x.category === g.category || x.series === g.series)).slice(0, 3);
+    const siblings = g.series ? inSeries(g.series) : inCat(g.category).slice(0, 6);
+    // Start after this guide and wrap around, so every guide gets linked from others.
+    const at = guides.indexOf(g);
+    const related = [...guides.slice(at + 1), ...guides.slice(0, at)].filter((x) => x.category === g.category || (g.series && x.series === g.series)).slice(0, 3);
     return `
       <article class="article">
         <div>
@@ -260,26 +275,30 @@
           <div class="pills"><span class="pill solid">${esc(catName(g.category))}</span><span class="pill ghost">${esc(g.level)} · ${g.minutes} min</span></div>
           <h1>${esc(g.title)}</h1>
           <p class="lede">${esc(g.dek)}</p>
-          <p class="meta">${fmtDate(g.date)} · ${g.stepsCount} steps</p>
-          <figure class="guide-hero"><img src="/assets/img/${g.image || g.slug}.jpg" alt="" fetchpriority="high"></figure>
-          <p class="outcome">${esc(g.outcome)}</p>
+          <p class="meta">By <a href="/about/">how-to-do</a> · <time datetime="${g.date}">${fmtDate(g.date)}</time> · ${g.stepsCount} steps</p>
+          <section class="quick" aria-labelledby="quick">
+            <h2 id="quick">Quick answer</h2>
+            <ol>${g.steps.map((step, i) => `<li><a href="#step-${i + 1}">${esc(step.h)}</a></li>`).join("")}</ol>
+            <p>${esc(g.outcome)}</p>
+          </section>
+          <figure class="guide-hero">${photo(g, true, g.alt)}</figure>
           <div class="prose"><p>${esc(g.intro)}</p></div>
-          ${g.steps.map((step, i) => `<section class="step"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${esc(step.p)}</p></div></section>`).join("")}
+          ${g.steps.map((step, i) => `<section class="step" id="step-${i + 1}"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${esc(step.p)}</p></div></section>`).join("")}
           <div class="callout"><strong>Good to know. </strong>${esc(g.tip)}</div>
           <section class="faq">
-            <p class="section-sub">Questions we get asked</p>
-            <h2>From the desk, not a textbook.</h2>
-            ${g.faqs.map((f) => `<div class="faq-item"><button type="button">${esc(f.q)} <span>+</span></button><p>${esc(f.a)}</p></div>`).join("")}
+            <h2>Common questions</h2>
+            ${g.faqs.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join("")}
           </section>
           ${g.sources?.length ? `<section class="block prose"><h2>Sources</h2><ul>${g.sources.map(({ label, url }) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></section>` : ""}
-          ${related.length ? `<section class="block"><div class="section-label">Keep going</div><div class="page-grid" style="margin-top:12px">${related.map(guideCard).join("")}</div></section>` : ""}
-          ${newsletter()}
+          ${g.official?.length ? `<section class="block prose"><h2>Official help</h2><ul>${g.official.map(([label, url]) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></section>` : ""}
+          ${related.length ? `<section class="block"><h2 class="section-label start">Related guides</h2><div class="page-grid" style="margin-top:12px">${related.map(guideCard).join("")}</div></section>` : ""}
+          ${follow()}
         </div>
         <aside class="side-box">
-          <p class="section-label">In this series</p>
-          <h3>${esc(g.series ? seriesName(g.series) : catName(g.category))}</h3>
+          <p class="section-label">${g.series ? "In this series" : "In this topic"}</p>
+          <h2>${esc(g.series ? seriesName(g.series) : catName(g.category))}</h2>
           <p class="series-desc">${esc(g.series ? seriesBy[g.series].blurb : catBy[g.category].blurb)}</p>
-          <ol>${siblings.map((item) => `<li><a href="${guideHref(item.slug)}">${esc(item.title)}</a></li>`).join("")}</ol>
+          <ol>${siblings.map((item) => `<li><a href="${guideHref(item.slug)}"${item.slug === g.slug ? ' aria-current="page"' : ""}>${esc(item.title)}</a></li>`).join("")}</ol>
         </aside>
       </article>`;
   }
@@ -298,7 +317,10 @@
         <li>The outcome is in the first screen, so you know if you are in the right article.</li>
         <li>Steps are things you can tap or click, not a history of the feature.</li>
         <li>The last note says what the shortcut does not do.</li>
-      </ul>`);
+        <li>Where the maker of the device or app publishes its own help page, the guide links to it.</li>
+      </ul>
+      <h2>Follow new guides</h2>
+      <p>New guides go into the <a href="/feed.xml">RSS feed</a>. You can also browse <a href="/guides/">all ${guides.length} guides</a> or <a href="/topics/">pick a topic</a>.</p>`);
   }
 
   function contactPage() {
@@ -313,10 +335,14 @@
   }
 
   function privacyPage() {
-    return staticPage("Privacy", "What this demo stores", `
-      <p class="lede">This copy of how-to-do runs in your browser. Search, newsletter, and contact notes are not sent to a server.</p>
-      <h2>Newsletter and contact</h2>
-      <p>Submitting either form only shows a confirmation. Nothing is stored beyond the moment you see the toast.</p>
+    return staticPage("Privacy", "What this site stores", `
+      <p class="lede">Search and contact notes stay in your browser. Page visits are measured with Google Analytics.</p>
+      <h2>Analytics</h2>
+      <p>This site uses Google Analytics to count visits and see which guides are read. Google Analytics sets cookies and receives details such as the page address, browser, and approximate location. Search words are removed from the page address before it is sent. You can block it with your browser’s tracking protection or <a href="https://tools.google.com/dlpage/gaoptout">Google’s opt-out add-on</a>.</p>
+      <h2>Theme</h2>
+      <p>Your light or dark choice is saved in this browser only.</p>
+      <h2>Contact form</h2>
+      <p>The contact form only shows a confirmation on this page. The note is not sent or stored.</p>
       <h2>Search</h2>
       <p>The search box filters the guides already loaded on the page. The query stays in the address bar if you open the full results.</p>`);
   }
@@ -333,8 +359,9 @@
   function rssPage() {
     const items = guides.slice(0, 6);
     const xml = items.map((g) => `  <item>\n    <title>${g.title}</title>\n    <link>https://how-to-do.one/guide/${g.slug}/</link>\n    <category>${catName(g.category)}</category>\n  </item>`).join("\n");
-    return staticPage("RSS widget", "Drop the latest guides on another page", `
-      <p class="lede">A small list of the newest guides. Copy the markup into a sidebar, or use the preview as-is.</p>
+    return staticPage("RSS feed", "Follow new guides", `
+      <p class="lede">Add the feed to any RSS reader, or copy the markup below into a sidebar.</p>
+      <p style="margin-top:14px"><a class="btn link" href="/feed.xml">Open the RSS feed</a></p>
       <div class="widget-preview">
         ${items.map((g) => `<a href="${guideHref(g.slug)}"><span>${esc(g.title)}</span><span class="card-kicker">${g.minutes} min</span></a>`).join("")}
       </div>
@@ -356,21 +383,21 @@
   };
 
   const titles = {
-    "/": "how-to-do · The Guide",
-    "/guides": "Guides · how-to-do",
-    "/topics": "Topics · how-to-do",
+    "/": "how-to-do · Step-by-Step Phone, PC & App Guides",
+    "/guides": "All How-To Guides for Phone, PC & Apps · how-to-do",
+    "/topics": "How-To Guides by Topic · how-to-do",
     "/about": "About · how-to-do",
     "/contact": "Contact · how-to-do",
     "/privacy": "Privacy · how-to-do",
     "/terms": "Terms · how-to-do",
-    "/rss": "RSS Widget · how-to-do"
+    "/rss": "RSS Feed · how-to-do"
   };
 
   function page(path, params = new URLSearchParams()) {
     const bits = path.split("/").filter(Boolean);
     const key = bits[0] || "";
     let html = "";
-    let title = "how-to-do · The Guide";
+    let title = titles["/"];
 
     if (!key) {
       html = home();
@@ -383,7 +410,7 @@
       title = titles["/topics"];
     } else if (key === "category" && bits[1]) {
       html = categoryPage(bits[1]);
-      title = `${catName(bits[1]) || "Topic"} · how-to-do`;
+      title = `${catName(bits[1]) || "Topic"} How-To Guides · how-to-do`;
     } else if (key === "series" && bits[1]) {
       html = seriesPage(bits[1]);
       title = `${seriesName(bits[1]) || "Series"} · how-to-do`;
@@ -400,12 +427,18 @@
 
     const descriptions = {
       guides: "Browse practical step-by-step guides for your phone, computer, and apps.",
-      topics: "Find how-to guides by topic, from iPhone and Windows to apps and accounts."
+      topics: "Find how-to guides by topic, from iPhone and Windows to apps and accounts.",
+      about: "how-to-do is a small guide desk for phones, computers, and apps. See what we cover and how each step-by-step guide is written.",
+      contact: "Send how-to-do a correction or tell us about a missing step in a guide.",
+      privacy: "What how-to-do stores in your browser, how Google Analytics is used, and how to turn it off.",
+      terms: "What to know before you follow a how-to-do guide: backups, resets, account deletion, and call recording rules.",
+      rss: "Follow new how-to-do guides in any RSS reader, or add the latest guides to your own page."
     };
-    const description = (key === "guide" && guideBy[bits[1]]?.dek)
-      || (key === "category" && catBy[bits[1]]?.blurb)
-      || (key === "series" && `Browse ${seriesName(bits[1])} guides on how-to-do.`)
-      || descriptions[key] || "Plain how-tos for your phone, computer, and apps. One step at a time.";
+    const guide = key === "guide" && guideBy[bits[1]];
+    const description = (guide && `${guide.dek} ${guide.stepsCount} steps, about ${guide.minutes} minutes.`)
+      || (key === "category" && catBy[bits[1]] && `${catBy[bits[1]].blurb} ${inCat(bits[1]).length} step-by-step guides.`)
+      || (key === "series" && seriesBy[bits[1]] && `${seriesBy[bits[1]].blurb} ${inSeries(bits[1]).length} step-by-step guides.`)
+      || descriptions[key] || `${guides.length} plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Find the task, follow the steps, and get it done.`;
     return { html, title, description };
   }
 
@@ -518,8 +551,6 @@
   });
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".nav-search")) searchDrop.hidden = true;
-    const faqBtn = e.target.closest(".faq-item button");
-    if (faqBtn) faqBtn.parentElement.classList.toggle("open");
     const chip = e.target.closest("[data-chip]");
     if (chip) {
       const slug = chip.getAttribute("data-chip");
@@ -533,11 +564,6 @@
   });
   app.addEventListener("submit", (e) => {
     const form = e.target;
-    if (form.hasAttribute("data-newsletter")) {
-      e.preventDefault();
-      form.reset();
-      toast("You are on the list for this demo. No email was sent.");
-    }
     if (form.hasAttribute("data-contact")) {
       e.preventDefault();
       form.reset();

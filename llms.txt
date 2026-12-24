@@ -1,0 +1,78 @@
+# how-to-do
+
+> 50 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+
+Full text of every guide: https://how-to-do.one/llms-full.txt
+
+## iPhone & iPad
+
+- [How to Take a Full-Page Screenshot on iPhone](https://how-to-do.one/guide/full-page-screenshot-iphone/): Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.
+- [How to Record a Phone Call on iPhone](https://how-to-do.one/guide/record-iphone-call/): Use the call controls Apple added in recent iOS versions, then find the audio and transcript in Notes.
+- [How to See Deleted Messages on iPhone](https://how-to-do.one/guide/deleted-messages-iphone/): Open Recently Deleted in Messages. That folder is the only built-in place iOS keeps them.
+- [How to Reset Network Settings on iPhone](https://how-to-do.one/guide/reset-network-iphone/): Wipe saved Wi-Fi passwords and VPN profiles when the phone joins a network and still has no internet.
+- [How to Clear Cache on iPhone](https://how-to-do.one/guide/clear-cache-iphone/): Clear the browser website data you mean to clear, and offload a heavy app before you erase the phone.
+- [How to Screen Record on iPhone](https://how-to-do.one/guide/screen-record-iphone/): Add the control to Control Center, start a recording, and pull the video from Photos.
+- [How to Connect Apple Pencil to iPad](https://how-to-do.one/guide/apple-pencil/): Attach the pencil magnetically, or plug the older one into the port, until the Pair button appears.
+- [How to Fix GPS on iPhone](https://how-to-do.one/guide/fix-gps/): Give the map permission to use location, then reset location services if the dot stays in the wrong city.
+- [How to Schedule a Text on iPhone](https://how-to-do.one/guide/schedule-text/): Use Send Later in Messages when your iOS version shows it, and leave the phone able to send at that time.
+- [How to Unhide Apps on iPhone](https://how-to-do.one/guide/unhide-apps/): Bring a hidden Home Screen app back, including one inside the App Library hidden folder.
+- [How to Turn Off Find My iPhone](https://how-to-do.one/guide/find-my/): Sign out of Find My before you sell or give away the phone, using the Apple ID password.
+- [How to Fix a Phone Screen That Will Not Respond](https://how-to-do.one/guide/unresponsive-touch/): Rule out a case, moisture, and a frozen system before you assume the glass is dead.
+- [How to Share Your Location on iPhone](https://how-to-do.one/guide/share-location/): Share once from Maps, or keep sharing with one person in Find My.
+
+## Windows & PC
+
+- [How to Screen Record on Windows 11](https://how-to-do.one/guide/record-screen-windows-11/): Record part of your screen with Snipping Tool, or capture one app with Xbox Game Bar.
+- [How to Screenshot on Windows](https://how-to-do.one/guide/screenshot-windows/): Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.
+- [How to Install Claude Code on Windows 11](https://how-to-do.one/guide/install-claude-code/): Put the official command-line tool on your PATH, then start it inside a project folder.
+- [How to Fix a Windows Update Error](https://how-to-do.one/guide/windows-update/): Clear a stuck download, restart the update services, and read the code before you reinstall Windows.
+- [How to Debloat Windows 11](https://how-to-do.one/guide/debloat-windows/): Remove the apps you never open and stop the startup items that only slow the sign-in.
+- [How to Check Your Motherboard Model](https://how-to-do.one/guide/motherboard/): Read the board name from Windows without opening the case.
+- [How to Fix a Laptop That Overheats](https://how-to-do.one/guide/overheating/): Give the vents air, close the runaway app, and only then think about dust.
+
+## Mac & Chromebook
+
+- [How to Screenshot on Mac](https://how-to-do.one/guide/screenshot-mac/): Capture the full display, one window, or a selection, and change the save folder if the desktop is a mess.
+- [How to Screenshot on a Chromebook](https://how-to-do.one/guide/screenshot-chromebook/): Use the same key combo for a full screen or a dragged selection, then open the file from the shelf.
+- [How to Force Quit on a Mac](https://how-to-do.one/guide/force-quit-mac/): Close one frozen app without restarting, then restart if the whole Mac stopped drawing windows.
+- [How to Fix a Slow Mac Startup](https://how-to-do.one/guide/slow-boot-mac/): See which login items delay the desktop, then remove the ones you do not need at boot.
+
+## Apps, Social & Accounts
+
+- [How to Delete Your Instagram Account](https://how-to-do.one/guide/delete-instagram/): Close the account from a browser, not only the app, and decide what to download first.
+- [How to Cancel YouTube TV](https://how-to-do.one/guide/cancel-youtube-tv/): End the membership from the account that pays, before the next bill.
+- [How to Tell If Someone Blocked You](https://how-to-do.one/guide/blocked-you/): Compare what the app still lets you see. No setting reveals a block for certain on every service.
+- [How to Cancel Spotify Premium](https://how-to-do.one/guide/cancel-spotify/): Cancel the plan where you subscribed: Spotify, Apple, or Google Play.
+- [How to Go Live on TikTok](https://how-to-do.one/guide/tiktok-live/): Meet the account requirements, then start a live video from the create button.
+- [How to Recall an Email in Outlook](https://how-to-do.one/guide/recall-outlook/): Try a recall when you and the recipient are on the same Microsoft 365 organization.
+- [How to Delete Your Cash App Account](https://how-to-do.one/guide/delete-cash-app/): Cash out the balance, then close the account from the app's support flow.
+- [How to Delete Your Telegram Account](https://how-to-do.one/guide/delete-telegram/): Delete the account from Settings so the number can leave Telegram, not only this phone.
+- [How to Delete Your Reddit Account](https://how-to-do.one/guide/delete-reddit/): Close the account from Reddit's website while signed in, after you save anything you want to keep.
+- [How to Delete Your TikTok Account](https://how-to-do.one/guide/delete-tiktok/): Start deletion inside the app and confirm it before the waiting period ends.
+- [How to Block Someone on TikTok](https://how-to-do.one/guide/block-tiktok/): Block from their profile so they cannot message you or see your videos as themselves.
+
+## Internet & Files
+
+- [How to Check and Patch Java4Shell (CVE-2026-114938)](https://how-to-do.one/guide/java4shell/): Find the Java runtime your app really uses, then install the fixed release from the vendor.
+- [How to Check and Patch Ruby2Shell (CVE-2026-132825)](https://how-to-do.one/guide/ruby2shell/): Check the Ruby your project loads, then move to the release the advisory marks as fixed.
+- [How to Check and Patch NGINX2Root (CVE-2026-123007)](https://how-to-do.one/guide/nginx2root/): Read the nginx version that is actually serving traffic, then install the vendor package.
+- [How to Block Websites on Chrome](https://how-to-do.one/guide/block-sites-chrome/): Use a supervised Google account when you need a block that survives a new window.
+- [How to Fix a Slow DNS Lookup](https://how-to-do.one/guide/slow-dns/): See whether names are the slow part, then point the adapter at a resolver you choose.
+- [How to Convert HEIC to JPG](https://how-to-do.one/guide/heic-jpg/): Turn iPhone photos into JPG from the Photos app or from a Mac, without a random converter site.
+- [How to Save Audio from YouTube Legally](https://how-to-do.one/guide/youtube-mp3/): Use offline saves inside YouTube, or a file you already have the right to keep.
+- [How to Open a Magnet Link](https://how-to-do.one/guide/magnet-links/): Hand a magnet link to a download client when the file is one you are allowed to have.
+- [How to Declutter Digital Files](https://how-to-do.one/guide/declutter-files/): Sort one folder, delete exact duplicates, and stop the desktop from being the inbox.
+
+## AirPods & Apple Watch
+
+- [How to Fix AirPods Not Connecting to Windows 11](https://how-to-do.one/guide/airpods-not-connecting-windows-11/): Get AirPods to appear in Bluetooth, clear a failed pairing, or fix a connection with no sound.
+- [How to Reset AirPods](https://how-to-do.one/guide/reset-airpods/): Forget them on the iPhone, then reset the case so the next phone gets a clean pair.
+- [How to Use Noise Cancellation on AirPods](https://how-to-do.one/guide/airpods-noise/): Switch among noise cancellation, transparency, and off from the iPhone or the stem.
+- [How to Reset an Apple Watch](https://how-to-do.one/guide/reset-apple-watch/): Erase the watch from the watch or from the iPhone, then pair it again.
+- [How to Connect AirPods to a Laptop](https://how-to-do.one/guide/airpods-laptop/): Pair them as Bluetooth headphones on Windows or a Mac that is not signed into your iPhone.
+- [How to Unpair an Apple Watch](https://how-to-do.one/guide/unpair-apple-watch/): Unpair from the Watch app so the backup is saved and Activation Lock is cleared.
+
+## About
+
+- [About how-to-do](https://how-to-do.one/about/): what the site covers and how guides are written
+- [RSS feed](https://how-to-do.one/feed.xml): newest guides

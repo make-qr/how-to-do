@@ -1,0 +1,1315 @@
+# how-to-do: full guides
+
+> 50 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.
+
+## How to Screen Record on Windows 11
+
+URL: https://how-to-do.one/guide/record-screen-windows-11/
+Published: 2026-12-15
+
+Record part of your screen with Snipping Tool, or capture one app with Xbox Game Bar.
+
+Use Snipping Tool to record a rectangle on your desktop, including areas where you switch between apps. Use Xbox Game Bar for a clip of one game or app.
+
+1. Open the recording overlay: Press Windows + Shift + R. You can also open Snipping Tool from Start, switch to Record, and choose New.
+2. Select what to capture: Drag a rectangle around the area you want to record. Check that it includes the menus or dialogs you’ll use, then choose Start.
+3. Stop and review the video: Choose Stop in the recording bar. Play the clip in Snipping Tool to check the framing and sound, then use Save as to choose a folder you can find again.
+4. Use Game Bar for one app: Open the game or app you want to capture. Press Windows + Alt + R to start and press it again to stop. Windows saves the MP4 in Videos → Captures.
+
+Result: You’ll have a video you can replay and share.
+
+Good to know: Record a few seconds first and play it back before recording anything lengthy. Close notifications and move private information outside the capture area.
+
+Q: Why can’t Game Bar record my desktop or File Explorer?
+A: Game Bar is designed to capture a game or app. Use Snipping Tool to select the part of the desktop you need.
+
+Q: What if Snipping Tool has no Record button?
+A: On Windows 11, check Microsoft Store → Library for a Snipping Tool update, then try opening the app again.
+
+Source: Microsoft · Snipping Tool, https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots
+Source: Microsoft · Xbox Game Bar recording, https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar
+
+## How to Take a Full-Page Screenshot on iPhone
+
+URL: https://how-to-do.one/guide/full-page-screenshot-iphone/
+Published: 2026-12-15
+
+Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.
+
+A normal screenshot captures the visible screen. Safari’s Full Page option can include content below the fold, which is useful for long articles and instructions.
+
+1. Open the page in Safari: Wait for the text and images you need to load. Close any pop-up that covers the page before capturing it.
+2. Take a screenshot: On a Face ID iPhone, briefly press the side button and Volume Up together. On a model with a Home button, press Home and the side button together. If a thumbnail appears, tap it before it disappears.
+3. Switch to Full Page: Tap Full Page in the screenshot editor. Drag through the preview on the right to check the bottom of the page. Use the crop control if you need only a section.
+4. Save and check the result: Choose Done, then Save PDF to Files. Pick a folder and open the saved PDF from Files to check it. If Save to Photos appears, you can choose it for an image instead.
+
+Result: A copy of the page you can read or share without reopening Safari.
+
+Good to know: To share only one part of a long page, crop it before saving. Check that the preview includes everything you intended to send.
+
+Q: Why don’t I see Full Page?
+A: Try a regular webpage in Safari and open the screenshot editor immediately. Other screens and apps may only provide a normal screenshot.
+
+Q: Where did my full-page screenshot go?
+A: A PDF is in the folder you selected in Files. If you saved it as an image, look in Photos.
+
+Source: Apple · Take a screenshot on iPhone, https://support.apple.com/en-gb/guide/iphone/iphc872c0115/ios
+
+## How to Fix AirPods Not Connecting to Windows 11
+
+URL: https://how-to-do.one/guide/airpods-not-connecting-windows-11/
+Published: 2026-12-15
+
+Get AirPods to appear in Bluetooth, clear a failed pairing, or fix a connection with no sound.
+
+Start with the symptom you see. If Windows already says Connected, check audio output first. If the AirPods never appear, check pairing mode before changing drivers.
+
+1. If the AirPods don’t appear, check the white light: Charge the earbuds and case and keep them near the PC. Open the case with both earbuds inside. On a case with a setup button, hold it until the light flashes white. For AirPods 4, AirPods 5, or AirPods Pro 3, double-tap the front of the open case. For AirPods Max, hold the listening mode button until the light flashes white.
+2. If a saved connection fails, pair again: In Settings → Bluetooth & devices → Devices, open the menu next to your AirPods and choose Remove device. Put them back in pairing mode. Choose Add device → Bluetooth and select the AirPods when they appear.
+3. If they connect without sound, check the output: Go to Settings → System → Sound and select the AirPods under Output. Play a clip. For a call, check the app’s own audio settings too, because it may still be using a different speaker or microphone.
+4. If no Bluetooth headphones connect, check Windows: Turn Bluetooth off, wait 10 seconds, and turn it on again. If another Bluetooth headset also fails, run the Bluetooth troubleshooter in Windows Get Help. For an adapter or driver problem, check Windows Update and the PC manufacturer’s support page.
+
+Result: You’ll know whether the problem is discovery, pairing, or audio output.
+
+Good to know: While pairing, disconnect the AirPods on nearby devices you’ve already paired. This helps you tell whether the PC is holding the connection on its own.
+
+Q: Do I need a full AirPods reset first?
+A: Start by removing the saved Windows pairing and adding it again. That’s enough to test whether the saved connection was the issue.
+
+Q: Why does the sound change during calls?
+A: Windows or the calling app may switch audio modes when it starts using the AirPods microphone. Try selecting the laptop microphone while leaving AirPods as the output.
+
+Source: Apple · Pair AirPods with a non-Apple device, https://support.apple.com/en-gb/108786
+Source: Microsoft · Troubleshoot Bluetooth not connecting, https://support.microsoft.com/en-us/windows/hardware/bluetooth/troubleshoot-bluetooth-not-connecting-in-windows
+Source: Microsoft · Bluetooth connected but no sound, https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-connected-but-no-sound-issue-on-windows
+
+## How to Record a Phone Call on iPhone
+
+URL: https://how-to-do.one/guide/record-iphone-call/
+Published: 2026-08-21
+
+Use the call controls Apple added in recent iOS versions, then find the audio and transcript in Notes.
+
+iOS can record a phone call on supported models and regions. The other person hears a notice that recording started. If the button is missing, Apple has not enabled the feature for that country or carrier.
+
+1. Update before you look for the button: Open Settings, tap General, then Software Update. Call recording lives on current iOS builds. An older phone will not grow the control after a settings toggle.
+2. Place or answer the call: Stay on the in-call screen. The record control sits with the usual mute, keypad, and speaker buttons. If you do not see it, the feature is unavailable for this region.
+3. Tap record and leave the notice on: Recording starts after a short spoken announcement. Do not try to silence that announcement. Hiding it can break the feature, and in many places recording without notice is not allowed.
+4. Stop when the conversation is done: Tap the record control again, or simply end the call. Stopping early keeps the file shorter and avoids capturing the next conversation by accident.
+5. Open the note: The recording lands in the Notes app, usually in a Call Recordings folder. Tap the note to play the audio. A transcript appears when your language is supported.
+6. Save or share a copy: Use the share sheet on the note if you need the audio in Files or Mail. Delete the note when you no longer need it. Notes can sync through iCloud, so a recording is not only on this phone.
+
+Result: You can start a recording from the call screen and open it later from Notes.
+
+Good to know: Check local rules before you record. Some places require every person on the call to agree. The announcement is not a substitute for that judgment.
+
+Q: Why is there no record button?
+A: Apple limits the feature by region. A missing button means this iPhone is outside a supported country, not that a hidden switch is off.
+
+Q: Does the other person know?
+A: Yes. iOS plays an announcement when recording starts. Both sides can hear it.
+
+Official help: Apple · Record and transcribe a call on iPhone, https://support.apple.com/en-us/121583
+
+## How to Delete Your Instagram Account
+
+URL: https://how-to-do.one/guide/delete-instagram/
+Published: 2026-07-02
+
+Close the account from a browser, not only the app, and decide what to download first.
+
+Deleting the app leaves the account online. Instagram only removes a profile after you confirm deletion on the website while you are signed in.
+
+1. Download anything you still want: In the app, open Settings and privacy, then Accounts Center, then Your information and permissions, then Download your information. Wait for the file before you delete. Photos in the app are not a backup.
+2. Sign in on the website: Use a desktop or mobile browser and open instagram.com. Stay in the account you mean to close. A second saved login is the usual way people delete the wrong profile.
+3. Open the deletion page: Go to the accounts center deletion flow from Settings, or visit the delete-account page while signed in. The app’s “log out” button is not this page.
+4. Choose a reason and your password: Pick any reason, enter the password, and confirm. If you sign in with Facebook, you may be asked to confirm that login instead.
+5. Wait out the grace period: The profile is hidden and then removed after a waiting window. Logging back in during that window cancels the deletion. Leave the account alone if you want it gone.
+
+Result: The profile is scheduled for deletion instead of merely logged out.
+
+Good to know: Deactivating hides the profile and can be undone. Deletion is the path that removes the account after the waiting period.
+
+Q: Will my photos disappear from other people’s phones?
+A: Copies they already saved stay with them. The live profile, posts, and messages tied to the account are what Instagram removes.
+
+Q: Can I reuse the username?
+A: Often yes, after the account is fully removed. Someone else can claim it too. Do not count on the name remaining reserved.
+
+Official help: Instagram · Permanently delete or deactivate your profile, https://help.instagram.com/139886812848894
+
+## How to Screenshot on Windows
+
+URL: https://how-to-do.one/guide/screenshot-windows/
+Published: 2026-06-18
+
+Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.
+
+Windows 11 gives you a snip bar, a clipboard copy, and a saved file. They are three different shortcuts. Mixing them up is why a screenshot seems to vanish.
+
+1. Snip a region with Win + Shift + S: Press the Windows key, Shift, and S together. The screen dims and a small bar appears. Drag a rectangle, or pick the window and full-screen icons on that bar. The image is copied, and a preview pops up.
+2. Copy the entire screen with Print Screen: Press PrtSc. Nothing flashes. The picture is on the clipboard. Open Paint or a document and press Ctrl + V to see it.
+3. Save a file with Win + Print Screen: Hold the Windows key and tap Print Screen. The display blinks. Windows writes a PNG into Pictures, then Screenshots.
+4. Capture one window: Click the window you want, then press Alt + Print Screen. Paste with Ctrl + V. This ignores the other monitors and the desktop around that window.
+5. Delay a shot in Snipping Tool: Open Snipping Tool from Start when you need a menu that disappears on click. Set a delay of a few seconds, start the snip, open the menu, and wait for the screen to dim.
+
+Result: You can capture the screen and find the picture afterward.
+
+Good to know: Win + Shift + S copies. Win + Print Screen saves. If you cannot find a file, try pasting before you search the disk.
+
+Q: Where did the file go?
+A: Only Win + Print Screen and the Snipping Tool save button write a file. Look in Pictures\Screenshots. A plain PrtSc shot exists only on the clipboard until you paste it.
+
+Q: Can I map Print Screen to the snip bar?
+A: Yes. In Settings, open Bluetooth & devices, then Keyboard, and turn on the option that uses the Print Screen key to open screen capture.
+
+Official help: Microsoft · Use Snipping Tool to capture screenshots, https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots
+
+## How to Screenshot on Mac
+
+URL: https://how-to-do.one/guide/screenshot-mac/
+Published: 2026-06-11
+
+Capture the full display, one window, or a selection, and change the save folder if the desktop is a mess.
+
+Mac screenshots all start with Shift + Command. The third key decides what you capture. A thumbnail appears in the corner so you can edit before the file is written.
+
+1. Full screen: Press Shift + Command + 3. Each display is saved as its own PNG on the desktop. The filename starts with “Screenshot” and the date.
+2. A selected area: Press Shift + Command + 4. Drag across the region you want. Press Escape if you change your mind before you release the mouse.
+3. One window: Press Shift + Command + 4, then tap the space bar. The pointer becomes a camera. Click the window. The shot includes the window shadow unless you hold Option while clicking.
+4. Copy instead of saving: Add Control to any of those shortcuts. The image goes to the clipboard so you can paste it into Mail, Notes, or a chat. Change the default folder from the screenshot toolbar: press Shift + Command + 5 and pick Options.
+
+Result: A PNG lands on the desktop, or on the clipboard if you hold Control.
+
+Good to know: Shift + Command + 5 opens the toolbar for timers and screen recording. Use it when the thing you need is not on screen yet.
+
+Q: The shortcut does nothing.
+A: Open System Settings, Keyboard, Keyboard Shortcuts, and Screenshots. Another app may have taken those keys. Reset them or turn the conflicting shortcut off.
+
+Q: Can I screenshot the Touch Bar?
+A: On older MacBook Pro models, press Shift + Command + 6. Newer MacBooks do not have a Touch Bar.
+
+Official help: Apple · Take a screenshot on Mac, https://support.apple.com/en-us/102646
+
+## How to Install Claude Code on Windows 11
+
+URL: https://how-to-do.one/guide/install-claude-code/
+Published: 2026-09-12
+
+Put the official command-line tool on your PATH, then start it inside a project folder.
+
+Claude Code is a terminal app. Windows 11 already has Terminal. You install the tool from the publisher, then open a fresh window so PATH updates apply.
+
+1. Open Windows Terminal: Search for Terminal and open it. If you have never used a terminal, leave the default PowerShell tab. You do not need a separate Git install just to start the official setup.
+2. Run the publisher install: Use the install command on Anthropic's Claude Code page, not a reposted script from a forum. The installer adds the claude command. Approve the Windows prompt if it asks.
+3. Open a new terminal: Close the window you installed from and open Terminal again. Type claude and press Enter. An old window will still say the command is missing.
+4. Sign in and pick a folder: Complete the browser sign-in. Start the tool from the project folder you want it to read. Do not point it at Windows or Program Files.
+
+Result: A new terminal accepts the claude command and opens a sign-in window.
+
+Good to know: If the command is still missing, the terminal was already open during install. A brand-new window is the whole fix.
+
+Q: Does this change my other apps?
+A: It adds one command and a sign-in. It does not replace Windows Terminal or your editor.
+
+Q: Can I use it without an account?
+A: The tool asks you to sign in before it will run. Use the account the publisher expects.
+
+Official help: Anthropic · Claude Code setup, https://code.claude.com/docs/en/setup
+
+## How to Check and Patch Java4Shell (CVE-2026-114938)
+
+URL: https://how-to-do.one/guide/java4shell/
+Published: 2026-12-11
+
+Find the Java runtime your app really uses, then install the fixed release from the vendor.
+
+This is a patch check, not a breakdown of the bug. You only need to know whether Java is installed, which build it is, and whether the vendor has a newer build for CVE-2026-114938.
+
+1. See if Java is on the machine: Open a terminal and run java -version. Also check the app's own settings or install folder. A PC can have one Java for the terminal and another bundled inside a server.
+2. Read the vendor advisory: Open the advisory for CVE-2026-114938 from the Java vendor or the app maker. Note the release they say is fixed. Ignore posts that offer a demo of the bug.
+3. Install that release: Download the update from the vendor site that matches your app. Replace the runtime the app is configured to use. A second, unused Java install does not patch the one that is running.
+4. Restart and read the version again: Restart the app or service. Run java -version, or the app's version page, and confirm the string matches the fixed release. If it does not, the old runtime is still first on PATH.
+
+Result: The app reports a Java version the vendor lists as fixed, after a restart.
+
+Good to know: If you do not run Java at all, there is nothing to patch. The version after a restart is the check that counts.
+
+Q: A scanner only printed the CVE name.
+A: That is a hint to look, not a finished update. Confirm the running version against the advisory.
+
+Q: Should I turn Java off instead?
+A: If nothing you use needs it, uninstalling the unused runtime is fine. If an app needs Java, update it rather than deleting it.
+
+Official help: Oracle · Critical Security Patch Update, November 2026, https://www.oracle.com/security-alerts/cspunov2026.html
+Official help: CVE record · CVE-2026-114938, https://www.cve.org/CVERecord?id=CVE-2026-114938
+
+## How to Check and Patch Ruby2Shell (CVE-2026-132825)
+
+URL: https://how-to-do.one/guide/ruby2shell/
+Published: 2026-12-11
+
+Check the Ruby your project loads, then move to the release the advisory marks as fixed.
+
+Ruby apps often carry their own version through a version manager. The system Ruby and the app Ruby are frequently different. Patch the one the app boots.
+
+1. Ask the project which Ruby it uses: In the project folder, run ruby -v. If the project has a version file, read that too. A global ruby -v from another folder can lie.
+2. Match it to the advisory: Look up CVE-2026-132825 on the Ruby project or your host's security page. Write down the fixed version. Skip any write-up that walks through an attack.
+3. Install the fixed Ruby and update gems the app pins: Use the same version manager the project already uses. Then install the dependency updates the advisory names, from the normal package source.
+4. Restart the app: Stop the process and start it again so it cannot keep the old interpreter in memory. Check ruby -v in that environment one more time.
+
+Result: ruby -v, inside the app's environment, shows the fixed release.
+
+Good to know: A container or deploy image can still be old after your laptop is fixed. Rebuild that image from the same updated Ruby.
+
+Q: We do not run Ruby.
+A: Then this advisory is not about this machine. A gem folder left over from an old tutorial is not a running app.
+
+Q: Which Ruby versions fix CVE-2026-132825?
+A: The CVE record lists Ruby 3.3.14, 3.4.13, and 4.0.10 as the first fixed releases of each branch.
+
+Q: Bundle update changed a lot of gems.
+A: Update the ones the advisory names. A blanket update can be a separate change you test on purpose.
+
+Official help: Ruby · Security advisory, November 18, 2026, https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/
+Official help: CVE record · CVE-2026-132825, https://www.cve.org/CVERecord?id=CVE-2026-132825
+
+## How to Check and Patch NGINX2Root (CVE-2026-123007)
+
+URL: https://how-to-do.one/guide/nginx2root/
+Published: 2026-12-11
+
+Read the nginx version that is actually serving traffic, then install the vendor package.
+
+Patch nginx from the package you already use. This guide does not describe how the bug works. It checks the running version and replaces it with the fixed package.
+
+1. Ask the running server: On the host that serves the site, run nginx -v. If a control panel or container runs nginx, check inside that environment. Your laptop's copy is irrelevant if the site is elsewhere.
+2. Find the fixed package: Open the advisory for CVE-2026-123007 and the nginx download or your distro's security repo. Note the package version they publish as fixed.
+3. Update through the package manager: Install that package the same way you installed nginx. Do not replace the binary with a file from a random archive. Keep your existing config.
+4. Reload and confirm: Reload the service, then run nginx -v again. Hit the site once to be sure it still starts. If the version did not change, a second nginx is the one on the path.
+
+Result: nginx -v matches a release the advisory calls fixed, and the service has been reloaded.
+
+Good to know: If a host manages nginx for you, the fix is their update button or a ticket, not a binary you upload yourself.
+
+Q: Which nginx versions fix CVE-2026-123007?
+A: For open source nginx, the CVE record lists 1.30.7 and 1.31.9 as the first fixed releases. It affects configurations that use HTTP/2. A distro package can carry the fix under an older version number, so check your distro's advisory too.
+
+Q: The site is on shared hosting.
+A: You often cannot patch their nginx. Ask the host whether that CVE is already patched on the plan you use.
+
+Q: Reload failed the config test.
+A: The update did not invent that error. Fix the config line nginx names, then reload again. Do not leave the old binary in place to avoid the test.
+
+Official help: nginx · Security advisories, https://nginx.org/en/security_advisories.html
+Official help: F5 · Advisory K000163926, https://my.f5.com/manage/s/article/K000163926
+Official help: CVE record · CVE-2026-123007, https://www.cve.org/CVERecord?id=CVE-2026-123007
+
+## How to Fix a Windows Update Error
+
+URL: https://how-to-do.one/guide/windows-update/
+Published: 2026-08-02
+
+Clear a stuck download, restart the update services, and read the code before you reinstall Windows.
+
+Most failures are a full disk, a pending restart, or a broken download. The error code on the Windows Update page is more useful than a generic retry.
+
+1. Write down the code: Open Settings, Windows Update. If it failed, note the code, such as 0x80070002. Click Retry once after a restart so you are not chasing a stale message.
+2. Free a few gigabytes: Updates unpack into a temporary folder. Empty the Recycle Bin and remove large unused files until the system drive has several gigabytes free.
+3. Restart, then try again: A restart finishes the previous update that is blocking the next one. Shut down fully. Fast startup can leave the old session half-open.
+4. Run the troubleshooter: Search for “Troubleshoot settings,” open Other troubleshooters, and run Windows Update. It restarts the update services and clears a stuck queue.
+5. Retry from Windows Update: Go back to Settings and check again. If the same code returns, search that code on Microsoft’s support site. A repair install is the later step, not the first.
+
+Result: Windows Update either finishes or shows a specific error you can look up.
+
+Good to know: Pause updates only to get through a deadline. A pause that lasts for weeks is how a machine collects a pile of failed patches.
+
+Q: It fails at the same percentage.
+A: Unplug extra disks and docks, then retry on a cable instead of weak Wi-Fi. A drop at the same percent is often the download, not the PC.
+
+Q: Should I delete SoftwareDistribution?
+A: Let the troubleshooter do that. Deleting the folder by hand while services are running just makes the next error harder to read.
+
+Official help: Microsoft · Troubleshoot problems updating Windows, https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows
+
+## How to Debloat Windows 11
+
+URL: https://how-to-do.one/guide/debloat-windows/
+Published: 2026-07-19
+
+Remove the apps you never open and stop the startup items that only slow the sign-in.
+
+You can lighten Windows without a random “debloat script.” Scripts that turn off security, updates, or the store tend to break the next feature update.
+
+1. Uninstall apps from Installed apps: Open Settings, Apps, Installed apps. Sort by size or name. Uninstall games, trials, and toolbars you recognize and do not want. Leave Microsoft Store, your browser, and anything labeled as a driver.
+2. Turn off startup apps: In the same Apps area, open Startup. Disable chat apps, updaters, and launchers you do not need the second you sign in. You can still open them later from Start.
+3. Unpin the Start menu: Right-click tiles you never use and choose Unpin. This does not uninstall them. It only stops the menu from advertising them.
+4. Leave security and updates on: Do not disable Windows Update, Defender, or the firewall to “save resources.” If a PC is still slow after the cleanup, check Task Manager for a disk that is full or a single app using the CPU.
+
+Result: Fewer store apps launch at startup, and the Start menu is shorter.
+
+Good to know: A new Windows feature update can restore some inbox apps. Repeating the uninstall is safer than locking the system with a script.
+
+Q: An uninstall button is missing.
+A: That package is part of Windows. Unpin it. Removing system packages with PowerShell can remove the Settings page that would let you undo it.
+
+Q: Is a debloat tool fine if it is popular?
+A: Read what it disables. If it turns off Defender, Windows Update, or telemetry you cannot switch back on, skip it.
+
+Official help: Microsoft · Uninstall or remove apps and programs, https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows
+
+## How to See Deleted Messages on iPhone
+
+URL: https://how-to-do.one/guide/deleted-messages-iphone/
+Published: 2026-05-28
+
+Open Recently Deleted in Messages. That folder is the only built-in place iOS keeps them.
+
+Messages does not hide a second archive. If you deleted a conversation, it sits in Recently Deleted for a limited time, then it is gone from the phone.
+
+1. Open Messages filters: In the Messages list, tap Filters in the top corner, or tap Edit and then Show Recently Deleted if your iOS version puts it there.
+2. Tap Recently Deleted: The folder lists conversations removed in the last few weeks. If the folder is empty, the messages were deleted too long ago or were erased with “Delete and Report.”
+3. Recover the thread: Open the conversation, tap Recover, and confirm. It returns to the main list. Recovering does not restore a message the other person deleted on their own phone.
+4. Check a backup only if the folder failed: An iCloud or computer backup made before the delete can hold the old thread. Restoring a full backup replaces the phone’s current data, so it is a last resort, not a preview.
+
+Result: You can recover a thread that is still inside the 30-day folder.
+
+Good to know: There is no Apple setting that reads someone else’s deleted chats. If it is not in Recently Deleted or your own backup, it is not on this iPhone.
+
+Q: How long do they stay?
+A: Recently Deleted keeps items for about 30 days, then removes them automatically.
+
+Q: Can a third-party app pull them back?
+A: Apps that promise hidden message recovery are not using an Apple feature. Stick to Recently Deleted and your own backups.
+
+Official help: Apple · Recover deleted text messages, https://support.apple.com/en-us/102615
+
+## How to Reset Network Settings on iPhone
+
+URL: https://how-to-do.one/guide/reset-network-iphone/
+Published: 2026-04-30
+
+Wipe saved Wi-Fi passwords and VPN profiles when the phone joins a network and still has no internet.
+
+Reset Network Settings does not erase photos or apps. It does forget every Wi-Fi password, VPN, and custom DNS on the phone.
+
+1. Try one toggle first: Turn Airplane Mode on for fifteen seconds, then off. If only one network is broken, forget that network under Wi-Fi and join it again. Use the full reset when several networks fail.
+2. Open Transfer or Reset: Go to Settings, General, then Transfer or Reset iPhone. Tap Reset, then Reset Network Settings. On older iOS the row is labeled Reset and sits directly under General.
+3. Enter the passcode: Confirm the reset. The phone restarts. Cellular settings from a carrier profile may need a moment to return.
+4. Join Wi-Fi again: Open Settings, Wi-Fi, pick the network, and type the password. Reinstall a VPN app’s profile if you use one. Personal Hotspot passwords on this phone are reset too.
+
+Result: Radios return to defaults and you rejoin Wi-Fi with the password.
+
+Good to know: Write down the home Wi-Fi password before you start if it is not saved anywhere else. The iPhone will not show it to you after the reset.
+
+Q: Did this delete my pictures?
+A: No. Network reset leaves photos, messages, and apps. Erase All Content and Settings is the dangerous row on that same screen.
+
+Q: Cellular data is still dead.
+A: Toggle Cellular Data, reseat a physical SIM if you have one, and check for a carrier settings update under General, About.
+
+Official help: Apple · If you can’t connect to Wi-Fi on iPhone or iPad, https://support.apple.com/en-us/111786
+
+## How to Block Websites on Chrome
+
+URL: https://how-to-do.one/guide/block-sites-chrome/
+Published: 2026-02-17
+
+Use a supervised Google account when you need a block that survives a new window.
+
+Chrome itself has no secret block list for a normal adult profile. The durable control is Family Link on a supervised account, or a site blocker you install on purpose for your own habits.
+
+1. Decide who the block is for: For a child, use a Google account you supervise with Family Link. For your own distraction list, a reputable site-blocker extension is the lighter option. A hosts-file edit is easy to forget you made.
+2. Add the site in Family Link: Open familylink.google.com, pick the child, then Manage settings, Filters on Google Chrome, and Manage sites. Add the address and set it to Block.
+3. Turn on supervision in Chrome: On the child’s device, sign into Chrome with that supervised account. Blocks apply to that profile. A different Chrome profile, or another browser, is outside this list.
+4. Test in a new tab: Visit the site. Chrome should show a block page. If it opens, you are in an unsupervised profile or the address you blocked was only one subdomain.
+
+Result: A chosen site does not load in the supervised Chrome profile.
+
+Good to know: Blocking one hostname does not block the whole company. Add the addresses you actually see in the address bar.
+
+Q: Can I do this without another Google account?
+A: An extension can hide sites in your own profile. It is not a parental control. Anyone who can open Extensions can remove it.
+
+Q: Will this block the site on a phone?
+A: Family Link covers supervised Chrome on that child’s devices. A desktop extension stays on that desktop profile.
+
+Official help: Google · Chrome and your child’s Google Account, https://support.google.com/families/answer/7087030?hl=en
+
+## How to Screenshot on a Chromebook
+
+URL: https://how-to-do.one/guide/screenshot-chromebook/
+Published: 2026-01-20
+
+Use the same key combo for a full screen or a dragged selection, then open the file from the shelf.
+
+Chromebook keyboards print a rectangle on the key above the number row, usually where F5 would be. That is the screenshot key. External keyboards use a function-key equivalent.
+
+1. Capture everything: Press Ctrl + the overview/screenshot key. On many models that is Ctrl + F5. The screen flashes and a thumbnail appears at the bottom.
+2. Capture a region: Press Ctrl + Shift + the screenshot key. The pointer changes. Drag around the area you want. Click a window to grab just that window when the highlight appears.
+3. Open the file: Click the preview to annotate, or open the Files app and look in Downloads. Names start with “Screenshot”. Partial shots and full shots land in the same folder.
+
+Result: A PNG is saved in Downloads and a preview sits on the shelf.
+
+Good to know: On an external keyboard, try Ctrl + F5 and Ctrl + Shift + F5. The overview key is the one that shows all windows.
+
+Q: Nothing happens.
+A: You may be holding the Search key instead of Ctrl, or the function-key row is in media mode. Hold the Search key as a modifier only if your keyboard map says so in Settings, Keyboard.
+
+Q: Can I record the screen too?
+A: Yes. Press Shift + Ctrl + the screenshot key to start a recording, then stop it from the panel.
+
+Official help: Google · Take a screenshot or record your screen, https://support.google.com/chromebook/answer/10474268?hl=en
+
+## How to Force Quit on a Mac
+
+URL: https://how-to-do.one/guide/force-quit-mac/
+Published: 2026-03-08
+
+Close one frozen app without restarting, then restart if the whole Mac stopped drawing windows.
+
+Force quit throws away unsaved work in that app. Try a normal Quit first. Use the force option when the beachball never ends.
+
+1. Use the keyboard: Press Option + Command + Escape. The Force Quit window lists running apps. Select the one that is stuck and click Force Quit.
+2. Or use the Apple menu: Click the Apple logo and choose Force Quit. It is the same window. You cannot force quit Finder this way in older habits: select Finder and the button becomes Relaunch.
+3. Watch the Dock: A frozen app often shows a dot that never clears. After it quits, the dot disappears. Open the app again and see if the document recovered from an autosave.
+4. Restart if the pointer is stuck: If you cannot click anything, hold the power button until the Mac turns off, wait a few seconds, and turn it on. That is a last step, not the way to close one app.
+
+Result: The stuck app closes and the rest of the Mac keeps running.
+
+Good to know: Activity Monitor, in Applications then Utilities, can quit a helper process. Sort by CPU if the fan is loud and no window looks stuck.
+
+Q: Will I lose the file?
+A: Unsaved changes in that app are usually lost. Pages, TextEdit, and some others reopen a recovered copy. Do not count on it.
+
+Q: Force Quit will not open.
+A: The Mac is stuck below the window server. Use the power button to shut down, as in the last step.
+
+Official help: Apple · Force an app to quit on Mac, https://support.apple.com/en-us/102586
+
+## How to Reset AirPods
+
+URL: https://how-to-do.one/guide/reset-airpods/
+Published: 2026-06-02
+
+Forget them on the iPhone, then reset the case so the next phone gets a clean pair.
+
+A reset clears Bluetooth pairings stored in the case. It does not fix a dead battery. Charge first if either bud or the case is empty.
+
+1. Put both buds in the case and close the lid: Wait thirty seconds. This is the ordinary reconnect, and it solves a bud that simply slept. Continue only if they still fail.
+2. Forget the device on your phone: Open Settings, Bluetooth, tap the info button beside the AirPods, and choose Forget This Device. On a Mac, remove them from System Settings, Bluetooth.
+3. Reset the case: Put both AirPods in the case, close the lid, wait 30 seconds, then open the lid. Press and hold the setup button on the back for about 15 seconds, until the status light flashes amber, then white.
+4. Pair again: Hold the open case near the iPhone. The animation should appear. Tap Connect. If you use Find My, you may need to remove the old pair there before the animation returns.
+5. Rejoin other devices: Automatic switching follows the Apple ID. Non-Apple phones need a new Bluetooth pair from their own settings after this reset.
+
+Result: AirPods show the setup animation and pair as a new device.
+
+Good to know: Amber then white is the reset. A light that never changes usually means the case battery is too low. Charge for fifteen minutes and try again.
+
+Q: Only one AirPod plays.
+A: Check the balance slider in Bluetooth settings for the AirPods, and clean the mesh on the quiet bud. A reset is next if the bud still will not show a battery reading.
+
+Q: They pair to the wrong iPhone.
+A: Forget them on the other phone that shares your iCloud account, then pair beside the phone you want.
+
+Official help: Apple · Reset your AirPods, https://support.apple.com/en-us/118531
+
+## How to Clear Cache on iPhone
+
+URL: https://how-to-do.one/guide/clear-cache-iphone/
+Published: 2026-02-02
+
+Clear the browser website data you mean to clear, and offload a heavy app before you erase the phone.
+
+iOS does not have one “clear cache” switch for every app. Safari has website data. Most other apps clear their own storage from inside the app, or when you offload them.
+
+1. Clear Safari: Open Settings, Apps, Safari, then Advanced or the Safari history section depending on your iOS version. Choose Clear History and Website Data if you want cookies and saved logins in Safari gone. This signs you out of sites in Safari.
+2. Clear one site only: Settings, Safari, Advanced, Website Data. Search for the site, swipe left, and delete it. Other logins stay.
+3. Offload a bloated app: Settings, General, iPhone Storage. Tap the app. Offload App removes the program and keeps its documents. Delete App removes both. Reinstall from the App Store after an offload.
+4. Empty the app’s own cache: Social and map apps often have a clear-cache row in their settings. Use that before you delete the app. iOS will not show a folder of cache files you can drag to the trash.
+
+Result: Safari or one app drops stored website data without a full erase.
+
+Good to know: Low storage is more often photos and messages than Safari. Check iPhone Storage’s list before you wipe browser data you still need.
+
+Q: Will this delete my photos?
+A: No. Safari website data and an app offload leave the Photos library alone.
+
+Q: Chrome on iPhone is separate.
+A: Open Chrome, then Settings, Privacy and Security, then Clear Browsing Data. The iOS Safari switch does not empty Chrome.
+
+Official help: Apple · Delete Safari history, cache, and cookies, https://support.apple.com/en-us/105082
+
+## How to Screen Record on iPhone
+
+URL: https://how-to-do.one/guide/screen-record-iphone/
+Published: 2026-01-08
+
+Add the control to Control Center, start a recording, and pull the video from Photos.
+
+Screen Recording is a Control Center button, not a camera mode. The first time you use it, iOS asks whether the microphone should be included.
+
+1. Add the button: Open Settings, Control Center, and add Screen Recording. On newer iOS, Control Center controls are edited from the Control Center page directly.
+2. Start from Control Center: Swipe down from the top-right corner on Face ID phones, or up from the bottom on the Home button. Tap the record icon. A three-second countdown gives you time to leave Control Center.
+3. Turn the microphone on only if you need it: Press and hold the record button to see the microphone switch. Leave it off when you are capturing a silent demo. Leave it on when you are explaining the screen out loud.
+4. Stop and find the video: Tap the red status bar or the Control Center button again to stop. Photos files the video in Recents. Trim it in Photos with the edit tools.
+
+Result: A video of the screen is saved in Photos.
+
+Good to know: Some apps, especially paid video, show a black screen in the recording. That is the app blocking capture, not a broken Control Center button.
+
+Q: There is no sound in the video.
+A: The microphone was off, or the app blocked internal audio. Record again with the mic enabled if your voice is enough.
+
+Q: The button is missing.
+A: It was never added, or a Focus mode is hiding controls. Edit Control Center and add Screen Recording again.
+
+Official help: Apple · Record the screen on iPhone or iPad, https://support.apple.com/en-us/102653
+
+## How to Use Noise Cancellation on AirPods
+
+URL: https://how-to-do.one/guide/airpods-noise/
+Published: 2026-05-02
+
+Switch among noise cancellation, transparency, and off from the iPhone or the stem.
+
+Noise cancellation is on AirPods Pro and AirPods Max. Standard AirPods do not have it. If the control is missing, the pair you are wearing does not support the feature.
+
+1. Use the volume slider: With the AirPods in your ears, open Control Center and press and hold the volume slider. The noise-control buttons appear: Noise Cancellation, Transparency, and Off.
+2. Or press the stem: On AirPods Pro, press and hold the stem to cycle the modes you left enabled. Choose which modes are in that cycle under Settings, Bluetooth, the info button, then the AirPods’ press-and-hold settings.
+3. Leave Adaptive on if you like: Newer Pro models add Adaptive, which mixes cancellation and transparency. Turn it on from the same Control Center card. Turn it off when you want full cancellation on a flight.
+
+Result: You can change noise control without taking the AirPods out.
+
+Good to know: A poor seal makes cancellation feel weak. Try another tip size. The fit test is in Bluetooth settings for the AirPods.
+
+Q: I only see Off and Transparency.
+A: Those are AirPods without Pro noise cancellation, or one bud is not connected. Check both battery readings.
+
+Q: It switches by itself.
+A: Automatic switching or Adaptive audio is on. Turn Adaptive off, and check Conversation Awareness in the AirPods settings.
+
+Official help: Apple · Noise Cancellation and Transparency modes, https://support.apple.com/en-us/108918
+
+## How to Connect Apple Pencil to iPad
+
+URL: https://how-to-do.one/guide/apple-pencil/
+Published: 2026-04-12
+
+Attach the pencil magnetically, or plug the older one into the port, until the Pair button appears.
+
+Each Pencil generation pairs differently. A second-generation pencil sticks to the side. A USB-C or first-generation pencil uses a plug. The iPad model decides which pencil fits.
+
+1. Confirm the pair: Check Apple’s compatibility list for your iPad model. A Pencil that physically does not sit on the magnet is the wrong generation, not a dead battery.
+2. Attach a magnetic Pencil: Set Bluetooth on. Snap the pencil to the magnetic edge. A Pair button appears on screen. Tap it. The pencil charges while it is attached.
+3. Plug a Pencil that uses a cable or cap: Remove the cap and plug the pencil into the iPad, or use the USB-C cable. Tap Pair. Unplug after pairing. Charge it the same way later.
+4. Test in Notes: Open Notes and write. If the pencil pairs but will not draw, look in Settings, Apple Pencil, and make sure Scribble or Only Draw with Apple Pencil is set the way you expect.
+
+Result: The pencil shows a battery in Widgets and draws in Notes.
+
+Good to know: If Pair never appears, forget the pencil under Settings, Bluetooth, charge it for ten minutes, and attach it again.
+
+Q: It pairs and then disconnects.
+A: The battery is nearly empty, or another iPad nearby is grabbing it. Charge on the right iPad and forget the pencil on the other one.
+
+Q: Hover works on one iPad and not another.
+A: Hover needs a recent iPad Pro or Air and a matching Pencil. Older iPads still draw without hover.
+
+Official help: Apple · Connect and pair Apple Pencil with iPad, https://support.apple.com/en-us/120390
+
+## How to Fix GPS on iPhone
+
+URL: https://how-to-do.one/guide/fix-gps/
+Published: 2026-03-01
+
+Give the map permission to use location, then reset location services if the dot stays in the wrong city.
+
+A wrong pin is usually permission, a case that covers the antennas, or a confused location cache. Hardware failure is the rare case.
+
+1. Check the app permission: Open Settings, Privacy & Security, Location Services. Turn Location Services on. Open Maps and set it to While Using the App. Precise Location should be on for navigation.
+2. Step outside: GPS needs a view of the sky. Test on a sidewalk, not in a parking garage. Take off a thick metal case for the test.
+3. Toggle location and restart: Switch Location Services off, wait ten seconds, switch it on, and restart the phone. Open Maps and tap the location arrow.
+4. Reset location warnings: If the dot is still stuck, go to Settings, General, Transfer or Reset iPhone, Reset, and choose Reset Location & Privacy. Apps will ask for location permission again. Your photos stay.
+
+Result: Maps shows a blue dot that moves when you do.
+
+Good to know: Date and time set to automatic helps. A wrong manual time zone makes some location fixes look broken.
+
+Q: Maps works and another app does not.
+A: That app has its own permission. Set it to Precise Location in the Location Services list.
+
+Q: The dot is a few streets off.
+A: Wi-Fi and Bluetooth positioning do that indoors. Outdoors, give it a minute. Calibration improves if you walk with Maps open.
+
+Official help: Apple · Turn Location Services and GPS on or off, https://support.apple.com/en-us/102647
+
+## How to Check Your Motherboard Model
+
+URL: https://how-to-do.one/guide/motherboard/
+Published: 2026-03-14
+
+Read the board name from Windows without opening the case.
+
+Driver pages ask for the exact board. Windows already stores that string. You only need a command, not a screwdriver.
+
+1. Open System Information: Search for System Information and open it. Go to System Summary. BaseBoard Manufacturer and BaseBoard Product are the motherboard.
+2. Or use one PowerShell line: Run Get-CimInstance Win32_BaseBoard and read Manufacturer and Product. The same names appear there.
+3. Write down the whole product string: A chipset name is not enough. The product line often includes a revision. That is the string the support page expects.
+4. Check the case only if Windows says empty: Some custom builds leave the fields blank. Then the model is printed on the board itself, between the slots. Power off and unplug before you look.
+
+Result: You have the manufacturer and the product name of the motherboard.
+
+Good to know: A laptop's BaseBoard Product is often an internal code. Pair it with the laptop's model from the bottom sticker when you search for a BIOS file.
+
+Q: The fields say To Be Filled By O.E.M.
+A: The builder left the defaults blank. Use the PC maker's model number, or read the board after you shut down.
+
+Q: I need a BIOS update next.
+A: Only get that file from the board maker, matching this exact product. A close model is the wrong file.
+
+
+## How to Fix a Slow DNS Lookup
+
+URL: https://how-to-do.one/guide/slow-dns/
+Published: 2026-04-02
+
+See whether names are the slow part, then point the adapter at a resolver you choose.
+
+A slow lookup feels like the internet is down until the address appears. The connection itself may be fine. Test the name first, then change DNS only on the adapter you use.
+
+1. Time a lookup: In a terminal, run nslookup example.com. If the answer takes several seconds, or the server address is your router and it stalls, DNS is the delay.
+2. Flush the local cache: On Windows run ipconfig /flushdns. On a Mac run sudo dscacheutil -flushcache. Retry the lookup before you change servers.
+3. Set a resolver on the adapter: In the active Wi-Fi or Ethernet settings, set DNS to the resolver you want, such as your ISP's published addresses or a public resolver you trust. Leave a second address filled in.
+4. Reconnect: Turn Wi-Fi off and on, or unplug Ethernet for a moment. Load a site you have not opened today so you are not seeing a cached page.
+
+Result: Pages start resolving again without a long pause before they connect.
+
+Good to know: A VPN and a manual DNS fight each other. If a VPN is on, change DNS inside the VPN app or disconnect it for the test.
+
+Q: Only one site is slow.
+A: That name may be the problem, not your resolver. Try another site before you edit the adapter.
+
+Q: The router hands out DNS again.
+A: Some routers overwrite the adapter. Set the resolver in the router admin page so every device inherits it.
+
+Official help: Google · Get started with Public DNS, https://developers.google.com/speed/public-dns/docs/using
+
+## How to Cancel YouTube TV
+
+URL: https://how-to-do.one/guide/cancel-youtube-tv/
+Published: 2026-02-11
+
+End the membership from the account that pays, before the next bill.
+
+Deleting the app leaves the subscription running. Cancel inside the YouTube TV membership page while you are signed into the paying Google account.
+
+1. Sign in as the payer: Open tv.youtube.com in a browser. Check the avatar. A family member's login cannot cancel a plan that sits on someone else's Google account.
+2. Open Settings, then Membership: Choose the membership row. The page shows the price and the next charge date. Cancel there.
+3. Confirm you do not want to pause by accident: Pause and cancel are different. Pause keeps the plan and resumes billing. Cancel stops the renewal.
+4. Read the end date: Access usually lasts until the period you already paid. The page should say it will not renew. Screenshot that line.
+
+Result: The membership page says the plan will not renew.
+
+Good to know: If you subscribed through Apple or Google Play, the cancel button lives in that store's subscriptions list, not only on the website.
+
+Q: I still see a charge.
+A: A charge dated before the cancel is the period you kept. The next date should be empty. If a new charge appears, you canceled a pause or the wrong account.
+
+Q: The button is missing.
+A: You are not the account owner, or a bundle from your TV provider manages the plan. Check that provider.
+
+Official help: Google · Cancel or pause YouTube TV, https://support.google.com/youtubetv/answer/7129668?hl=en
+
+## How to Reset an Apple Watch
+
+URL: https://how-to-do.one/guide/reset-apple-watch/
+Published: 2026-05-19
+
+Erase the watch from the watch or from the iPhone, then pair it again.
+
+Reset erases the watch. It does not erase the iPhone. Unpair from the phone when you can. Use the watch itself when the phone no longer sees it.
+
+1. Unpair from the iPhone if it still connects: Open the Watch app, pick My Watch, tap All Watches, tap the info button, and choose Unpair. This saves a backup and tells Activation Lock the watch is leaving.
+2. Or erase on the watch: On the watch go to Settings, General, Reset, then Erase All Content and Settings. Enter the passcode. The cellular plan may ask to be kept or removed.
+3. Wait until the Apple logo finishes: Leave it on the charger. When the language screen or pairing animation appears, the erase is done.
+4. Pair it again: Hold the watch near the iPhone and follow the Watch app. Restore the backup if you want the old faces and apps.
+
+Result: The watch shows the pairing animation and can join an iPhone.
+
+Good to know: Activation Lock stays if you erase a watch that is still tied to an Apple ID you do not know. Unpair while you know the password, or remove it at iCloud.com under devices.
+
+Q: The iPhone says the watch is unreachable.
+A: Erase from the watch with the steps above. Then remove the old watch in the Watch app so the new pairing is clean.
+
+Q: Will my activity history vanish?
+A: Workouts already sent to the iPhone stay in the Fitness app. The watch itself is empty until you restore.
+
+Official help: Apple · Unpair and erase your Apple Watch, https://support.apple.com/en-us/108372
+
+## How to Schedule a Text on iPhone
+
+URL: https://how-to-do.one/guide/schedule-text/
+Published: 2026-06-09
+
+Use Send Later in Messages when your iOS version shows it, and leave the phone able to send at that time.
+
+Recent iOS versions can hold an iMessage until a time you pick. The control is on the send button. SMS to a non-Apple phone may send only if the phone is online at that time.
+
+1. Write the message: Open the conversation and type. Do not tap the arrow yet.
+2. Press the send button: Touch and hold the send arrow. Choose Send Later, then pick the date and time. Confirm.
+3. Check the bubble: The thread shows the message as scheduled. You can tap it to edit the time or delete it before it sends.
+4. Leave the phone available: At the chosen time the iPhone should be on, with a network. A phone that is off will send when it next connects, which may be late.
+
+Result: The message sits in the thread with a send time instead of going out now.
+
+Good to know: If holding the arrow does nothing, that iOS version does not include Send Later. Update in Settings, General, Software Update.
+
+Q: It sent immediately.
+A: A quick tap sends now. The later time is only on the press-and-hold menu.
+
+Q: Can I schedule an SMS to Android?
+A: Send Later is built for iMessage. A green SMS bubble may ignore the schedule and need the phone awake on the cell network.
+
+Official help: Apple · Schedule a text message to send later, https://support.apple.com/guide/iphone/schedule-text-messages-to-send-later-iph5ae9a7be6/ios
+
+## How to Tell If Someone Blocked You
+
+URL: https://how-to-do.one/guide/blocked-you/
+Published: 2026-01-22
+
+Compare what the app still lets you see. No setting reveals a block for certain on every service.
+
+Apps rarely have a badge that says you are blocked. You infer it from missing actions. One failed call is not proof.
+
+1. Check the profile from your account: See whether the photo, name, and posts still load. A removed or deactivated account looks empty for everyone, not only for you.
+2. Try one ordinary action: A message that never shows a delivered state, a call that fails at once, or a follow button you cannot use can fit a block. Try once. Repeating it does not add proof.
+3. Rule out the boring causes: Their phone can be off, the inbox full, or you muted. Ask in a channel you both still use if the relationship allows it.
+4. Stop when the signs disagree: If you can still see new posts, you are probably not blocked. If everything vanished, they may have blocked you or deleted the account. The app will not confirm which.
+
+Result: You can separate a block from a muted account, a full inbox, or a phone that is simply off.
+
+Good to know: A third-party app that claims it can detect a block is guessing, and it wants your login. Do not give it one.
+
+Q: Their last-seen time froze.
+A: They may have hidden last seen for everyone. That setting is not a block.
+
+Q: I can see them, they cannot see me.
+A: That is the shape of a one-way block or a privacy setting. You still cannot force the app to label it.
+
+
+## How to Unhide Apps on iPhone
+
+URL: https://how-to-do.one/guide/unhide-apps/
+Published: 2026-02-28
+
+Bring a hidden Home Screen app back, including one inside the App Library hidden folder.
+
+Hiding an app removes the icon from the Home Screen. The app is still installed. Recent iOS versions also hide apps in a locked folder.
+
+1. Open the App Library: Swipe left past the last Home Screen page. Use the search field and type the app name.
+2. Add it back: Touch and hold the icon and choose Add to Home Screen. If you only see it in the library, that was a hide, not a delete.
+3. Check the hidden folder: On iOS versions with a Hidden folder in App Library, authenticate and look there. Unhide from that folder's menu.
+4. Reinstall only if search finds nothing: If the name is absent from the library, the app was deleted. Download it again from the App Store. Your account must be the one that bought it.
+
+Result: The app icon is on a Home Screen page again.
+
+Good to know: Screen Time can hide an app too. Settings, Screen Time, Content & Privacy Restrictions, Allowed Apps. Turn the app back on there.
+
+Q: I hid the whole page.
+A: Edit the Home Screen, tap the page dots, and turn the page back on. That is separate from hiding one icon.
+
+Q: The app asks for a face scan.
+A: It is in the locked hidden folder. Authenticate, then unhide. That is the point of the folder.
+
+Official help: Apple · Organize the Home Screen and App Library, https://support.apple.com/en-us/108324
+
+## How to Convert HEIC to JPG
+
+URL: https://how-to-do.one/guide/heic-jpg/
+Published: 2026-03-03
+
+Turn iPhone photos into JPG from the Photos app or from a Mac, without a random converter site.
+
+HEIC is the iPhone's default photo format. Windows and some websites still want JPG. Convert a copy. You do not have to upload the picture to a website to do it.
+
+1. On iPhone, duplicate as JPEG from the share sheet: Open the photo, tap Share, and look for Save as JPEG or a shortcut you added for that. If the option is missing, the Mac steps are the reliable path.
+2. Or email a compatible copy: Settings, Apps, Photos, and the transfer setting most often called Automatic. When you share by Mail or AirDrop to a non-Apple device, iOS can send a JPEG.
+3. On a Mac, export: Open the photo in Preview or Photos, choose Export, and set the format to JPEG. Pick a quality and a folder.
+4. On Windows, open and save: Current Photos and Paint can open many HEIC files once the HEIF extension from the Microsoft Store is installed. Open the file and save a copy as JPEG.
+
+Result: You have a JPG copy and the original can stay in Photos.
+
+Good to know: Converting does not improve the picture. Keep the HEIC if you still want the smaller original.
+
+Q: Windows says it cannot open the file.
+A: Install the HEIF Image Extensions from the Microsoft Store, then try Paint again.
+
+Q: A website asked me to upload the photo.
+A: You do not need that. Export on the phone or the computer so the file never leaves the device.
+
+Official help: Apple · Using HEIF or HEVC media, https://support.apple.com/en-us/116944
+
+## How to Cancel Spotify Premium
+
+URL: https://how-to-do.one/guide/cancel-spotify/
+Published: 2026-04-16
+
+Cancel the plan where you subscribed: Spotify, Apple, or Google Play.
+
+Spotify's own cancel page only works when Spotify bills you. If the charge comes from Apple or Google, that store owns the cancel button.
+
+1. See who charges you: Check a bank line. Spotify, Apple, and Google are three different cancels. The app's upgrade screen is not enough to tell them apart.
+2. If Spotify bills you: Open spotify.com in a browser, go to Account, then Manage your plan, and cancel Premium. Confirm the date Premium ends.
+3. If Apple bills you: On the iPhone open Settings, tap your name, Subscriptions, Spotify, and Cancel. Deleting the app does not cancel this.
+4. If Google Play bills you: Open the Play Store, tap your photo, Payments & subscriptions, Subscriptions, then Spotify, and cancel.
+
+Result: Premium shows an end date and the account returns to free after that day.
+
+Good to know: A family plan must be canceled by the family manager. Members can only leave the plan.
+
+Q: I canceled and Premium is still on.
+A: It stays until the day you already paid through. The account page should name that day.
+
+Q: Spotify's site has no cancel button.
+A: The subscription belongs to Apple or Google. Use that store's list.
+
+Official help: Spotify · Cancel Premium plans, https://support.spotify.com/us/article/cancel-premium/
+
+## How to Go Live on TikTok
+
+URL: https://how-to-do.one/guide/tiktok-live/
+Published: 2026-05-07
+
+Meet the account requirements, then start a live video from the create button.
+
+TikTok only shows LIVE after the account is old enough and in a region that allows it. There is no hidden switch that skips those rules.
+
+1. Check the account: You need to be signed in, within TikTok's age rules for live video, and usually past a minimum follower count. The in-app help page lists the current numbers for your region.
+2. Update the app: An old app hides LIVE even when the account qualifies. Install the current version from the App Store or Play Store.
+3. Open the create button: Tap the plus, swipe to LIVE, and allow the camera and microphone. Add a title. Tap Go Live when the preview looks right.
+4. End it on purpose: Use the close control and confirm. Locking the phone does not reliably end a live video.
+
+Result: The LIVE button is available and a broadcast can start from the phone.
+
+Good to know: If LIVE never appears, the account has not met the rule yet. Buying followers does not satisfy TikTok's check.
+
+Q: The button is grey.
+A: Read the message on that screen. It names the missing requirement, often age, region, or followers.
+
+Q: Can I go live from a computer?
+A: TikTok's live studio is a separate app where it is offered. The phone path above is the one most accounts use.
+
+Official help: TikTok · Issues with TikTok LIVE, https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/issues-with-tiktok-live
+
+## How to Connect AirPods to a Laptop
+
+URL: https://how-to-do.one/guide/airpods-laptop/
+Published: 2026-06-21
+
+Pair them as Bluetooth headphones on Windows or a Mac that is not signed into your iPhone.
+
+AirPods hop between your own Apple devices automatically. A Windows laptop, or a Mac on another Apple ID, needs a normal Bluetooth pair.
+
+1. Put the AirPods in pairing mode: Place both buds in the case, open the lid, and hold the setup button on the back until the light flashes white.
+2. On Windows: Settings, Bluetooth & devices, Add device, Bluetooth. Choose the AirPods name. If the iPhone keeps grabbing them, turn the iPhone's Bluetooth off for the minute you pair.
+3. On a Mac: System Settings, Bluetooth, and connect when the AirPods appear. Your own Mac that shares an Apple ID may connect without the button.
+4. Pick them as the output: Select the AirPods in the sound menu. For calls, also choose them as the input or the other person will hear the laptop mic.
+
+Result: The laptop plays sound through the AirPods and the microphone is selectable.
+
+Good to know: One bud in the case and one in your ear will not enter pairing mode. Both go in the case first.
+
+Q: They connect and then drop.
+A: The iPhone is still the preferred device. Pause Bluetooth on the phone, or take the phone out of range, and reconnect on the laptop.
+
+Q: There is no microphone.
+A: The sound output and the input are separate choices on Windows. Set both to the AirPods.
+
+Official help: Apple · Set up AirPods with a Mac or other Bluetooth device, https://support.apple.com/en-us/108786
+
+## How to Turn Off Find My iPhone
+
+URL: https://how-to-do.one/guide/find-my/
+Published: 2026-07-01
+
+Sign out of Find My before you sell or give away the phone, using the Apple ID password.
+
+Find My is what keeps a stolen phone from being reused. Turn it off only when you mean to release the phone. You need the Apple ID password.
+
+1. Open the Apple ID page: Settings, then your name at the top. Find My is listed there.
+2. Turn Find My iPhone off: Open Find My and switch Find My iPhone off. Enter the Apple ID password when asked. Face ID is not a substitute on this switch.
+3. Turn off the other Find My rows you are done with: Find My network and Send Last Location can stay on while you still own the phone. Turn them off too if you are erasing it for someone else.
+4. Erase only after Find My is off: Settings, General, Transfer or Reset iPhone, Erase All Content and Settings. If Find My is still on, the erase can leave Activation Lock for the next person.
+
+Result: Activation Lock is off and the next owner can start setup.
+
+Good to know: If you forgot the password, reset it at iforgot.apple.com before you reach this screen. There is no bypass on the phone.
+
+Q: I already erased it and the new owner is stuck.
+A: Remove the phone at iCloud.com, Find Devices, with the same Apple ID. That releases the lock.
+
+Q: The switch is grey.
+A: Screen Time or a company profile can block account changes. Check Restrictions, or the profile under VPN & Device Management.
+
+
+## How to Recall an Email in Outlook
+
+URL: https://how-to-do.one/guide/recall-outlook/
+Published: 2026-01-30
+
+Try a recall when you and the recipient are on the same Microsoft 365 organization.
+
+Recall only works for some work and school mailboxes on Microsoft 365, and only if the other person has not read the message. It does not reach Gmail or a personal Outlook.com inbox reliably.
+
+1. Open the message in Sent Items: Use the Outlook desktop app or the new Outlook, signed into the work account that sent the mail. The website's recall control is missing on many accounts.
+2. Choose Recall This Message: On the message window, open the more actions or message menu and pick recall. You can delete the unread copies or replace them with a new message.
+3. Send the recall: Confirm. Outlook sends a recall request. It is not instant, and it fails if the message was already opened.
+4. Read the result mail: You get a report per recipient. Success means their mailbox deleted or replaced the unread copy. Failure means they already read it or their server ignored the request.
+
+Result: You either replace the unread message or you learn that recall was not available.
+
+Good to know: If the person uses Gmail, recall will not pull the message back. Send a short correction instead.
+
+Q: I do not see Recall.
+A: The account is not the kind Microsoft allows, or you opened the message on the web. Try the desktop app on a work account.
+
+Q: It says succeeded but they still reply to the old text.
+A: They had already read it on a phone that reported success late. Treat the correction email as the real fix.
+
+Official help: Microsoft · Recall an email in Outlook, https://support.microsoft.com/en-us/outlook/mail/how-to-recall-an-email-in-outlook-requirements-limitations-steps
+
+## How to Delete Your Cash App Account
+
+URL: https://how-to-do.one/guide/delete-cash-app/
+Published: 2026-02-19
+
+Cash out the balance, then close the account from the app's support flow.
+
+Uninstalling Cash App leaves the balance and the account. Move the money first. A pending payment can block the close.
+
+1. Move the money: Cash out the balance to the linked bank. Wait until the transfer is no longer pending. Close or cancel anything still in flight.
+2. Open the account close path: In the app, go to your profile, Support, and look for Account Settings or Close Account. Some versions start the close from a chat with support.
+3. Confirm it is a close: Sign out is not the same row. The close flow asks you to confirm and may ask why. Finish that prompt.
+4. Check for a confirmation: You should get an email or an in-app note that the account is closed. Then you can delete the app.
+
+Result: The balance is in your bank and the account is closed, not only signed out.
+
+Good to know: A remaining stock or Bitcoin balance has its own cash-out. The dollar balance alone is not the whole account.
+
+Q: Close Account never appears.
+A: A pending transfer, a negative balance, or an open dispute hides it. Clear those, then ask support from the profile menu.
+
+Q: I still get emails.
+A: The account is not closed yet. Signing out keeps the profile. Repeat the close flow.
+
+Official help: Cash App · Close account, https://cash.app/help/us/en-us/3139-close-account
+
+## How to Delete Your Telegram Account
+
+URL: https://how-to-do.one/guide/delete-telegram/
+Published: 2026-03-27
+
+Delete the account from Settings so the number can leave Telegram, not only this phone.
+
+Telegram ties the account to your phone number. Deleting the app on one phone leaves the chats on Telegram's servers and on your other devices.
+
+1. Open Settings, then Privacy and Security or the account row: The delete control sits near the bottom of Settings, or under Privacy depending on the version. It is labeled Delete Account.
+2. Read what disappears: Your messages in ordinary chats are removed for you. People may still have their copy of what you sent. Channels you own may need a new owner first.
+3. Confirm with the number: Telegram asks you to confirm. This starts deletion. It is not the inactivity timer in Privacy, which only deletes an unused account months later.
+4. Stop signing back in: A login with the same number during the short window can cancel the deletion. Leave the code unread if you want the account gone.
+
+Result: The account is scheduled for deletion and other devices are signed out.
+
+Good to know: Secret chats live on the devices. Deleting the account does not edit a copy someone already saved.
+
+Q: I only wanted this phone removed.
+A: Settings, Devices, and terminate the session. Delete Account is for the whole number.
+
+Q: The number still shows as on Telegram.
+A: Contacts cache that. After deletion finishes, a new message to the number should fail or offer a fresh account.
+
+Official help: Telegram · FAQ, https://telegram.org/faq
+
+## How to Delete Your Reddit Account
+
+URL: https://how-to-do.one/guide/delete-reddit/
+Published: 2026-04-08
+
+Close the account from Reddit's website while signed in, after you save anything you want to keep.
+
+The Reddit app is a poor place to delete an account. The setting lives on the website. Posts may remain in some form even after the profile is removed, so delete the ones you care about first if the site still lets you.
+
+1. Sign in on reddit.com: Use a browser. Confirm the username in the corner. A second saved login is easy to delete by mistake.
+2. Open the account settings: Go to Settings, then Account. The deactivate or delete area is at the bottom of that page.
+3. Delete and enter the password: Choose delete, type the username and password, and confirm. Reddit may email a link. Use that link.
+4. Do not sign in again: A login can interrupt a deletion that is still processing. Wait for the email that says the account is deleted.
+
+Result: The username no longer signs in and the profile is gone after Reddit finishes the delete.
+
+Good to know: Deactivate, when offered, is reversible. Delete is the one that removes the account.
+
+Q: My old posts are still up.
+A: Some content can remain after the user is gone, often with the name removed. Delete important posts before you close the account.
+
+Q: I signed in with Google and have no password.
+A: Set a password on the account first, from the same settings page, then run the delete.
+
+Official help: Reddit · How do I delete my account?, https://support.reddithelp.com/hc/en-us/articles/204579509-How-do-I-delete-my-account
+
+## How to Delete Your TikTok Account
+
+URL: https://how-to-do.one/guide/delete-tiktok/
+Published: 2026-05-23
+
+Start deletion inside the app and confirm it before the waiting period ends.
+
+TikTok does not delete the account when you remove the app. The control is under Account in settings, and signing in again during the wait cancels it.
+
+1. Download a copy if you want one: Settings, Account, Download your data. Request the file before you delete. Videos saved only in the app are not a backup.
+2. Open Deactivate or delete: Settings and privacy, Account, Deactivate or delete account. Choose Delete, not Deactivate.
+3. Confirm: Pick a reason if asked and confirm. TikTok starts a short waiting period and signs you out.
+4. Stay signed out: Opening the app and logging in during that window restores the account. Leave it until the period ends.
+
+Result: The account is in the deletion window and will close if you do not sign back in.
+
+Good to know: Deactivate hides the profile and is reversible. Only Delete starts the removal.
+
+Q: Someone else still has my video.
+A: Duet and download copies are theirs. Deletion removes your account, not every copy on another phone.
+
+Q: I cannot find Delete.
+A: Update the app. The row is Deactivate or delete account, then a second choice for Delete.
+
+Official help: TikTok · Delete your account, https://support.tiktok.com/en/account-and-privacy/deleting-an-account/deleting-an-account
+
+## How to Fix a Slow Mac Startup
+
+URL: https://how-to-do.one/guide/slow-boot-mac/
+Published: 2026-06-04
+
+See which login items delay the desktop, then remove the ones you do not need at boot.
+
+A slow start is often login items and a full disk, not a failing Mac. Change those before you reinstall macOS.
+
+1. Open Login Items: System Settings, General, Login Items. Look at the apps allowed to open at login. Switch off updaters, chat apps, and launchers you can open yourself later.
+2. Free some disk space: Apple menu, System Settings, General, Storage. A disk that is nearly full makes the first minutes after login feel stuck. Remove large files you have copied elsewhere.
+3. Restart once and time it: Shut down fully, wait a few seconds, and turn it on. Note whether the delay is the Apple logo or the desktop filling with windows.
+4. Update macOS if the logo itself is the wait: A long logo, then a normal desktop, can be a pending update. Install it and restart again before you assume the drive is failing.
+
+Result: The desktop appears without a long row of apps launching first.
+
+Good to know: Safe Mode is the test when a login item will not stay off. Shut down, hold the power button until the options appear, pick the disk, hold Shift, and continue in Safe Mode. Then restart normally.
+
+Q: It spins only after I sign in.
+A: That is login items and apps reopening windows. Turn on close-windows-when-quitting behavior by deselecting reopen windows in the shutdown dialog.
+
+Q: The logo takes many minutes every time.
+A: Back up, then check the disk with Disk Utility First Aid. A repeatedly slow logo is the point to ask Apple or a shop, not to keep deleting apps.
+
+Official help: Apple · Remove login items to resolve startup problems, https://support.apple.com/guide/mac-help/remove-login-items-resolve-startup-problems-mh21210/mac
+
+## How to Fix a Phone Screen That Will Not Respond
+
+URL: https://how-to-do.one/guide/unresponsive-touch/
+Published: 2026-07-15
+
+Rule out a case, moisture, and a frozen system before you assume the glass is dead.
+
+A screen that ignores taps is sometimes a frozen phone, a wet port, or a protector that has lifted. Restart before you book a repair.
+
+1. Clean and uncover it: Take off the case and a loose screen protector. Dry the glass. A drop of water on the glass makes touches land in the wrong place.
+2. Force a restart: On a Face ID iPhone, quickly press volume up, volume down, then hold the side button until the Apple logo. On older phones, hold the side and a volume button, or the top and Home button, until the logo.
+3. Update if you can get in: After it boots, install a pending iOS update. If only part of the glass fails, note which edge. A dead strip after a drop is physical.
+4. Stop if the logo never appears or touches stay dead: A screen that stays blank or never accepts a tap after a restart needs service. Back up if the phone still connects to a computer.
+
+Result: The screen answers taps again, or you know it needs a repair.
+
+Good to know: A wet charging port can disable the touchscreen until it dries. Leave the phone unplugged in open air. Do not put it in rice and keep charging it.
+
+Q: Only the edges fail.
+A: That pattern is usually the display, not software. A restart will not redraw a cracked digitizer.
+
+Q: AssistiveTouch still works.
+A: The software is alive and the glass is the problem. Use AssistiveTouch only long enough to back up.
+
+Official help: Apple · If the screen isn’t working on iPhone or iPad, https://support.apple.com/en-us/102567
+
+## How to Fix a Laptop That Overheats
+
+URL: https://how-to-do.one/guide/overheating/
+Published: 2026-08-06
+
+Give the vents air, close the runaway app, and only then think about dust.
+
+Most hot laptops are blocked vents or one app using the processor. Opening the case is the later step.
+
+1. Put it on a hard surface: A duvet and a lap block the intake. Use a table. Make sure a sleeve or a sticker is not covering the side vent.
+2. Find the hot app: Open Task Manager or Activity Monitor and sort by CPU. Quit the app at the top if you do not need it. A browser with a pile of tabs is a common cause.
+3. Update and restart: Install the current system update and restart. An stuck update process can pin the CPU for hours.
+4. Clean the vent from the outside: Shut down, unplug, and blow across the vent from the outside. If it still overheats on a desk with nothing heavy running, a shop should clean the fan. Do not pry the bottom off while it is plugged in.
+
+Result: The fan settles after the heavy app quits, and the laptop is no longer sitting on bedding.
+
+Good to know: A laptop that only gets hot while charging and playing a game is often working as designed. The problem is heat when it is idle.
+
+Q: It shuts down on its own.
+A: That is thermal protection. Keep using it on a desk after the steps above. Repeated shutdowns mean the fan or paste needs service.
+
+Q: Should I undervolt it?
+A: Not as a first step. Air and a quiet CPU fix the usual case without a tool that can make the machine unstable.
+
+
+## How to Save Audio from YouTube Legally
+
+URL: https://how-to-do.one/guide/youtube-mp3/
+Published: 2026-02-06
+
+Use offline saves inside YouTube, or a file you already have the right to keep.
+
+A site that turns any YouTube link into an mp3 is not the legal path. YouTube and the music services already have offline listening for people who are allowed to hear the track.
+
+1. If the video is yours: Open YouTube Studio and use the download on that video. You already have the file you uploaded.
+2. If you want to listen later: YouTube Premium can download videos for offline play inside the YouTube app. The file stays in the app and expires if you cancel. That is the listen-later feature.
+3. If it is a song: Stream or buy it in a music service, or play a copy you own. Ripping someone else's upload is not covered by the offline button.
+4. Skip converter sites: Those pages ask you to paste a link and then push a download full of ads. They are not YouTube's download, and you do not control what else they save.
+
+Result: You can listen later without sending the video to a converter site.
+
+Good to know: A download button on YouTube itself, when the creator or YouTube shows one, is the other legitimate control. Use that button, not a lookalike.
+
+Q: Premium downloads are not mp3 files.
+A: They play inside YouTube. That is the offline feature YouTube offers. It is not a file you drop into another app.
+
+Q: I recorded the audio myself.
+A: A recording you made, and have the right to keep, can be exported from the app you recorded it in. That is separate from downloading someone else's video.
+
+Official help: Google · Watch videos offline with YouTube Premium, https://support.google.com/youtube/answer/11977233?hl=en
+
+## How to Share Your Location on iPhone
+
+URL: https://how-to-do.one/guide/share-location/
+Published: 2026-03-18
+
+Share once from Maps, or keep sharing with one person in Find My.
+
+There are two shares. Maps can send where you are right now. Find My can keep sharing with a contact until you turn it off.
+
+1. Turn Location Services on: Settings, Privacy & Security, Location Services. Find My and Maps need permission while you use them.
+2. Send a one-time pin: Open Maps, tap the blue dot, and share your location from that card. Pick a contact. That message is a snapshot, not a live track.
+3. Or share live in Find My: Open Find My, People, Start Sharing Location. Choose the person and how long. They need a device that can accept the share.
+4. Stop it: In Find My, tap the person and Stop Sharing. A Maps pin you already sent cannot be pulled out of their messages, but it does not keep updating.
+
+Result: The person you picked can see the share, and you can stop it.
+
+Good to know: Share My Location in Settings, your name, Find My, is the master switch. If it is off, the People tab cannot start a share.
+
+Q: They see an old street.
+A: The phone last updated indoors. Open Find My once outside and wait a minute.
+
+Q: I do not want this on for my Apple ID.
+A: Turn Share My Location off. Family members who already had access lose the live update.
+
+Official help: Apple · Share your location with iPhone, https://support.apple.com/en-us/105104
+
+## How to Unpair an Apple Watch
+
+URL: https://how-to-do.one/guide/unpair-apple-watch/
+Published: 2026-04-25
+
+Unpair from the Watch app so the backup is saved and Activation Lock is cleared.
+
+Unpair is the clean way to move a watch to another phone or to sell it. Erasing on the watch alone can leave Activation Lock.
+
+1. Keep the watch near the iPhone: Bluetooth on, watch on your wrist or charger. Open the Watch app.
+2. Open All Watches: Tap All Watches at the top, then the info button next to this watch.
+3. Tap Unpair Apple Watch: Confirm. Enter the Apple ID password if asked. The iPhone saves a backup and tells the watch to erase.
+4. Wait for the animation: When the watch shows the start screen, it is ready for a new phone. On a cellular model, choose whether to keep the plan.
+
+Result: The watch is erased, the iPhone forgets it, and a backup exists for a later pair.
+
+Good to know: If the watch is lost, use Find My to erase it instead. Unpair needs the watch nearby.
+
+Q: Unpair fails halfway.
+A: Put the watch on the charger, toggle Bluetooth, and try again. If the watch is already wiped, remove it from iCloud.com so the lock clears.
+
+Q: Where is the backup?
+A: On the iPhone that unpaired it. A new pairing with that phone can restore it. A different phone will not see that backup.
+
+Official help: Apple · Unpair and erase your Apple Watch, https://support.apple.com/en-us/108372
+
+## How to Block Someone on TikTok
+
+URL: https://how-to-do.one/guide/block-tiktok/
+Published: 2026-05-11
+
+Block from their profile so they cannot message you or see your videos as themselves.
+
+Block is on the profile share menu. Restrict is a quieter option that limits comments without the same break.
+
+1. Open their profile: Tap the name from a comment, a message, or search. You need the profile, not only a video.
+2. Open the share arrow: Tap the arrow at the top, then Block. Confirm.
+3. Check the result: Their follow should drop, and new comments from that account stop. You will not see their videos in the usual way while signed in.
+4. Unblock later from settings if you want: Settings, Privacy, Block list. Remove them there. They are not told that you blocked them by a special alert, but they can tell they lost access.
+
+Result: Their profile says blocked, and they disappear from your followers.
+
+Good to know: Blocking does not delete a screen recording they already made. Report the video as well if it breaks TikTok's rules.
+
+Q: They made a second account.
+A: Block that profile too. A block is per account, not per person.
+
+Q: I only wanted fewer comments.
+A: Use Restrict on the same menu. They can comment, and you choose whether the comment is visible.
+
+Official help: TikTok · Blocking users, https://support.tiktok.com/en/using-tiktok/followers-and-following/blocking-the-users
+
+## How to Open a Magnet Link
+
+URL: https://how-to-do.one/guide/magnet-links/
+Published: 2026-01-15
+
+Hand a magnet link to a download client when the file is one you are allowed to have.
+
+A magnet link is an address, not the file. A download client turns it into a transfer. Use it for files the publisher actually offers that way, such as a Linux image or a Creative Commons download. It is not a path for someone else's movie or album.
+
+1. Install a client you choose: Pick a mainstream download client from its own site and install it. The first launch usually offers to handle magnet links.
+2. Allow the browser to open it: Click a magnet link from the project that published the file. The browser asks which app should open magnet addresses. Choose the client and allow it.
+3. Start the transfer: The client shows the file name and size. Confirm it matches what the publisher described, then start it. Save into a folder you can find later.
+4. Stop if it is not your file to take: Close the client if the name is a commercial work you do not have a right to copy. A magnet link does not make that copy legal.
+
+Result: The browser opens your download client for a file you have the right to save.
+
+Good to know: If the browser downloads a tiny text file instead of opening the app, the magnet handler is not set. Open the client and use its add-link box, or set the browser permission again.
+
+Q: Nothing happens when I click.
+A: The browser blocked the external app. Allow magnet links in the site permission, or paste the link into the client's add box.
+
+Q: The transfer sits at zero.
+A: Nobody is sharing that exact file right now, or a firewall is blocking the client. That is a dead transfer, not a broken link format.
+
+
+## How to Declutter Digital Files
+
+URL: https://how-to-do.one/guide/declutter-files/
+Published: 2026-08-14
+
+Sort one folder, delete exact duplicates, and stop the desktop from being the inbox.
+
+A full cleanup of every disk in one sitting stalls. Empty the incoming folders first. Those are where the clutter actually grows.
+
+1. Start with Downloads and the desktop: Sort by date. Move anything you still need into Documents, inside a folder named for the year or the project. Delete installers you already ran.
+2. Trash exact duplicates: Sort by name or size. Two files with the same name and size, ending in 'copy', can go once you open one and recognize it. Do not delete the only copy of a scan or a tax PDF.
+3. Empty the bin after you look: The recycle bin and the Mac Bin still hold the files. Empty them when the moved folders look right, not before.
+4. Give new files one landing spot: Once a week, clear Downloads the same way. A second system of tags can wait. The weekly pass is what keeps the folder small.
+
+Result: Downloads and the desktop have a place for new files, and obvious duplicates are gone.
+
+Good to know: Photos belong in the photo library, not in a pile of exported duplicates. Import the ones you want and delete the exports.
+
+Q: I am afraid to delete anything.
+A: Move first, into a folder called Review. Delete that folder next month if you never opened it.
+
+Q: Cloud storage is also full.
+A: The same Downloads folder is often synced. Cleaning the local folder cleans the copy in the cloud after it syncs.
+
+Official help: Microsoft · Free up drive space in Windows, https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows

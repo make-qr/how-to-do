@@ -43,6 +43,9 @@ a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 button, input, textarea { font: inherit; color: inherit; }
 h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+main > .kicker:first-child, .static > .kicker { padding-top: 22px; }
+.side-box .section-label { margin: 0 0 4px; text-align: left; }
 ::selection { background: var(--accent); color: var(--pill-on-fg); }
 
 .header {
@@ -58,12 +61,15 @@ h1, h2, h3, p { margin: 0; }
   border-bottom: 1px solid var(--line);
 }
 .logo {
-  font-weight: 700;
-  font-size: 26px;
-  letter-spacing: -0.04em;
   color: var(--accent);
   flex: none;
 }
+.logo svg { display: block; }
+.logo-dash { stroke: #e09a12; }
+html[data-theme="dark"] .logo-dash { stroke: #ffc24b; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 60; padding: 10px 14px; border-radius: 10px; background: var(--pill-on); color: var(--pill-on-fg); }
+.skip:focus { top: 12px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .nav {
   display: flex;
   gap: 6px;
@@ -175,6 +181,9 @@ h1 {
   flex: none;
 }
 .chip-color { width: 42px; height: 28px; }
+.chip-color, .swatch-color { display: grid; place-items: center; }
+.chip-color svg, .swatch-color svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.swatch-color svg { width: 30px; height: 30px; }
 .preview-card {
   position: relative;
   display: flex;
@@ -184,7 +193,7 @@ h1 {
   overflow: hidden;
   aspect-ratio: 16/9;
   background: #10233c;
-  box-shadow: 0 0 48px color-mix(in srgb, #fff 35%, transparent), var(--shadow);
+  box-shadow: var(--shadow);
 }
 .preview-card .cover { position: absolute; inset: 0; }
 .side-list h2 { font-size: 16px; font-weight: 650; margin: 0 0 8px; text-align: right; }
@@ -205,7 +214,11 @@ h1 {
   color: var(--muted);
   margin: 32px 0 12px;
   font-size: 14px;
+  font-weight: 600;
 }
+.section-label.start { text-align: left; }
+.article .meta { color: var(--muted); }
+.article .meta a, .prose a, .static p a:not(.btn) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .tiles, .swatches { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 8px 0 18px; }
 .tile, .swatch { width: 148px; text-align: center; }
 .swatch a, .tile a { flex-direction: column; gap: 6px; text-align: center; }
@@ -234,7 +247,7 @@ h1 {
 .shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 18, 36, 0.08) 30%, rgba(8, 18, 36, 0.88) 100%);
+  background: linear-gradient(180deg, rgba(8, 18, 36, 0.05) 20%, rgba(8, 18, 36, 0.78) 62%, rgba(8, 18, 36, 0.92) 100%);
 }
 .overlay-copy { position: relative; z-index: 1; margin-top: auto; padding: 18px; color: #fff; }
 .overlay-title { font-weight: 600; letter-spacing: -0.02em; font-size: 28px; line-height: 1.15; color: #fff; }
@@ -255,7 +268,7 @@ h1 {
 .pill.solid { background: var(--pill-on); color: var(--pill-on-fg); }
 .pill.ghost { background: var(--pill); color: var(--muted); }
 .overlay-copy .pill.ghost, .cover .pill.ghost {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(8, 18, 36, 0.72);
   color: #fff;
 }
 
@@ -287,9 +300,9 @@ h1 {
 .series-desc { color: var(--muted); margin: 8px 0 12px; font-size: 14.5px; }
 .series-item { display: block; color: var(--accent); font-size: 14px; padding: 3px 0; }
 .plain-card { padding: 18px; }
-.plain-card h3 { font-weight: 650; font-size: 22px; margin-bottom: 6px; }
+.plain-card h2 { font-weight: 650; font-size: 22px; margin-bottom: 6px; }
 .plain-card p { color: var(--muted); }
-.plain-card:hover h3 { color: var(--accent); }
+.plain-card:hover h2 { color: var(--accent); }
 
 .newsletter { margin-top: 36px; }
 .newsletter-card {
@@ -325,6 +338,7 @@ h1 {
   background: var(--pill-on);
   padding: 0 16px;
 }
+.btn.link { display: inline-grid; place-items: center; flex: none; }
 .fine { color: var(--faint); font-size: 12px; text-align: center; }
 
 .footer {
@@ -363,13 +377,19 @@ h1 {
   background: var(--pill);
 }
 .guide-hero img { width: 100%; height: 100%; object-fit: cover; }
-.outcome {
+.quick {
   margin: 18px 0;
   padding: 12px 14px;
   border-left: 3px solid var(--accent);
   background: var(--pill);
   color: var(--fg);
 }
+.quick h2 { font-size: 16px; font-weight: 700; }
+.quick ol { margin: 6px 0 8px; padding-left: 22px; }
+.quick li { margin: 3px 0; }
+.quick a:hover { color: var(--accent); }
+.quick p { color: var(--muted); }
+.step { scroll-margin-top: 90px; }
 .prose p, .static p, .static li { color: var(--muted); }
 .prose p { margin: 0 0 14px; }
 .step { margin: 26px 0; }
@@ -396,23 +416,20 @@ h1 {
 }
 .faq { margin-top: 28px; }
 .faq h2 { font-weight: 560; font-size: 28px; letter-spacing: -0.02em; }
-.faq .section-sub { text-align: left; margin: 0 0 4px; color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.faq-item h3 { font-size: 16px; font-weight: 650; }
 .faq-item { border-top: 1px solid var(--line); }
-.faq-item button {
-  width: 100%;
-  text-align: left;
-  background: transparent;
-  border: 0;
+.faq-item summary {
   padding: 14px 0;
-  font-size: 16px;
-  font-weight: 650;
+  list-style: none;
   cursor: pointer;
   display: flex;
   justify-content: space-between;
   gap: 12px;
 }
-.faq-item p { display: none; color: var(--muted); padding: 0 0 14px; }
-.faq-item.open p { display: block; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; font-weight: 650; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { color: var(--muted); padding: 0 0 14px; }
 .side-box {
   position: sticky;
   top: 88px;
@@ -422,7 +439,7 @@ h1 {
   padding: 16px;
   box-shadow: var(--shadow);
 }
-.side-box h3 { font-weight: 650; font-size: 20px; margin: 4px 0 6px; }
+.side-box h2 { font-weight: 650; font-size: 20px; margin: 4px 0 6px; }
 .side-box ol { margin: 10px 0 0; padding-left: 18px; }
 .side-box li { margin: 8px 0; }
 .side-box a:hover { color: var(--accent); }

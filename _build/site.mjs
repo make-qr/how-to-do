@@ -1,53 +1,220 @@
 import { readFileSync, mkdirSync, writeFileSync, existsSync } from "node:fs";
 import { createContext, runInContext } from "node:vm";
 import { fileURLToPath } from "node:url";
+import { official, alts } from "./extras.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
 const origin = "https://how-to-do.one";
-const context = createContext({ window: {}, URLSearchParams });
+const context = createContext({ window: {}, URLSearchParams, console });
 for (const file of ["js/data.js", "js/more.js", "js/app.js"]) {
   runInContext(readFileSync(file, "utf8"), context, { filename: file });
 }
 
 const { SITE, renderPage } = context.window;
-const template = readFileSync("_build/page.html", "utf8");
+const { categories, series, guides } = SITE;
+for (const guide of guides) {
+  guide.alt = alts[guide.image || guide.slug];
+  if (!guide.alt) throw new Error(`No alt text for the photo in ${guide.slug}`);
+  if (!guide.sources?.length) guide.official = official[guide.slug];
+}
+
+const template = readFileSync("_build/page.html", "utf8").replace(/\r\n/g, "\n");
 const pages = [
   "/", "/guides/", "/topics/", "/about/", "/contact/", "/privacy/", "/terms/", "/rss/",
-  ...SITE.categories.map(({ slug }) => `/category/${slug}/`),
-  ...SITE.series.map(({ slug }) => `/series/${slug}/`),
-  ...SITE.guides.map(({ slug }) => `/guide/${slug}/`)
+  ...categories.map(({ slug }) => `/category/${slug}/`),
+  ...series.map(({ slug }) => `/series/${slug}/`),
+  ...guides.map(({ slug }) => `/guide/${slug}/`)
 ];
+
+const guideUrl = ({ slug }) => `${origin}/guide/${slug}/`;
+const photoUrl = (guide) => `${origin}/assets/img/${guide.image || guide.slug}.jpg`;
+const categoryName = (slug) => categories.find((c) => c.slug === slug)?.name;
+const guideAt = (route) => guides.find((g) => route === `/guide/${g.slug}/`);
+const byDate = [...guides].sort((a, b) => b.date.localeCompare(a.date));
+const summary = `${guides.length} plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.`;
 
 function escapeHtml(value) {
   return value.replaceAll("&", "&amp;").replaceAll('"', "&quot;")
     .replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 }
 
-for (const route of pages) {
-  const { html, title, description } = renderPage(route);
-  const output = template
-    .replace(/<title>.*?<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
-    .replace(/<meta name="description" content="[^"]*">/, () =>
-      `<meta name="description" content="${escapeHtml(description)}">\n  <link rel="canonical" href="${origin}${route}">`)
-    .replace('<main id="app"></main>', () => `<main id="app">${html}</main>`);
-  const directory = "." + route;
-  mkdirSync(directory, { recursive: true });
-  writeFileSync(directory + "index.html", output.replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, ""));
+// The guides a list page shows, or nothing for other pages.
+function listed(route) {
+  const [kind, slug] = route.split("/").filter(Boolean);
+  if (!kind || kind === "guides" || kind === "topics") return guides;
+  if (kind === "category") return guides.filter((g) => g.category === slug);
+  if (kind === "series") return guides.filter((g) => g.series === slug);
 }
 
-const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...pages.map(route => `  <url><loc>${origin}${route}</loc></url>`),
-  "</urlset>", ""].join("\n");
-writeFileSync("sitemap.xml", sitemap);
-writeFileSync("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+function structuredData(route, title, description) {
+  const url = origin + route;
+  const [kind, slug] = route.split("/").filter(Boolean);
+  const publisher = { "@id": `${origin}/#organization` };
+  const website = { "@id": `${origin}/#website` };
+  const graph = [
+    {
+      "@type": "Organization", "@id": publisher["@id"], name: "how-to-do", url: `${origin}/`,
+      logo: { "@type": "ImageObject", url: `${origin}/assets/brand/icon-512.png`, width: 512, height: 512 }
+    },
+    {
+      "@type": "WebSite", "@id": website["@id"], name: "how-to-do", alternateName: "how-to-do.one",
+      url: `${origin}/`, description: summary, inLanguage: "en", publisher
+    }
+  ];
+  const trail = [["Home", "/"]];
+  const guide = guideAt(route);
+
+  if (guide) {
+    trail.push([categoryName(guide.category), `/category/${guide.category}/`], [guide.title, route]);
+    const references = [...(guide.sources || []).map((s) => s.url), ...(guide.official || []).map(([, link]) => link)];
+    graph.push({
+      "@type": "TechArticle", "@id": `${url}#article`, headline: guide.title, description: guide.dek,
+      image: photoUrl(guide), datePublished: guide.date, dateModified: guide.date, inLanguage: "en",
+      author: publisher, publisher, isPartOf: website, mainEntityOfPage: url,
+      articleSection: categoryName(guide.category),
+      ...(references.length && { citation: references })
+    }, {
+      "@type": "HowTo", "@id": `${url}#howto`, name: guide.title, description: guide.intro,
+      image: photoUrl(guide), totalTime: `PT${guide.minutes}M`,
+      step: guide.steps.map((step, i) => ({
+        "@type": "HowToStep", position: i + 1, name: step.h, text: step.p, url: `${url}#step-${i + 1}`
+      }))
+    }, {
+      "@type": "FAQPage", "@id": `${url}#faq`,
+      mainEntity: guide.faqs.map((f) => ({
+        "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a }
+      }))
+    });
+  } else {
+    const list = listed(route);
+    const type = list ? "CollectionPage" : { about: "AboutPage", contact: "ContactPage" }[kind] || "WebPage";
+    graph.push({
+      "@type": type, "@id": `${url}#page`, url, name: title, description, inLanguage: "en",
+      isPartOf: website, publisher,
+      ...(list && {
+        mainEntity: {
+          "@type": "ItemList", numberOfItems: list.length,
+          itemListElement: list.map((g, i) => ({
+            "@type": "ListItem", position: i + 1, url: guideUrl(g), name: g.title
+          }))
+        }
+      })
+    });
+    if (kind === "category" || kind === "series") {
+      const { name } = [...categories, ...series].find((item) => item.slug === slug);
+      trail.push(["Topics", "/topics/"], [name, route]);
+    } else if (kind) {
+      trail.push([title.split(" · ")[0], route]);
+    }
+  }
+  if (trail.length > 1) {
+    graph.push({
+      "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`,
+      itemListElement: trail.map(([name, path], i) => ({
+        "@type": "ListItem", position: i + 1, name, item: origin + path
+      }))
+    });
+  }
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c");
+}
+
+function seoTags(route, title, description) {
+  const guide = guideAt(route);
+  const property = (name, value) => `<meta property="${name}" content="${escapeHtml(value)}">`;
+  return [
+    `<link rel="canonical" href="${origin}${route}">`,
+    `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">`,
+    property("og:site_name", "how-to-do"),
+    property("og:type", guide ? "article" : "website"),
+    property("og:locale", "en_US"),
+    property("og:url", origin + route),
+    property("og:title", guide ? guide.title : title),
+    property("og:description", description),
+    property("og:image", guide ? photoUrl(guide) : `${origin}/assets/brand/og.png`),
+    property("og:image:alt", guide ? guide.alt : "how-to-do: how to do it, step by step"),
+    ...(guide ? [
+      property("article:published_time", guide.date),
+      property("article:section", categoryName(guide.category))
+    ] : [property("og:image:width", "1200"), property("og:image:height", "630")]),
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<script type="application/ld+json">${structuredData(route, title, description)}</script>`
+  ].join("\n  ");
+}
+
+function build({ html, title, description }, head) {
+  return template
+    .replace(/<title>.*?<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, () => `<meta name="description" content="${escapeHtml(description)}">`)
+    .replace("<!--seo-->", () => head)
+    .replace('<main id="app"></main>', () => `<main id="app">${html}</main>`)
+    .replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, "");
+}
 
 for (const route of pages) {
-  const output = readFileSync("." + route + "index.html", "utf8");
-  for (const [, target] of output.matchAll(/(?:href|src)="(\/(?!\/)[^"?]+)(?:\?[^"]*)?"/g)) {
-    const file = "." + target + (target.endsWith("/") ? "index.html" : "");
-    if (!existsSync(file)) throw new Error(`Broken link in ${route}: ${target}`);
+  const page = renderPage(route);
+  mkdirSync("." + route, { recursive: true });
+  writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description)));
+}
+writeFileSync("404.html", build(renderPage("/not-found/"), '<meta name="robots" content="noindex">'));
+
+// Search and filters only need the guide list, not the full text.
+const index = {
+  categories, series,
+  guides: guides.map(({ slug, title, dek, category, series, minutes, stepsCount, level, date, tone, image }) =>
+    ({ slug, title, dek, category, series, minutes, stepsCount, level, date, tone, image }))
+};
+writeFileSync("js/index.js", `window.SITE=${JSON.stringify(index)};\n`);
+
+const newest = (list) => list.reduce((latest, g) => (g.date > latest ? g.date : latest), "");
+writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+  ...pages.map((route) => {
+    const guide = guideAt(route);
+    const date = guide ? guide.date : newest(listed(route) || []);
+    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>` : ""}</url>`;
+  }),
+  "</urlset>", ""].join("\n"));
+writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
+
+writeFileSync("feed.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
+  '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+  `<title>how-to-do</title><link>${origin}/</link><description>${escapeHtml(summary)}</description><language>en</language>`,
+  `<atom:link href="${origin}/feed.xml" rel="self" type="application/rss+xml"/>`,
+  ...byDate.slice(0, 20).map((g) => `<item><title>${escapeHtml(g.title)}</title><link>${guideUrl(g)}</link><guid>${guideUrl(g)}</guid><pubDate>${new Date(g.date + "T00:00:00Z").toUTCString()}</pubDate><category>${escapeHtml(categoryName(g.category))}</category><description>${escapeHtml(g.dek)}</description></item>`),
+  "</channel></rss>", ""].join("\n"));
+
+writeFileSync("site.webmanifest", JSON.stringify({
+  name: "how-to-do", short_name: "how-to-do", description: summary, start_url: "/", display: "browser",
+  background_color: "#eef4fb", theme_color: "#1558b0",
+  icons: [
+    { src: "/assets/brand/icon-192.png", sizes: "192x192", type: "image/png" },
+    { src: "/assets/brand/icon-512.png", sizes: "512x512", type: "image/png" },
+    { src: "/assets/brand/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" }
+  ]
+}, null, 2) + "\n");
+
+// Plain-text versions for AI assistants
+writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers one task, with a quick answer, numbered steps, and common questions.`, "",
+  `Full text of every guide: ${origin}/llms-full.txt`, "",
+  ...categories.flatMap((c) => [`## ${c.name}`, "",
+    ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
+  "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
+writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
+  ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, "", g.dek, "", g.intro, "",
+    ...g.steps.map((s, i) => `${i + 1}. ${s.h}: ${s.p}`), "", `Result: ${g.outcome}`, "", `Good to know: ${g.tip}`, "",
+    ...g.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
+    ...(g.sources || []).map((s) => `Source: ${s.label}, ${s.url}`),
+    ...(g.official || []).map(([label, url]) => `Official help: ${label}, ${url}`), ""])].join("\n"));
+
+for (const file of [...pages.map((route) => `.${route}index.html`), "./404.html"]) {
+  const output = readFileSync(file, "utf8");
+  const targets = [
+    ...[...output.matchAll(/(?:href|src)="(\/(?!\/)[^"?#]*)(?:[?#][^"]*)?"/g)].map((m) => m[1]),
+    ...[...output.matchAll(/srcset="([^"]+)"/g)].flatMap((m) => m[1].split(", ").map((part) => part.split(" ")[0]))
+  ];
+  for (const target of targets) {
+    if (!existsSync("." + target + (target.endsWith("/") ? "index.html" : ""))) throw new Error(`Broken link in ${file}: ${target}`);
   }
 }
-console.log(`Generated and checked ${pages.length} pages with sitemap.`);
+console.log(`Generated and checked ${pages.length} pages with sitemap, feed, and llms.txt.`);

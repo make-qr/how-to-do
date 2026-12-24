@@ -51,7 +51,7 @@
     series: "tech-troubleshooting",
     minutes: 12,
     level: "Hard",
-    date: "2026-09-18",
+    date: "2026-12-11",
     tone: 2,
     mark: "Java",
     outcome: "The app reports a Java version the vendor lists as fixed, after a restart.",
@@ -77,7 +77,7 @@
     series: "tech-troubleshooting",
     minutes: 12,
     level: "Hard",
-    date: "2026-09-18",
+    date: "2026-12-11",
     tone: 3,
     mark: "Ruby",
     outcome: "ruby -v, inside the app's environment, shows the fixed release.",
@@ -91,6 +91,7 @@
     tip: "A container or deploy image can still be old after your laptop is fixed. Rebuild that image from the same updated Ruby.",
     faqs: [
       { q: "We do not run Ruby.", a: "Then this advisory is not about this machine. A gem folder left over from an old tutorial is not a running app." },
+      { q: "Which Ruby versions fix CVE-2026-132825?", a: "The CVE record lists Ruby 3.3.14, 3.4.13, and 4.0.10 as the first fixed releases of each branch." },
       { q: "Bundle update changed a lot of gems.", a: "Update the ones the advisory names. A blanket update can be a separate change you test on purpose." }
     ]
   });
@@ -103,7 +104,7 @@
     series: "tech-troubleshooting",
     minutes: 15,
     level: "Hard",
-    date: "2026-09-18",
+    date: "2026-12-11",
     tone: 4,
     mark: "Web",
     outcome: "nginx -v matches a release the advisory calls fixed, and the service has been reloaded.",
@@ -116,6 +117,7 @@
     ],
     tip: "If a host manages nginx for you, the fix is their update button or a ticket, not a binary you upload yourself.",
     faqs: [
+      { q: "Which nginx versions fix CVE-2026-123007?", a: "For open source nginx, the CVE record lists 1.30.7 and 1.31.9 as the first fixed releases. It affects configurations that use HTTP/2. A distro package can carry the fix under an older version number, so check your distro's advisory too." },
       { q: "The site is on shared hosting.", a: "You often cannot patch their nginx. Ask the host whether that CVE is already patched on the plan you use." },
       { q: "Reload failed the config test.", a: "The update did not invent that error. Fix the config line nginx names, then reload again. Do not leave the old binary in place to avoid the test." }
     ]
@@ -1029,5 +1031,12 @@
   if (missing.length || extra.length) {
     console.warn("guide mismatch", { missing, extra });
   }
+  // Photos that match the subject better than the file named after the guide.
+  Object.assign(map["delete-reddit"], { image: "blocked-you" });
+  Object.assign(map["delete-tiktok"], { image: "block-tiktok" });
+  Object.assign(map["tiktok-live"], { image: "unhide-apps" });
+  Object.assign(map["airpods-laptop"], { image: "reset-airpods" });
+  Object.assign(map["airpods-not-connecting-windows-11"], { image: "reset-airpods" });
+
   window.SITE.guides = order.map((slug) => map[slug]);
 })();
