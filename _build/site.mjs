@@ -7,17 +7,28 @@ process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
 const origin = "https://how-to-do.one";
 const context = createContext({ window: {}, URLSearchParams, console });
-for (const file of ["js/data.js", "js/more.js", "js/app.js"]) {
+for (const file of ["js/data.js", "js/more.js", "js/long.js", "js/app.js"]) {
   runInContext(readFileSync(file, "utf8"), context, { filename: file });
 }
 
 const { SITE, renderPage } = context.window;
 const { categories, series, guides } = SITE;
 for (const guide of guides) {
-  guide.alt = alts[guide.image || guide.slug];
+  guide.alt ||= alts[guide.image || guide.slug];
   if (!guide.alt) throw new Error(`No alt text for the photo in ${guide.slug}`);
   if (!guide.sources?.length) guide.official = official[guide.slug];
 }
+
+for (const guide of guides) {
+  for (const slug of guide.related || []) {
+    if (slug === guide.slug || !guides.some((g) => g.slug === slug)) throw new Error(`Bad related guide in ${guide.slug}: ${slug}`);
+  }
+}
+
+const plain = (text) => text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
+const stepText = (step) => [step.p, ...(step.more || [])].map(plain).join(" ");
+const sectionText = (s) => [`### ${s.h}`, "", ...(s.p || []).map(plain), ...(s.list || []).map((item) => `- ${plain(item)}`),
+  ...(s.table ? [s.table.head, s.table.head.map(() => "---"), ...s.table.rows].map((row) => `| ${row.join(" | ")} |`) : []), ""];
 
 const template = readFileSync("_build/page.html", "utf8").replace(/\r\n/g, "\n");
 const pages = [
@@ -75,10 +86,11 @@ function structuredData(route, title, description) {
       articleSection: categoryName(guide.category),
       ...(references.length && { citation: references })
     }, {
-      "@type": "HowTo", "@id": `${url}#howto`, name: guide.title, description: guide.intro,
+      "@type": "HowTo", "@id": `${url}#howto`, name: guide.title, description: guide.answer || guide.intro,
       image: photoUrl(guide), totalTime: `PT${guide.minutes}M`,
       step: guide.steps.map((step, i) => ({
-        "@type": "HowToStep", position: i + 1, name: step.h, text: step.p, url: `${url}#step-${i + 1}`
+        "@type": "HowToStep", position: i + 1, name: step.h, text: stepText(step), url: `${url}#step-${i + 1}`,
+        ...(step.fig && { image: `${origin}/assets/img/${step.fig.src}.jpg` })
       }))
     }, {
       "@type": "FAQPage", "@id": `${url}#faq`,
@@ -86,6 +98,13 @@ function structuredData(route, title, description) {
         "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a }
       }))
     });
+    if (guide.video) {
+      graph.push({
+        "@type": "VideoObject", "@id": `${url}#video`, name: guide.video.title, description: guide.dek,
+        uploadDate: guide.video.date, thumbnailUrl: `https://i.ytimg.com/vi/${guide.video.id}/hqdefault.jpg`,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${guide.video.id}`
+      });
+    }
   } else {
     const list = listed(route);
     const type = list ? "CollectionPage" : { about: "AboutPage", contact: "ContactPage" }[kind] || "WebPage";
@@ -172,7 +191,7 @@ writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   ...pages.map((route) => {
     const guide = guideAt(route);
     const date = guide ? guide.date : newest(listed(route) || []);
-    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>` : ""}</url>`;
+    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   "</urlset>", ""].join("\n"));
 writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
@@ -201,8 +220,10 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
-  ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, "", g.dek, "", g.intro, "",
-    ...g.steps.map((s, i) => `${i + 1}. ${s.h}: ${s.p}`), "", `Result: ${g.outcome}`, "", `Good to know: ${g.tip}`, "",
+  ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
+    ...(g.takeaways ? [...g.takeaways.map((t) => `- ${plain(t)}`), ""] : []),
+    ...g.steps.map((s, i) => `${i + 1}. ${s.h}: ${stepText(s)}`), "", `Result: ${g.outcome}`, "", `Good to know: ${g.tip}`, "",
+    ...(g.sections || []).flatMap(sectionText),
     ...g.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
     ...(g.sources || []).map((s) => `Source: ${s.label}, ${s.url}`),
     ...(g.official || []).map(([label, url]) => `Official help: ${label}, ${url}`), ""])].join("\n"));

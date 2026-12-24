@@ -536,3 +536,21 @@ h1 {
   .newsletter-inner { flex-direction: column; align-items: stretch; }
   .preview-card { aspect-ratio: 4/3; }
 }
+
+/* Longer guides */
+.quick .answer { color: var(--fg); margin: 4px 0 10px; }
+.shot { margin: 14px 0 4px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.shot figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.more { margin-top: 30px; }
+.more h2 { font-weight: 650; font-size: 22px; letter-spacing: -0.02em; margin-bottom: 8px; }
+.more ul { margin: 0 0 14px; padding-left: 22px; }
+.more li { color: var(--muted); margin: 6px 0; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.table-wrap table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 14px; }
+.table-wrap th, .table-wrap td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.table-wrap thead th { background: var(--pill); }
+.table-wrap tbody tr:last-child > * { border-bottom: 0; }
+.table-wrap td { color: var(--muted); }
+.video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; }
+.article > div { min-width: 0; }

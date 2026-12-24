@@ -8,6 +8,10 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 
+  // Turns [text](url) into a link. Everything else stays plain text.
+  const rich = (s) => esc(s).replace(/\[([^\]]+)\]\(((?:https:\/)?\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
+  const paras = (list) => (list || []).map((p) => `<p>${rich(p)}</p>`).join("");
+
   const catName = (slug) => catBy[slug]?.name || "";
   const haystack = (g) => (g.title + " " + g.dek + " " + seriesName(g.series)).toLowerCase();
   const seriesName = (slug) => (slug && seriesBy[slug]?.name) || "";
@@ -257,13 +261,30 @@
       <div class="guide-list" style="margin-top:22px">${list.map((g, i) => `<a class="list-row" href="${guideHref(g.slug)}">${cover(g)}<div><div class="pills"><span class="pill solid">${i + 1}</span><span class="pill ghost">${g.minutes} min</span></div><h2>${esc(g.title)}</h2><p>${esc(g.dek)}</p></div></a>`).join("")}</div>`;
   }
 
+  function figure({ src, alt, cap }) {
+    const base = `/assets/img/${src}`;
+    return `<figure class="shot"><img src="${base}-1200.webp" srcset="${base}-480.webp 480w, ${base}-1200.webp 1200w" sizes="(max-width: 980px) 100vw, 720px" width="1200" height="800" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${esc(cap)} Illustration; your screen may look a little different.</figcaption></figure>`;
+  }
+
+  function section(s, i) {
+    const cell = (tag, attrs = "") => (value) => `<${tag}${attrs}>${rich(value)}</${tag}>`;
+    return `<section class="block prose more" id="more-${i + 1}"><h2>${esc(s.h)}</h2>${paras(s.p)}
+      ${s.list ? `<ul>${s.list.map(cell("li")).join("")}</ul>` : ""}
+      ${s.table ? `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(s.h)}"><table><thead><tr>${s.table.head.map(cell("th", ' scope="col"')).join("")}</tr></thead><tbody>${s.table.rows.map(([first, ...rest]) => `<tr>${cell("th", ' scope="row"')(first)}${rest.map(cell("td")).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
+    </section>`;
+  }
+
+  function videoBlock(v) {
+    return `<section class="block video"><h2>Watch the steps</h2><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></section>`;
+  }
+
   function guidePage(slug) {
     const g = guideBy[slug];
     if (!g) return missing();
     const siblings = g.series ? inSeries(g.series) : inCat(g.category).slice(0, 6);
     // Start after this guide and wrap around, so every guide gets linked from others.
     const at = guides.indexOf(g);
-    const related = [...guides.slice(at + 1), ...guides.slice(0, at)].filter((x) => x.category === g.category || (g.series && x.series === g.series)).slice(0, 3);
+    const related = g.related ? g.related.map((s) => guideBy[s]) : [...guides.slice(at + 1), ...guides.slice(0, at)].filter((x) => x.category === g.category || (g.series && x.series === g.series)).slice(0, 3);
     return `
       <article class="article">
         <div>
@@ -278,13 +299,17 @@
           <p class="meta">By <a href="/about/">how-to-do</a> · <time datetime="${g.date}">${fmtDate(g.date)}</time> · ${g.stepsCount} steps</p>
           <section class="quick" aria-labelledby="quick">
             <h2 id="quick">Quick answer</h2>
+            ${g.answer ? `<p class="answer">${esc(g.answer)}</p>` : ""}
             <ol>${g.steps.map((step, i) => `<li><a href="#step-${i + 1}">${esc(step.h)}</a></li>`).join("")}</ol>
             <p>${esc(g.outcome)}</p>
           </section>
           <figure class="guide-hero">${photo(g, true, g.alt)}</figure>
-          <div class="prose"><p>${esc(g.intro)}</p></div>
-          ${g.steps.map((step, i) => `<section class="step" id="step-${i + 1}"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${esc(step.p)}</p></div></section>`).join("")}
+          <div class="prose"><p>${rich(g.intro)}</p></div>
+          ${g.takeaways ? `<section class="block prose more"><h2>Key points</h2><ul>${g.takeaways.map((t) => `<li>${rich(t)}</li>`).join("")}</ul></section>` : ""}
+          ${g.video ? videoBlock(g.video) : ""}
+          ${g.steps.map((step, i) => `<section class="step" id="step-${i + 1}"><h2><span class="step-no">${i + 1}</span>${esc(step.h)}</h2><div class="prose"><p>${rich(step.p)}</p>${paras(step.more)}</div>${step.fig ? figure(step.fig) : ""}</section>`).join("")}
           <div class="callout"><strong>Good to know. </strong>${esc(g.tip)}</div>
+          ${(g.sections || []).map(section).join("")}
           <section class="faq">
             <h2>Common questions</h2>
             ${g.faqs.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join("")}

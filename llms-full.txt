@@ -1,6 +1,221 @@
 # how-to-do: full guides
 
-> 50 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.
+> 53 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps.
+
+## How to Turn Off Mutual Friends on Snapchat
+
+URL: https://how-to-do.one/guide/turn-off-mutual-friends-snapchat/
+Published: 2026-12-24
+
+Hide your Mutual Friends list in Snapchat settings, then limit who finds you through shared contacts.
+
+Quick answer: To turn off Mutual Friends on Snapchat, open your profile, tap the gear icon for Settings, find Mutual Friends in the privacy settings, and switch off Show Mutual Friends. Your friends stay your friends. The list of friends you share with someone stops showing between the two of you.
+
+Snapchat announced Mutual Friends on November 17, 2026. It lets two people see the friends they share, right on each other’s profile. It’s off by default and only works when both people have opted in, so if you never agreed to it, you may have nothing to turn off. It’s easy to accept the prompt while looking at someone’s profile, though, so it’s worth a quick check.
+
+- The switch is called Show Mutual Friends. It’s in Settings, with the other privacy options.
+- Both people must have it on. If you turn yours off, the shared list stops showing for both of you.
+- Friend suggestions are a separate setting, called See Me in Find Friends.
+
+1. Open Snapchat settings: Tap your profile icon in the top corner, then tap the gear icon on your profile to open Settings. The steps are the same idea on iPhone and Android. If you don’t recognize the menus, update Snapchat from the App Store or Google Play first. This is a new feature, and an older version of the app may not have the setting yet.
+2. Find Mutual Friends in the privacy settings: Scroll to the privacy section and tap Mutual Friends. Snapchat’s help pages describe the section in two ways: one says Privacy Controls, and another puts it under App & Privacy → My Privacy & Data. If you see both names or neither, look for the group that also holds See My Location and View My Story. Mutual Friends sits with those options.
+3. Switch off Show Mutual Friends: Turn the Show Mutual Friends toggle off. Go back one screen and open it again to make sure it stayed off. Do you have a Public Profile? There’s a shortcut. Tap the edit icon on your profile and turn off the same toggle there.
+4. Limit friend suggestions too: In My Privacy & Data, open See Me in Find Friends and choose who can find you. Snapchat says a change here can take up to 72 hours to take effect. This step is optional. Mutual Friends controls the list on your profile. Find Friends controls whether Snapchat suggests you to people, including friends of friends.
+
+Result: Other people no longer see which friends you have in common through this feature.
+
+Good to know: Ask a friend to open your profile after you change the setting. It’s the quickest way to confirm what other people see.
+
+### Mutual Friends or Find Friends: which one do you need?
+
+The two settings sound alike, and several older tutorials mix them up. Many of them still tell you to turn off Quick Add, which was the earlier name for friend suggestions. Use this table to pick the right one.
+| What you want to stop | Setting to change | When it takes effect |
+| --- | --- | --- |
+| Someone seeing which friends you share | Mutual Friends → Show Mutual Friends | Snapchat gives no delay |
+| Snapchat suggesting you to people | See Me in Find Friends | Up to 72 hours |
+| Strangers sending you Snaps or Chats | Contact Me → Friends | Snapchat gives no delay |
+
+### What happens after you turn it off
+
+Nobody is removed from your friends list, your chats stay where they are, and your Streaks aren’t part of this setting. The change only affects the shared list.
+Snapchat says no one is notified when you turn the feature on or when you look at someone’s list. It doesn’t mention a notice for turning it off either. Someone who used to see the list may still notice that it’s gone.
+It also changes what you can see. Because both people have to share, you lose the list on their profile as well. You can switch it back on at any time in the same place.
+
+### Why you can’t find the setting
+
+Snapchat lists a few reasons the feature may be missing.
+- It isn’t in your country yet. At launch, Snapchat named the US, Australia, France, and Sweden.
+- Your account doesn’t have it. Snapchat says availability can differ by account and region.
+- Your app is out of date. Update it, close it fully, and open it again.
+- You’re looking at someone who isn’t sharing. In that case there’s no list to see, whatever your own setting says.
+
+### Other privacy settings worth checking
+
+While you’re in Settings, look at who can see your location on the Snap Map and who can view your Story. If you share your location outside Snapchat as well, here’s how location sharing works on iPhone and how to stop it.
+If one person is the problem, a privacy setting may not be enough, and blocking them is more direct. The idea is similar in other apps: see how to block someone on TikTok. If you think it happened the other way around, read how to tell if someone blocked you.
+
+Q: Does Snapchat tell people when I turn off Mutual Friends?
+A: Snapchat says no one is notified when you turn the feature on or view a list. Its help page doesn’t mention any notification for turning it off.
+
+Q: Is Mutual Friends on by default?
+A: No. Snapchat says it’s off by default, and both people must opt in before a shared list appears.
+
+Q: Can I hide only one friend from the list?
+A: Snapchat’s help pages describe one switch for the whole feature and no option for a single friend. A friend who hasn’t turned on Mutual Friends won’t appear in the list.
+
+Q: Does turning it off remove me from friend suggestions?
+A: No. Suggestions are controlled by See Me in Find Friends. Change that setting too, and allow up to 72 hours.
+
+Q: Can I still see someone else’s mutual friends?
+A: No. You both need to be sharing. When your switch is off, the list doesn’t show for you either.
+
+Source: Snapchat Support · How do I see mutual friends on Snapchat?, https://help.snapchat.com/hc/en-us/articles/45494078314388-How-do-I-see-mutual-friends-on-Snapchat
+Source: Snapchat Support · Change your privacy settings, https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat
+Source: Snap Newsroom · Snapchat introduces Mutual Friends, https://newsroom.snap.com/snapchat-introduces-mutual-friends
+
+## How to Change Siri’s Name on iPhone
+
+URL: https://how-to-do.one/guide/change-siri-name/
+Published: 2026-12-24
+
+Give Siri a custom wake name with Vocal Shortcuts, and learn what the workaround can’t do.
+
+Quick answer: You can’t fully rename Siri, but an iPhone with iOS 18 or later can answer to a name you choose. Go to Settings → Accessibility → Vocal Shortcuts, tap Set Up Vocal Shortcuts, choose Siri as the action, type the name, and say it three times. After that, say the name, pause, and give your request.
+
+Apple has no setting that renames Siri. What it does have is Vocal Shortcuts, an accessibility feature that runs an action when you say a phrase. If the action is Siri and the phrase is “Jarvis”, you have something very close to a new name. It takes a few minutes, and you can undo it whenever you like.
+
+- You need iOS 18 or later. The setting is under Accessibility, not under Siri.
+- Choose Siri as the action. Siri Request is a different option that runs one fixed request.
+- Pause after the name. Siri has to open before it can hear your request.
+
+1. Open Vocal Shortcuts: Open Settings, tap Accessibility, and scroll down to Vocal Shortcuts in the Speech section. Tap Set Up Vocal Shortcuts, then Continue. If the option isn’t there, check your version in Settings → General → Software Update. The feature arrived with iOS 18, so an older iPhone that can’t install it won’t have this setting.
+2. Choose Siri as the action: In the list of actions, scroll to the System group and tap Siri. Don’t choose Siri Request. The two are easy to confuse. Siri opens the assistant and waits for you to talk. Siri Request asks you to type one request in advance, such as “turn on the lights”, and runs only that request each time.
+3. Type the name and say it three times: Enter the name you want to use. Your iPhone asks you to say it out loud three times so it can learn how you pronounce it. Do this in a quiet room, in your normal voice, then tap Continue.
+4. Say the name, pause, then ask: Say your new name and wait for Siri to appear. Then ask for something simple, such as a timer. The pause matters: with “Siri” you can say everything in one breath, but with a Vocal Shortcut you can’t. If Siri opens and then does nothing, you probably spoke too soon. Try again and wait about a second.
+
+Result: Your iPhone opens Siri when you say the name you picked.
+
+Good to know: You can keep using “Siri” or “Hey Siri” alongside the new name. Setting up a Vocal Shortcut doesn’t replace them.
+
+### Pick a name that works
+
+Your iPhone listens for the sound of the phrase, so some names work better than others.
+- Use two or three syllables. “Jarvis” and “Computer” are popular for a reason.
+- Avoid names of people you live with, and words you say all the time.
+- Avoid anything that rhymes with a common word, or Siri may open in the middle of a conversation.
+- If you keep getting false starts, add a word in front, such as “Hey Jarvis”.
+
+### What changes and what doesn’t
+
+The shortcut gives Siri another way to be called. Everything else about Siri stays the same.
+|  | “Siri” or “Hey Siri” | Your custom name |
+| --- | --- | --- |
+| Name and request in one breath | Yes | No, pause first |
+| Works on HomePod | Yes | No |
+| Copies to your other devices | Set on each device | No, it stays on this iPhone |
+| Changes Siri’s voice | No | No |
+
+### How to delete the custom name
+
+Go back to Settings → Accessibility → Vocal Shortcuts. Tap Edit, tap the red remove button next to the shortcut, and tap Delete. To pause the feature without deleting anything, turn Vocal Shortcuts off on the same screen.
+Apple notes that a microphone icon stays in the status bar while Vocal Shortcuts is listening. That’s expected, and it goes away when you turn the feature off.
+
+### Did you mean the name Siri calls you?
+
+That’s a different setting, and it’s simpler. Say “Siri, call me” followed by the name you want. Siri also reads the name from your own contact card, so you can correct it there: go to Settings → Siri, open your information, and edit the card.
+If Siri says your name wrong, add a phonetic first name to that same card and spell it the way it sounds.
+
+### If it still isn’t working
+
+Record the phrase again in the room where you use it most. Background noise during setup is a common cause of missed calls. Then restart the iPhone and try once more.
+If Siri hears you but its answers fail, the connection may be at fault. Check Wi-Fi first, and only then reset the network settings, because that also removes saved Wi-Fi passwords. To show someone else the problem, you can record your iPhone screen.
+
+Q: Can I rename Siri to Jarvis?
+A: Yes, as a wake phrase. Create a Vocal Shortcut with Siri as the action and Jarvis as the phrase. The assistant is still called Siri on screen.
+
+Q: Can I change Siri’s name without iOS 18?
+A: Not with this method. Vocal Shortcuts was added in iOS 18, and earlier versions have no setting for a custom name.
+
+Q: Does the new name work on HomePod or Apple Watch?
+A: No. The shortcut stays on the iPhone where you set it up. Keep using “Siri” or “Hey Siri” on your other devices.
+
+Q: Will other people be able to use the name?
+A: Don’t count on it. Your iPhone learns the phrase from your recordings, so it may not respond to another voice.
+
+Q: Does Vocal Shortcuts use the microphone all the time?
+A: It listens for your phrase while it’s on, and Apple shows a microphone icon in the status bar to say so. Turn Vocal Shortcuts off if you don’t want that.
+
+Source: Apple · Use Vocal Shortcuts on iPhone, https://support.apple.com/guide/iphone/use-vocal-shortcuts-iph7f242ea2c/ios
+Source: MacRumors · Give Siri a new name with Vocal Shortcuts, https://www.macrumors.com/2024/06/14/ios-18-rename-siri/
+Source: iGeeksBlog · Change Siri’s name on iPhone, https://www.igeeksblog.com/how-to-change-siri-name-on-iphone/
+
+## How to Turn Off Encrypted Messages on iPhone
+
+URL: https://how-to-do.one/guide/turn-off-encrypted-messages-iphone/
+Published: 2026-12-24
+
+Switch off RCS encryption or iMessage in Settings, and see what you give up with each one.
+
+Quick answer: To turn off encrypted RCS messages on iPhone, go to Settings → Apps → Messages → RCS Messaging and switch off End-to-End Encryption (Beta). You need iOS 26.5 or later to see it. iMessage encryption has no switch of its own. The only way to avoid it is to turn off iMessage, which sends your texts as RCS or SMS instead.
+
+If you’ve just noticed the word “Encrypted” with a small lock at the top of a chat, nothing is wrong. Apple began adding end-to-end encryption to RCS texts with iOS 26.5 in May 2026, and it’s on by default where the carrier supports it. It means nobody between the two phones can read the messages. Most people should leave it on. If you have a reason to switch it off, the right setting depends on the color of the bubbles.
+
+- Green bubbles with a lock: turn off End-to-End Encryption (Beta) under RCS Messaging.
+- Blue bubbles: iMessage is always encrypted. You can only turn off iMessage itself.
+- Turning encryption off won’t unlock old messages or fix a text that fails to send.
+
+1. Check which kind of message it is: Open the conversation in Messages and look at the bubbles you sent. Blue means iMessage. Green means RCS or SMS. An encrypted RCS chat also shows “Encrypted” with a lock at the top. Plain SMS and MMS texts are never end-to-end encrypted, so if the chat is green and has no lock, there’s nothing to turn off.
+2. Turn off RCS encryption: Go to Settings → Apps → Messages → RCS Messaging, then switch off End-to-End Encryption (Beta). RCS keeps working after this. You still get typing indicators, read receipts, and full-quality photos with Android users. If RCS Messaging isn’t in the list, your carrier may not support it on iPhone. If only the encryption switch is missing, check that you have iOS 26.5 or later.
+3. Turn off iMessage only if you need to: For blue-bubble chats, go to Settings → Apps → Messages and switch off iMessage. Your texts to other iPhones then go out as RCS or SMS, in green. This affects every conversation, not only one. Apple says you lose editing, unsending, and read receipts when messages go as SMS, and a record of those texts may appear on your phone bill.
+4. Send a test message: Send a short text to someone who can reply. Check that it arrives and that the lock has gone from the chat. If a message fails, turn the setting back on and wait a few minutes before trying again.
+
+Result: New messages go out without the encryption you turned off, and the lock label disappears from those chats.
+
+Good to know: Turning encryption off only affects messages you send from now on. To get it back, switch the same setting on again.
+
+### iMessage, RCS, and SMS compared
+
+All three live in the same Messages app, which is why the settings are confusing. This is how they differ.
+|  | Bubble | End-to-end encrypted? | Can you turn encryption off? |
+| --- | --- | --- | --- |
+| iMessage | Blue | Always | Only by turning off iMessage |
+| RCS | Green | When both carriers support it (iOS 26.5 or later) | Yes, it has its own switch |
+| SMS/MMS | Green | Never | Nothing to turn off |
+
+### Should you turn it off?
+
+For everyday texting, no. Encryption doesn’t slow your phone down or cost anything, and it protects private messages from anyone who might read them on the way.
+There are a few fair reasons to try it. You might be testing a delivery problem with one contact, or you might have a work rule about how messages are archived. In both cases, change one setting, test it, and put it back if it makes no difference.
+Did someone you don’t know ask you to turn encryption off? Don’t. A real bank, carrier, or support agent has no need for you to do that.
+
+### What about iCloud backups and Advanced Data Protection?
+
+That’s a separate kind of encryption. The settings above protect messages while they travel between phones. Advanced Data Protection covers what’s stored in iCloud, and you’ll find it in Settings → your name → iCloud.
+Turning off Advanced Data Protection doesn’t remove the lock from a chat. Some video tutorials suggest it for that, but it only changes how your iCloud data is protected. Leave it alone unless iCloud is what you meant to change.
+
+### If you’re trying to fix a message problem
+
+Encryption is rarely the reason a text goes missing. Try the simple checks first: make sure you have a signal, restart the phone, and see whether other people get your messages.
+If texts fail with everyone, reset the network settings. If a conversation has disappeared, look in Recently Deleted, as shown in how to see deleted messages on iPhone. If only one person never answers, the cause may be a block, and there are a few signs you can check.
+
+Q: Why does my text message say Encrypted?
+A: It’s an RCS chat where both carriers support end-to-end encryption. Apple added the label with iOS 26.5. It’s a good sign and doesn’t mean anything is wrong.
+
+Q: Can I turn off encryption for one contact?
+A: Apple’s settings apply to all your conversations. There’s no encryption switch inside a single chat.
+
+Q: Will the other person know I turned it off?
+A: Apple doesn’t describe an alert for this. They may notice that the lock and the word Encrypted are missing from the chat.
+
+Q: Can I turn off end-to-end encryption in iMessage but keep blue bubbles?
+A: No. iMessage is always end-to-end encrypted. If you turn iMessage off, your messages turn green.
+
+Q: Can someone read my texts if I turn encryption off?
+A: It becomes possible. Apple says that without it, messages aren’t protected from a third party reading them while they’re sent between devices.
+
+Source: Apple · Turn on RCS messaging on your iPhone, https://support.apple.com/en-us/122195
+Source: Apple · The difference between iMessage, RCS, and SMS/MMS, https://support.apple.com/en-us/104972
+Source: Apple · Manage safety settings in Messages, https://support.apple.com/guide/personal-safety/manage-safety-settings-in-messages-ipsdccb7919d/web
 
 ## How to Screen Record on Windows 11
 

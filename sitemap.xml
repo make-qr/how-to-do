@@ -1,24 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://how-to-do.one/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://how-to-do.one/guides/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://how-to-do.one/topics/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://how-to-do.one/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://how-to-do.one/guides/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://how-to-do.one/topics/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/about/</loc></url>
   <url><loc>https://how-to-do.one/contact/</loc></url>
   <url><loc>https://how-to-do.one/privacy/</loc></url>
   <url><loc>https://how-to-do.one/terms/</loc></url>
   <url><loc>https://how-to-do.one/rss/</loc></url>
-  <url><loc>https://how-to-do.one/category/iphone-ipad/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://how-to-do.one/category/iphone-ipad/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/category/windows-pc/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://how-to-do.one/category/mac-chromebook/</loc><lastmod>2026-06-11</lastmod></url>
-  <url><loc>https://how-to-do.one/category/apps-accounts/</loc><lastmod>2026-07-02</lastmod></url>
+  <url><loc>https://how-to-do.one/category/apps-accounts/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/category/internet-files/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://how-to-do.one/category/airpods-watch/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://how-to-do.one/series/screenshot-mastery/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://how-to-do.one/series/apple-device-tips/</loc><lastmod>2026-08-21</lastmod></url>
+  <url><loc>https://how-to-do.one/series/apple-device-tips/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/series/tech-troubleshooting/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://how-to-do.one/series/account-deletion/</loc><lastmod>2026-07-02</lastmod></url>
   <url><loc>https://how-to-do.one/series/subscription-cancellation/</loc><lastmod>2026-04-16</lastmod></url>
+  <url><loc>https://how-to-do.one/guide/turn-off-mutual-friends-snapchat/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/turn-off-mutual-friends-snapchat.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/snap-mutual-settings.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/snap-mutual-toggle.jpg</image:loc></image:image></url>
+  <url><loc>https://how-to-do.one/guide/change-siri-name/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/change-siri-name.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/siri-vocal-shortcuts.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/siri-new-name.jpg</image:loc></image:image></url>
+  <url><loc>https://how-to-do.one/guide/turn-off-encrypted-messages-iphone/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/turn-off-encrypted-messages-iphone.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/imessage-encrypted-label.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/imessage-rcs-toggle.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/record-screen-windows-11/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/screenshot-windows.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/full-page-screenshot-iphone/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/screen-record-iphone.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/airpods-not-connecting-windows-11/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/reset-airpods.jpg</image:loc></image:image></url>

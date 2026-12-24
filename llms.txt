@@ -1,11 +1,13 @@
 # how-to-do
 
-> 50 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 53 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## iPhone & iPad
 
+- [How to Change Siri’s Name on iPhone](https://how-to-do.one/guide/change-siri-name/): Give Siri a custom wake name with Vocal Shortcuts, and learn what the workaround can’t do.
+- [How to Turn Off Encrypted Messages on iPhone](https://how-to-do.one/guide/turn-off-encrypted-messages-iphone/): Switch off RCS encryption or iMessage in Settings, and see what you give up with each one.
 - [How to Take a Full-Page Screenshot on iPhone](https://how-to-do.one/guide/full-page-screenshot-iphone/): Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.
 - [How to Record a Phone Call on iPhone](https://how-to-do.one/guide/record-iphone-call/): Use the call controls Apple added in recent iOS versions, then find the audio and transcript in Notes.
 - [How to See Deleted Messages on iPhone](https://how-to-do.one/guide/deleted-messages-iphone/): Open Recently Deleted in Messages. That folder is the only built-in place iOS keeps them.
@@ -39,6 +41,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Apps, Social & Accounts
 
+- [How to Turn Off Mutual Friends on Snapchat](https://how-to-do.one/guide/turn-off-mutual-friends-snapchat/): Hide your Mutual Friends list in Snapchat settings, then limit who finds you through shared contacts.
 - [How to Delete Your Instagram Account](https://how-to-do.one/guide/delete-instagram/): Close the account from a browser, not only the app, and decide what to download first.
 - [How to Cancel YouTube TV](https://how-to-do.one/guide/cancel-youtube-tv/): End the membership from the account that pays, before the next bill.
 - [How to Tell If Someone Blocked You](https://how-to-do.one/guide/blocked-you/): Compare what the app still lets you see. No setting reveals a block for certain on every service.
