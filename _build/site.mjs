@@ -80,7 +80,7 @@ function structuredData(route, title, description) {
     trail.push([categoryName(guide.category), `/category/${guide.category}/`], [guide.title, route]);
     const references = [...(guide.sources || []).map((s) => s.url), ...(guide.official || []).map(([, link]) => link)];
     graph.push({
-      "@type": "TechArticle", "@id": `${url}#article`, headline: guide.title, description: guide.dek,
+      "@type": guide.category === "everyday-skills" ? "Article" : "TechArticle", "@id": `${url}#article`, headline: guide.title, description: guide.dek,
       image: photoUrl(guide), datePublished: guide.date, dateModified: guide.date, inLanguage: "en",
       author: publisher, publisher, isPartOf: website, mainEntityOfPage: url,
       articleSection: categoryName(guide.category),
@@ -101,7 +101,7 @@ function structuredData(route, title, description) {
     if (guide.video) {
       graph.push({
         "@type": "VideoObject", "@id": `${url}#video`, name: guide.video.title, description: guide.dek,
-        uploadDate: guide.video.date, thumbnailUrl: `https://i.ytimg.com/vi/${guide.video.id}/hqdefault.jpg`,
+        uploadDate: guide.video.date, ...(guide.video.duration && { duration: guide.video.duration }), thumbnailUrl: `https://i.ytimg.com/vi/${guide.video.id}/maxresdefault.jpg`,
         embedUrl: `https://www.youtube-nocookie.com/embed/${guide.video.id}`
       });
     }

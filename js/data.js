@@ -5,7 +5,8 @@ window.SITE = {
     { slug: "mac-chromebook", name: "Mac & Chromebook", blurb: "Shortcuts for Apple and ChromeOS when a window freezes or you need a picture of the screen." },
     { slug: "apps-accounts", name: "Apps, Social & Accounts", blurb: "Leave an app, change a password, and close an account without losing the files you still want." },
     { slug: "internet-files", name: "Internet & Files", blurb: "Browsers, routers, and the small checks that keep a connection from going stale." },
-    { slug: "airpods-watch", name: "AirPods & Apple Watch", blurb: "Pairing, noise control, and the reset that clears a stubborn Bluetooth ghost." }
+    { slug: "airpods-watch", name: "AirPods & Apple Watch", blurb: "Pairing, noise control, and the reset that clears a stubborn Bluetooth ghost." },
+    { slug: "everyday-skills", name: "Everyday Skills", blurb: "Small things worth knowing by heart, shown one move at a time." }
   ],
   series: [
     { slug: "screenshot-mastery", name: "Screenshot Mastery", blurb: "Every everyday way to grab the screen, from a full desktop to a phone recording.", category: "mac-chromebook" },

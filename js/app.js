@@ -12,6 +12,7 @@
   const rich = (s) => esc(s).replace(/\[([^\]]+)\]\(((?:https:\/)?\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
   const paras = (list) => (list || []).map((p) => `<p>${rich(p)}</p>`).join("");
 
+  const count = (n) => `${n} ${n === 1 ? "guide" : "guides"}`;
   const catName = (slug) => catBy[slug]?.name || "";
   const haystack = (g) => (g.title + " " + g.dek + " " + seriesName(g.series)).toLowerCase();
   const seriesName = (slug) => (slug && seriesBy[slug]?.name) || "";
@@ -131,7 +132,8 @@
     "mac-chromebook": "#5B5FC7",
     "apps-accounts": "#E23B6A",
     "internet-files": "#0F9F8A",
-    "airpods-watch": "#B7791F"
+    "airpods-watch": "#B7791F",
+    "everyday-skills": "#1F3A7A"
   };
   const CAT_ICON = {
     "iphone-ipad": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/></svg>',
@@ -139,7 +141,8 @@
     "mac-chromebook": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.500"/><path d="M2.500 19h19"/></svg>',
     "apps-accounts": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c1-4 4-6 7.500-6s6.500 2 7.500 6"/></svg>',
     "internet-files": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.500 3 3.500 15 0 18M12 3c-3.500 3-3.500 15 0 18"/></svg>',
-    "airpods-watch": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="7" width="11" height="10" rx="3"/><path d="M9 7l.7-4h4.600l.7 4M9 17l.7 4h4.600l.7-4"/></svg>'
+    "airpods-watch": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="7" width="11" height="10" rx="3"/><path d="M9 7l.7-4h4.600l.7 4M9 17l.7 4h4.600l.7-4"/></svg>',
+    "everyday-skills": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 3h5l-1 4h-3zM10.500 7L8 17l4 4 4-4-2.500-10"/></svg>'
   };
 
   function tileCard(g) {
@@ -196,7 +199,7 @@
       <h2 class="section-label">Browse by topic</h2>
       <div class="swatches">${categories.map((c) => {
         const n = inCat(c.slug).length;
-        return `<div class="swatch"><a href="${catHref(c.slug)}"><div class="swatch-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}">${CAT_ICON[c.slug] || ""}</div><div>${esc(c.name)}</div><small>${n} guides</small></a></div>`;
+        return `<div class="swatch"><a href="${catHref(c.slug)}"><div class="swatch-color" style="background:${CAT_COLOR[c.slug] || "#1558b0"}">${CAT_ICON[c.slug] || ""}</div><div>${esc(c.name)}</div><small>${count(n)}</small></a></div>`;
       }).join("")}</div>
       ${follow()}`;
   }
@@ -229,9 +232,9 @@
     return `
       <p class="kicker">Browse</p>
       <h1 class="page-title">Pick a topic, start reading.</h1>
-      <p class="lede">Six desks. Each one collects the guides that belong together.</p>
+      <p class="lede">Each topic collects the guides that belong together.</p>
       <div class="topic-grid" style="margin-top:22px">
-        ${categories.map((c) => `<a class="plain-card" href="${catHref(c.slug)}"><h2>${esc(c.name)}</h2><p>${esc(c.blurb)}</p><p class="card-kicker">${inCat(c.slug).length} guides</p></a>`).join("")}
+        ${categories.map((c) => `<a class="plain-card" href="${catHref(c.slug)}"><h2>${esc(c.name)}</h2><p>${esc(c.blurb)}</p><p class="card-kicker">${count(inCat(c.slug).length)}</p></a>`).join("")}
       </div>
       ${section("Series", "Guides that go together", `<div class="page-grid">${series.map(seriesCard).join("")}</div>`)}`;
   }
@@ -245,7 +248,7 @@
       <p class="kicker">Topic</p>
       <h1 class="page-title">${esc(c.name)}</h1>
       <p class="lede">${esc(c.blurb)}</p>
-      <h2 class="section-label start">${list.length} ${esc(c.name)} guides</h2>
+      <h2 class="section-label start">${esc(c.name)}: ${count(list.length)}</h2>
       <div class="page-grid">${list.map(guideCard).join("")}</div>`;
   }
 
@@ -261,9 +264,9 @@
       <div class="guide-list" style="margin-top:22px">${list.map((g, i) => `<a class="list-row" href="${guideHref(g.slug)}">${cover(g)}<div><div class="pills"><span class="pill solid">${i + 1}</span><span class="pill ghost">${g.minutes} min</span></div><h2>${esc(g.title)}</h2><p>${esc(g.dek)}</p></div></a>`).join("")}</div>`;
   }
 
-  function figure({ src, alt, cap }) {
+  function figure({ src, alt, cap, note = " Illustration; your screen may look a little different." }) {
     const base = `/assets/img/${src}`;
-    return `<figure class="shot"><img src="${base}-1200.webp" srcset="${base}-480.webp 480w, ${base}-1200.webp 1200w" sizes="(max-width: 980px) 100vw, 720px" width="1200" height="800" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${esc(cap)} Illustration; your screen may look a little different.</figcaption></figure>`;
+    return `<figure class="shot"><img src="${base}-1200.webp" srcset="${base}-480.webp 480w, ${base}-1200.webp 1200w" sizes="(max-width: 980px) 100vw, 720px" width="1200" height="800" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${esc(cap)}${esc(note)}</figcaption></figure>`;
   }
 
   function section(s, i) {
@@ -336,7 +339,7 @@
     return staticPage("About this desk", "Who writes these", `
       <p class="lede">how-to-do is a small guide desk. One task, a few steps, and the place the result actually shows up.</p>
       <h2>What we cover</h2>
-      <p>Phones, computers, headphones, browsers, and accounts. If a fix needs a shop or a special tool, the guide says so instead of pretending a setting will do it.</p>
+      <p>Phones, computers, headphones, browsers, and accounts, plus a few everyday skills. If a fix needs a shop or a special tool, the guide says so instead of pretending a setting will do it.</p>
       <h2>How a guide is written</h2>
       <ul>
         <li>The outcome is in the first screen, so you know if you are in the right article.</li>
@@ -364,6 +367,8 @@
       <p class="lede">Search and contact notes stay in your browser. Page visits are measured with Google Analytics.</p>
       <h2>Analytics</h2>
       <p>This site uses Google Analytics to count visits and see which guides are read. Google Analytics sets cookies and receives details such as the page address, browser, and approximate location. Search words are removed from the page address before it is sent. You can block it with your browser’s tracking protection or <a href="https://tools.google.com/dlpage/gaoptout">Google’s opt-out add-on</a>.</p>
+      <h2>Videos</h2>
+      <p>Some guides include a YouTube video. It loads from YouTube’s privacy-enhanced address, youtube-nocookie.com, when you scroll near it. YouTube then receives your IP address and browser details, and it may store more once you press play.</p>
       <h2>Theme</h2>
       <p>Your light or dark choice is saved in this browser only.</p>
       <h2>Contact form</h2>

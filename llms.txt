@@ -1,6 +1,6 @@
 # how-to-do
 
-> 56 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 57 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
@@ -77,6 +77,10 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [How to Reset an Apple Watch](https://how-to-do.one/guide/reset-apple-watch/): Erase the watch from the watch or from the iPhone, then pair it again.
 - [How to Connect AirPods to a Laptop](https://how-to-do.one/guide/airpods-laptop/): Pair them as Bluetooth headphones on Windows or a Mac that is not signed into your iPhone.
 - [How to Unpair an Apple Watch](https://how-to-do.one/guide/unpair-apple-watch/): Unpair from the Watch app so the backup is saved and Activation Lock is cleared.
+
+## Everyday Skills
+
+- [How to Tie a Tie (Easy Four-in-Hand Knot)](https://how-to-do.one/guide/how-to-tie-a-tie/): Learn the four-in-hand, the easiest tie knot, with a short video, a picture for every step, and fixes for the usual mistakes.
 
 ## About
 
