@@ -18,7 +18,7 @@ console.log(JSON.stringify(context.window.SITE.guides.map((g) => {
     words: words(body),
     images: 1 + g.steps.filter((s) => s.fig).length,
     links: new Set([...body.matchAll(/\]\(\/guide\/([^/]+)\//g)].map((m) => m[1])).size,
-    videos: g.video ? 1 : 0,
+    videos: [g.video, ...(g.sections || []).map((s) => s.video)].filter(Boolean).length,
     answer: words(g.answer || ""),
     faqs: g.faqs.length,
     sources: (g.sources?.length ? g.sources : official[g.slug] || []).length,
