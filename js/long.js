@@ -6,6 +6,82 @@
 
   const long = [
     {
+      slug: "delete-x-history",
+      keyword: "how to delete x history",
+      title: "How to Delete Your X History",
+      dek: "Clear your searches, watched videos, bookmarks, and Grok chats on X, on a phone or computer.",
+      category: "apps-accounts", series: null, minutes: 5, level: "Easy", date: "2026-12-25", tone: 3, mark: "Clock",
+      answer: "To delete your X search history, tap the search bar, tap the small x next to Recent searches, and confirm with Clear. On a computer, click the search bar and choose Clear all. Watched videos are separate. On an iPhone, open History from the side menu, select Videos, touch and hold a video, and tap Remove from history.",
+      outcome: "Your recent searches are empty, and the videos, bookmarks, and Grok chats you chose to remove are gone from your account.",
+      intro: "X doesn’t have one button that clears everything. Your searches, the long videos you’ve watched, your bookmarks, and your chats with Grok are kept in different places, and each one is cleared in its own way. You can do only the part you care about. Most people want the search history, which takes a few seconds.",
+      takeaways: [
+        "Search history can differ between your phone and computer, so clear it on both.",
+        "The iPhone app has a History page, added in May 2026, that lists long videos you’ve watched.",
+        "Clearing history doesn’t delete your posts, likes, or followers."
+      ],
+      steps: [
+        { h: "Clear your searches in the X app", p: "Open X and tap the search icon, then tap the search bar. Your recent searches appear in a list. Tap the small x next to Recent searches, then tap Clear if X asks you to confirm.",
+          more: ["To remove only one search, touch and hold it, then tap Clear. In some versions, each search has its own x instead."],
+          fig: { src: "x-clear-searches", alt: "Drawing of a phone search page with the small x next to Recent searches highlighted", cap: "The x beside the heading clears the whole list." } },
+        { h: "Clear your searches on a computer", p: "Go to x.com and click the search bar. Choose Clear all above your recent searches. To remove one search, click the x beside it.",
+          more: ["Do this even if you’ve already cleared your phone. Security.org tested both and found that the computer and the phone kept different lists."] },
+        { h: "Remove videos you’ve watched", p: "On an iPhone, tap your profile picture and select History, then open the Videos tab. Touch and hold a video and tap Remove from history. On an iPad, tap the bookmark icon at the bottom to find the same tab.",
+          more: ["The list only shows videos of 10 minutes or longer, according to iDownloadBlog. It’s also kept separately on each device, so check your iPad as well as your iPhone."],
+          fig: { src: "x-history-videos", alt: "Drawing of a History page with the Videos tab open and a Remove from history option highlighted", cap: "Touch and hold a video to see the option." } },
+        { h: "Remove your bookmarks", p: "Open History and choose the Bookmarks tab, or open Bookmarks from the menu if that’s what you see. Open a post and tap its bookmark icon to remove it. To remove them all, tap the more icon at the top of the list.",
+          more: ["The remove-all option clears every saved post. If there’s one you want to keep, copy its link first."] },
+        { h: "Delete your Grok chats", p: "Go to Settings and privacy → Privacy and safety → Data sharing and personalization, then select the Grok option. Choose Delete Conversation History and confirm.",
+          more: ["This deletes all your Grok conversations on X at once. X says they’re removed from its systems within 30 days, unless it has to keep them for security or legal reasons."],
+          fig: { src: "x-delete-grok-chats", alt: "Drawing of a Grok settings page with Delete Conversation History highlighted", cap: "This clears every Grok chat on X, not a single one." } }
+      ],
+      sections: [
+        { h: "What you can clear on X, and where", p: ["Use this table to go straight to the part you want."],
+          table: { head: ["History", "Where to find it", "Can you clear it all at once?"], rows: [
+            ["Searches", "Search bar", "Yes, on each device"],
+            ["Watched videos", "History → Videos, on iPhone and iPad", "No button that we could find. Remove them one at a time"],
+            ["Articles you’ve read", "History → Articles, on iPhone and iPad", "X doesn’t document a way"],
+            ["Bookmarks", "History or Bookmarks", "Yes, from the more icon"],
+            ["Likes", "History, or the Likes tab on your profile", "No. Unlike each post"],
+            ["Grok chats", "Privacy and safety settings", "Yes"]
+          ] } },
+        { h: "If you can’t find History in the menu", p: [
+          "You’re probably using Android or a web browser. X announced the History page for the iPhone app in May 2026, and in late November iDownloadBlog still couldn’t find it on Android or the web. You’ll see Bookmarks there instead.",
+          "There’s nothing to clean up in that case. The same report says that videos you watch on Android or in a browser aren’t added to the list. On an iPhone, update the X app from the App Store and look again."
+        ] },
+        { h: "What clearing your history doesn’t do", p: ["Clearing these lists tidies up what you and anyone using your device can see. It has limits."],
+          list: [
+            "Your posts, replies, likes, and followers stay as they are.",
+            "X can still hold data about your account. Security.org points out that clearing searches doesn’t erase it from X’s servers.",
+            "Your browser keeps its own history of the x.com pages you opened. Clear that in the browser’s settings.",
+            "Chats on grok.com or in the separate Grok app may need to be deleted there."
+          ] },
+        { h: "How to clear the X app’s cache", p: [
+          "The cache holds temporary files such as images. Clearing it frees up space, but it isn’t the same as clearing your history.",
+          "On Android, open Settings → Apps → X → Storage & cache, then tap Clear cache. The names vary a little between phones. On an iPhone there’s no such button, so you’d have to delete the app and install it again. Make sure you know your password first. For other apps and Safari, see [how to clear the cache on iPhone](/guide/clear-cache-iphone/)."
+        ] },
+        { h: "If you want to leave less behind", p: [
+          "To stop your Grok chats from being used for training, stay on the same settings page and turn off the option that allows your data to be used for training and fine-tuning.",
+          "If you share your phone, signing out of X does more than clearing one list. You may also want to [turn off your active status on TikTok](/guide/turn-off-active-status-tiktok/), or close accounts you no longer use. We have steps to [delete a TikTok account](/guide/delete-tiktok/) and [delete an Instagram account](/guide/delete-instagram/)."
+        ] }
+      ],
+      tip: "New searches start a new list right away. If you only need to look something up once, clear that single search when you’re done.",
+      faqs: [
+        { q: "Can other people see my X search history?", a: "Your recent searches show only when you’re signed in, so other users can’t look them up. Someone holding your unlocked phone can see them by tapping the search bar." },
+        { q: "Does clearing my search history delete my posts?", a: "No. It only removes the words and accounts you’ve searched for. To remove a post, open its menu and choose Delete." },
+        { q: "Why do my old X searches keep coming back?", a: "You may have cleared only one device. Clear the list in the app and on x.com. Suggestions that appear as you type come from X and aren’t your own history." },
+        { q: "Can I delete my X watch history on Android?", a: "There’s nothing to delete if your menu says Bookmarks. As of late November 2026, the list of watched videos was only reported on iPhone and iPad." },
+        { q: "Can I turn off watch history on X?", a: "We couldn’t find a documented switch for it. You can remove videos one at a time. Videos shorter than 10 minutes reportedly aren’t listed." }
+      ],
+      related: ["clear-cache-iphone", "turn-off-active-status-tiktok", "delete-tiktok"],
+      sources: [
+        { label: "X Help Center · About Bookmarks", url: "https://help.x.com/en/using-x/bookmarks" },
+        { label: "X Help Center · About Grok", url: "https://help.x.com/en/using-x/about-grok" },
+        { label: "iDownloadBlog · Video watch history on X", url: "https://www.idownloadblog.com/2026/11/27/video-watch-history-x/" },
+        { label: "Security.org · Clear your X search history", url: "https://www.security.org/digital-safety/search-history/x/" }
+      ],
+      alt: "Drawing of a clock with an arrow pointing to a trash can"
+    },
+    {
       slug: "remove-open-to-work-linkedin",
       keyword: "how to remove open to work on linkedin",
       title: "How to Remove Open to Work on LinkedIn",
@@ -729,7 +805,8 @@
     "clear-cache-iphone": ["remove-liquid-glass-iphone", "unhide-apps", "reset-network-iphone"],
     "blocked-you": ["turn-off-mutual-friends-snapchat", "block-tiktok", "turn-off-encrypted-messages-iphone"],
     "block-tiktok": ["turn-off-active-status-tiktok", "blocked-you", "delete-tiktok"],
-    "delete-tiktok": ["turn-off-active-status-tiktok", "block-tiktok", "delete-instagram"],
+    "delete-tiktok": ["turn-off-active-status-tiktok", "delete-x-history", "delete-instagram"],
+    "delete-instagram": ["delete-x-history", "delete-tiktok", "remove-open-to-work-linkedin"],
     "tiktok-live": ["add-highlights-tiktok", "turn-off-active-status-tiktok", "block-tiktok"],
     "youtube-mp3": ["gifs-youtube-comments", "heic-jpg", "declutter-files"],
     "share-location": ["turn-off-mutual-friends-snapchat", "find-my", "fix-gps"],

@@ -1,6 +1,6 @@
 # how-to-do
 
-> 60 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 61 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
@@ -42,6 +42,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Apps, Social & Accounts
 
+- [How to Delete Your X History](https://how-to-do.one/guide/delete-x-history/): Clear your searches, watched videos, bookmarks, and Grok chats on X, on a phone or computer.
 - [How to Remove Open to Work on LinkedIn](https://how-to-do.one/guide/remove-open-to-work-linkedin/): Take the green #OpenToWork frame off your photo, or delete the whole feature, on a computer or phone.
 - [How to Add Highlights on TikTok](https://how-to-do.one/guide/add-highlights-tiktok/): Save TikTok Stories to your profile as Highlights, then change the cover, name, or clips later.
 - [How to Use GIFs in YouTube Comments](https://how-to-do.one/guide/gifs-youtube-comments/): Post a GIF from YouTube’s own picker on iPhone or Android, and find out why the button may be missing.
