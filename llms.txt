@@ -1,6 +1,6 @@
 # how-to-do
 
-> 61 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 62 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
@@ -25,6 +25,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Windows & PC
 
+- [How to Repair Logitech MX Anywhere 3 Mouse Click Switch | Left/Right Click Fix](https://how-to-do.one/guide/repair-logitech-mx-anywhere-3-click-switch/): Fix double-clicking or a dead left/right button on the Logitech MX Anywhere 3. Diagnose, replace the microswitch and test the repair.
 - [How to Screen Record on Windows 11](https://how-to-do.one/guide/record-screen-windows-11/): Record part of your screen with Snipping Tool, or capture one app with Xbox Game Bar.
 - [How to Screenshot on Windows](https://how-to-do.one/guide/screenshot-windows/): Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.
 - [How to Install Claude Code on Windows 11](https://how-to-do.one/guide/install-claude-code/): Put the official command-line tool on your PATH, then start it inside a project folder.

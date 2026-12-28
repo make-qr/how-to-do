@@ -6,6 +6,200 @@
 
   const long = [
     {
+      "slug": "repair-logitech-mx-anywhere-3-click-switch",
+      "keyword": "Logitech MX Anywhere 3 click switch replacement",
+      "title": "How to Repair Logitech MX Anywhere 3 Mouse Click Switch | Left/Right Click Fix",
+      "dek": "Fix double-clicking or a dead left/right button on the Logitech MX Anywhere 3. Diagnose, replace the microswitch and test the repair.",
+      "category": "windows-pc",
+      "series": "tech-troubleshooting",
+      "minutes": 45,
+      "level": "Advanced",
+      "date": "2026-12-28",
+      "tone": 3,
+      "mark": "Mouse",
+      "answer": "First rule out connection and software problems. If the same physical button fails on another computer, a worn microswitch or damaged button mechanism may be responsible. A switch replacement requires opening the mouse, disconnecting its battery, identifying the correct switch, desoldering it, fitting a compatible replacement and testing the mouse. Only attempt soldering if you have the right tools and experience.",
+      "outcome": "After a successful repair, a single press produces one click, a held button stays pressed, and the right button opens its context menu normally.",
+      "intro": "A mouse can still track perfectly while its most important button stops behaving. One click opens a file twice. A drag drops halfway through. Or the right-click menu appears only when you press harder than usual. Before buying another Logitech MX Anywhere 3, work out whether the fault is in the switch, the plastic button above it, or the wireless connection. This guide covers the original MX Anywhere 3, not the MX Anywhere 3S or older Anywhere MX models. Internal assemblies and switches can vary, so compare the actual part before ordering.",
+      "takeaways": [
+        "Check the mouse on another computer before opening it.",
+        "Do not solder while the rechargeable battery is connected. If it is swollen, leaking, hot or damaged, stop the repair.",
+        "Match the old switch's footprint, pin layout, actuator height and electrical rating. Do not assume switches for the 3S fit.",
+        "If the mouse is under warranty or you are unfamiliar with soldering, contact Logitech support or a repair technician first."
+      ],
+      "video": {
+        "id": "aNzKPWLNXqQ",
+        "title": "How to Repair Logitech MX Anywhere 3 Mouse Click Switch | Left/Right Click Fix",
+        "date": "2026-04-07T23:49:27-07:00",
+        "duration": "PT14M44S",
+        "about": "UFIXTEK demonstrates opening an MX Anywhere 3, removing the faulty click switch and soldering in a replacement."
+      },
+      "steps": [
+        {
+          "h": "Confirm that the click problem is physical",
+          "p": "Charge the mouse, clean around the buttons with a dry soft brush, and try it in several applications. Connect it to another computer over Bluetooth or the supported receiver. Test the suspect button by clicking slowly and dragging a file or selecting text.",
+          "more": [
+            "If only one application behaves incorrectly, look at its settings first. If the same physical button fails even after swapping primary and secondary buttons in system settings, the hardware becomes more likely.",
+            "If both buttons and pointer movement stop at once, troubleshoot the wireless connection, receiver and battery before blaming a microswitch. If the issue started after a system update and only affects Windows, our [Windows Update troubleshooting guide](/guide/windows-update/) may help."
+          ]
+        },
+        {
+          "h": "Prepare the tools and switch off the mouse",
+          "p": "Set up a well-lit, ventilated electronics work area with a small Phillips screwdriver, plastic opening pick, tweezers, replacement mouse feet if needed, a temperature-controlled soldering iron, flux, solder wick or a desoldering pump, and a compatible switch.",
+          "more": [
+            "Reduce the battery charge before opening the case, unplug the charging cable and turn the power switch off. Keep screws organized by location and take photos as you disassemble.",
+            "Wear eye protection during soldering. Keep the iron in a stable stand, and never heat, puncture or bend the lithium-ion battery."
+          ]
+        },
+        {
+          "h": "Remove the feet and open the shell",
+          "p": "Use gentle, brief warmth if necessary to loosen the adhesive under the mouse feet. Work a plastic pick underneath them and lift carefully. Remove the four case screws beneath the feet using a correctly fitting screwdriver.",
+          "more": [
+            "Lift the upper housing slowly rather than pulling it away. A ribbon cable connects the two halves. Release its locking tab and any securing adhesive with care, following the model-specific opening guide in Sources.",
+            "Do not force a connector open or pull on a cable. Stop if the assembly differs from the guide or you feel unexpected resistance."
+          ],
+          "fig": {
+            "src": "mx-anywhere-3-shell",
+            "alt": "Simplified wireless mouse housing separated into upper and lower halves with a visible ribbon cable",
+            "cap": "Keep the two halves close until the connecting cable is safely released.",
+            "note": " Illustration of the principle, not an exact internal layout."
+          }
+        },
+        {
+          "h": "Disconnect the battery and identify the faulty switch",
+          "p": "Locate the battery connector using the MX Anywhere 3 battery guide. Disconnect it at the plug, not by tugging its wires. Access the click board only as far as needed, recording the position of screws, cables and any small springs.",
+          "more": [
+            "The left or right button presses a switch actuator on the board. With the mouse unpowered, inspect the plastic contact piece for wear, dirt or damage. A switch can click mechanically but still have unreliable electrical contacts.",
+            "Read the markings and compare the switch construction, terminals and height against the replacement. If you cannot confirm compatibility, do not order or install a part based on a similar-looking mouse."
+          ]
+        },
+        {
+          "h": "Remove the old microswitch",
+          "p": "Support the disconnected board on a nonconductive work surface. Use flux and a suitable desoldering tool to remove solder from the switch terminals. Wait for each terminal to move freely before lifting the switch.",
+          "more": [
+            "Do not lever a switch out while a joint is still solid; a torn pad or lifted copper trace is harder to repair than a bad switch. Limit heating time and let the board cool between attempts.",
+            "If the joint will not clear or the board looks damaged, stop and take the board to a technician. Practice on scrap electronics first if this is your first soldering job."
+          ],
+          "fig": {
+            "src": "mx-anywhere-3-switch",
+            "alt": "Illustration of a small microswitch above three example solder pads on a circuit board",
+            "cap": "Remove solder completely before lifting the old switch, then compare the replacement to the original.",
+            "note": " Diagram is generic; verify the actual board and terminal layout."
+          }
+        },
+        {
+          "h": "Fit the new switch and inspect the solder joints",
+          "p": "Position the compatible replacement in the same orientation as the original. Make sure it is seated correctly against the circuit board and its actuator aligns with the plastic button. Solder each terminal with a clean iron and suitable solder.",
+          "more": [
+            "Inspect under good lighting for solder bridges, loose joints, lifted pads and leftover debris. No wire, cable or other component should be trapped underneath the board.",
+            "Allow the board to cool. Reinstall it, reconnect the internal cables and battery, and ensure the scroll wheel and button mechanisms move without obstruction."
+          ]
+        },
+        {
+          "h": "Reassemble and test the mouse",
+          "p": "Bring the housing together without pinching a ribbon cable. Replace screws in their original locations and attach sound feet or new ones. Switch the mouse on, reconnect it and test both click buttons.",
+          "more": [
+            "Make several deliberate single clicks, open the right-click context menu, and drag a file or highlight a paragraph without releasing the button. Then try normal double-clicks and the scroll wheel.",
+            "If a single press still produces two events, or the button feels unusually stiff, power off before reopening. Check switch height, orientation, joints and the plastic contact mechanism rather than applying more pressure."
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "h": "What the click symptoms can tell you",
+          "p": [
+            "A failing switch is one possibility, not a diagnosis by itself. Start with the simplest explanation and move toward disassembly only when the evidence points there."
+          ],
+          "table": {
+            "head": [
+              "Symptom",
+              "Possible cause",
+              "First check"
+            ],
+            "rows": [
+              [
+                "One press registers twice",
+                "Worn contact or click setting",
+                "Try a second computer and check button settings"
+              ],
+              [
+                "Dragging stops early",
+                "Intermittent switch contact",
+                "Hold the same button while selecting text"
+              ],
+              [
+                "Button clicks but nothing happens",
+                "Switch, actuator or solder fault",
+                "Compare the other button and applications"
+              ],
+              [
+                "Both buttons and movement stop",
+                "Connection, charging or power issue",
+                "Charge and reconnect"
+              ],
+              [
+                "Click works only with the shell removed",
+                "Housing alignment or plastic actuator",
+                "Inspect the button mechanism before replacing components"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "When replacement is the better choice",
+          "p": [
+            "This is an electronics repair, not a software reset. It can take considerably longer than 45 minutes if you are unfamiliar with the mouse. A broken connector, swollen battery, torn circuit pad or uncertain replacement part is a reason to pause. If the mouse still qualifies for service, check warranty options first. Otherwise, a repair shop can inspect the switch and board without requiring you to buy equipment for a single repair."
+          ]
+        }
+      ],
+      "tip": "Keep the old switch until the mouse passes a sustained drag test. The part markings and physical dimensions are useful if the replacement does not behave correctly.",
+      "faqs": [
+        {
+          "q": "Why does my Logitech MX Anywhere 3 double-click on a single press?",
+          "a": "A worn switch contact is a possible cause, especially when it happens on multiple computers. However, click assignments and a damaged plastic button can also produce similar symptoms. Test those first."
+        },
+        {
+          "q": "Can I fix the left or right click without soldering?",
+          "a": "Sometimes cleaning around the button, adjusting settings or repairing the plastic button mechanism solves the issue. Replacing a soldered microswitch normally requires desoldering and soldering."
+        },
+        {
+          "q": "Which switch fits the MX Anywhere 3?",
+          "a": "Check the part markings on your own mouse. Match the footprint, electrical rating, terminal layout, actuator height and operating force. A switch advertised for another MX model is not automatically compatible."
+        },
+        {
+          "q": "Is the MX Anywhere 3S the same as the MX Anywhere 3?",
+          "a": "No. The 3S is a different model. Use model-specific disassembly instructions and compatible parts rather than assuming the original 3 guide applies unchanged."
+        },
+        {
+          "q": "Can I test my mouse after replacing the switch?",
+          "a": "Yes. Once the case is assembled safely, reconnect it to the computer and check single clicks, double-clicking, click-and-drag, context menus and scrolling. A successful repair should work without extra pressure."
+        }
+      ],
+      "related": [
+        "motherboard",
+        "overheating",
+        "windows-update"
+      ],
+      "sources": [
+        {
+          "label": "UFIXTEK · MX Anywhere 3 switch repair video (embedded above)",
+          "url": "https://www.youtube.com/watch?v=aNzKPWLNXqQ"
+        },
+        {
+          "label": "Logitech Support · Troubleshoot mouse button and key issues",
+          "url": "https://support.logi.com/hc/en-us/articles/360023179214-Troubleshoot-mouse-button-and-key-issues"
+        },
+        {
+          "label": "iFixit and Logitech · How to open an MX Anywhere 3",
+          "url": "https://www.ifixit.com/Guide/How+to+Open+Your+Logitech+MX+Anywhere+3/145685"
+        },
+        {
+          "label": "iFixit and Logitech · MX Anywhere 3 battery disconnection and replacement",
+          "url": "https://www.ifixit.com/Guide/Logitech+MX+Anywhere+3+Battery+Replacement/145719"
+        }
+      ],
+      "alt": "Illustration of a compact wireless mouse beside a microswitch, electronics screwdriver and soldering iron"
+    },
+    {
       slug: "delete-x-history",
       keyword: "how to delete x history",
       title: "How to Delete Your X History",
@@ -799,6 +993,7 @@
 
   // Older guides that should point readers to the new ones.
   const links = {
+    "motherboard": ["repair-logitech-mx-anywhere-3-click-switch", "overheating", "windows-update"],
     "recall-outlook": ["remove-open-to-work-linkedin", "schedule-text", "delete-instagram"],
     "block-sites-chrome": ["remove-yahoo-search-chrome", "slow-dns", "magnet-links"],
     "debloat-windows": ["remove-yahoo-search-chrome", "windows-update", "overheating"],
