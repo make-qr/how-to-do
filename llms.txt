@@ -102,6 +102,11 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [Screen Light](https://how-to-do.one/whitescreen/screen-light/): Turn your display into a comfortable video-call fill light. Adjust warmth, intensity and timer without installing an app.
 - [Dead Pixel Test](https://how-to-do.one/whitescreen/dead-pixel-test/): Manually inspect your display on white, black, RGB and gray fields. No rapid flashing, installation or account required.
 
+## Measurement tools
+
+- [Online Ruler](https://how-to-do.one/tools/online-ruler/): Measure objects on your screen with a free online ruler in centimeters, millimeters and inches. Calibrate with a card, a known length or your screen diagonal.
+- [All online tools](https://how-to-do.one/tools/): Browse measurement and display tools
+
 ## About
 
 - [About how-to-do](https://how-to-do.one/about/): what the site covers and how guides are written

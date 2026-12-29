@@ -3,6 +3,7 @@ import { createContext, runInContext } from "node:vm";
 import { fileURLToPath } from "node:url";
 import { official, alts } from "./extras.mjs";
 import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
+import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolsPages, toolPromo, toolPage } from "./tools.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -40,7 +41,7 @@ const pages = [
   ...categories.map(({ slug }) => `/category/${slug}/`),
   ...series.map(({ slug }) => `/series/${slug}/`),
   ...guides.map(({ slug }) => `/guide/${slug}/`),
-  newsRoot, ...news.map(articleRoute)
+  newsRoot, ...news.map(articleRoute), ...toolsPages
 ];
 
 const allPages = [...pages, ...screenTools.map(t => t.route)];
@@ -84,7 +85,21 @@ function structuredData(route, title, description) {
   const guide = guideAt(route);
   const newsEntry = newsAt(route);
 
-  if (newsEntry) {
+  if (route === rulerRoute) {
+    trail.push(["Tools", toolsRoot], ["Online Ruler", rulerRoute]);
+    graph.push({
+      "@type": "WebApplication", "@id": `${url}#application`, url,
+      name: "Online Ruler", description, inLanguage: "en", isPartOf: website, publisher,
+      applicationCategory: "UtilitiesApplication", operatingSystem: "Any",
+      browserRequirements: "JavaScript enabled", isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: 0, priceCurrency: "USD" }
+    });
+  } else if (route === toolsRoot) {
+    trail.push(["Tools", toolsRoot]);
+    const tools = [{route: rulerRoute, name: "Online Ruler"}, ...screenTools];
+    graph.push({"@type": "CollectionPage", "@id": `${url}#page`, url, name: "Free online tools", description, inLanguage: "en", isPartOf: website, publisher,
+      mainEntity: {"@type": "ItemList", numberOfItems: tools.length, itemListElement: tools.map((t,i)=>({"@type": "ListItem", position:i+1, name:t.name, url:origin+t.route}))}});
+  } else if (newsEntry) {
     trail.push(["SEO News", newsRoot], [newsEntry.title, route]);
     graph.push({
       "@type": "Article", "@id": `${url}#article`, headline: newsEntry.title,
@@ -190,6 +205,7 @@ function seoTags(route, title, description) {
       ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
+    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=1">`, `<script defer src="${rulerRoute}ruler.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,
@@ -212,12 +228,13 @@ function build({ html, title, description }, head) {
 }
 
 for (const route of pages) {
-  const page = route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
+  const page = toolsPages.includes(route) ? toolPage(route, screenTools, escapeHtml) : route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
   if (route === "/") {
     const promo = '<section class="block prose" aria-labelledby="screen-tools-heading"><h2 id="screen-tools-heading">Free display tools</h2><p>Open a full-screen white or colored background, check your monitor for unusual pixels, or use a spare screen as a light.</p><p><a class="btn link" href="/whitescreen/">Open White Screen</a> <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
-    page.html = page.html.replace('<h2 class="section-label">More how-to guides</h2>', promo + '\n      <h2 class="section-label">More how-to guides</h2>');
+    page.html = page.html.replace('<h2 class="section-label">More how-to guides</h2>', promo + '\n      ' + toolPromo() + '\n      <h2 class="section-label">More how-to guides</h2>');
   }
   if (route === "/topics/") page.html += '<section class="block prose"><h2>Display tools</h2><p><a href="/whitescreen/">White Screen and color screens</a> · <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
+  if (route === "/topics/") page.html += toolPromo();
   if (route === "/" || route === "/topics/") page.html += `\n      ${newsPromo(news, escapeHtml)}`;
   mkdirSync("." + route, { recursive: true });
   writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description)));
@@ -238,7 +255,7 @@ writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   ...allPages.map((route) => {
     const guide = guideAt(route);
     const newsEntry = newsAt(route);
-    const date = screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
+    const date = toolsPages.includes(route) ? toolDate : screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
     return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   "</urlset>", ""].join("\n"));
@@ -268,6 +285,7 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
   ...categories.flatMap((c) => [`## ${c.name}`, "",
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
   "## Display tools", "", ...screenTools.map(t => `- [${t.name}](${origin}${t.route}): ${t.description}`), "",
+  "## Measurement tools", "", `- [Online Ruler](${origin}${rulerRoute}): ${rulerDescription}`, `- [All online tools](${origin}${toolsRoot}): Browse measurement and display tools`, "",
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
   ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, ...(g.updated ? [`Updated: ${g.updated}`] : []), "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
