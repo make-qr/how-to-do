@@ -530,3 +530,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Refresh integrated color controls and metadata after legacy tools.
+    import subprocess, sys
+    subprocess.run([sys.executable, str(ROOT.parent / "_build" / "white-screen.py")], check=True)

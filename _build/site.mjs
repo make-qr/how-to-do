@@ -8,6 +8,7 @@ process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
 const origin = "https://how-to-do.one";
 const news = readNews();
+const screenTools = JSON.parse(readFileSync("_build/white-screen.json", "utf8"));
 const newsAt = (route) => news.find((entry) => articleRoute(entry) === route);
 const context = createContext({ window: {}, URLSearchParams, console });
 for (const file of ["js/data.js", "js/more.js", "js/long.js", "js/app.js"]) {
@@ -42,6 +43,8 @@ const pages = [
   newsRoot, ...news.map(articleRoute)
 ];
 
+const allPages = [...pages, ...screenTools.map(t => t.route)];
+const screenAt = route => screenTools.find(t => t.route === route);
 const guideUrl = ({ slug }) => `${origin}/guide/${slug}/`;
 const photoUrl = (guide) => `${origin}/assets/img/${guide.image || guide.slug}.jpg`;
 const categoryName = (slug) => categories.find((c) => c.slug === slug)?.name;
@@ -210,6 +213,11 @@ function build({ html, title, description }, head) {
 
 for (const route of pages) {
   const page = route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
+  if (route === "/") {
+    const promo = '<section class="block prose" aria-labelledby="screen-tools-heading"><h2 id="screen-tools-heading">Free display tools</h2><p>Open a full-screen white or colored background, check your monitor for unusual pixels, or use a spare screen as a light.</p><p><a class="btn link" href="/whitescreen/">Open White Screen</a> <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
+    page.html = page.html.replace('<h2 class="section-label">More how-to guides</h2>', promo + '\n      <h2 class="section-label">More how-to guides</h2>');
+  }
+  if (route === "/topics/") page.html += '<section class="block prose"><h2>Display tools</h2><p><a href="/whitescreen/">White Screen and color screens</a> · <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
   if (route === "/" || route === "/topics/") page.html += `\n      ${newsPromo(news, escapeHtml)}`;
   mkdirSync("." + route, { recursive: true });
   writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description)));
@@ -227,10 +235,10 @@ writeFileSync("js/index.js", `window.SITE=${JSON.stringify(index)};\n`);
 const newest = (list) => list.reduce((latest, g) => ((g.updated || g.date) > latest ? (g.updated || g.date) : latest), "");
 writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
-  ...pages.map((route) => {
+  ...allPages.map((route) => {
     const guide = guideAt(route);
     const newsEntry = newsAt(route);
-    const date = guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []);
+    const date = screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
     return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   "</urlset>", ""].join("\n"));
@@ -259,6 +267,7 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
   `Full text of every guide: ${origin}/llms-full.txt`, "",
   ...categories.flatMap((c) => [`## ${c.name}`, "",
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
+  "## Display tools", "", ...screenTools.map(t => `- [${t.name}](${origin}${t.route}): ${t.description}`), "",
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
   ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, ...(g.updated ? [`Updated: ${g.updated}`] : []), "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
@@ -269,7 +278,7 @@ writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, 
     ...(g.sources || []).map((s) => `Source: ${s.label}, ${s.url}`),
     ...(g.official || []).map(([label, url]) => `Official help: ${label}, ${url}`), ""])].join("\n"));
 
-for (const file of [...pages.map((route) => `.${route}index.html`), "./404.html"]) {
+for (const file of [...allPages.map((route) => `.${route}index.html`), "./404.html"]) {
   const output = readFileSync(file, "utf8");
   const targets = [
     ...[...output.matchAll(/(?:href|src)="(\/(?!\/)[^"?#]*)(?:[?#][^"]*)?"/g)].map((m) => m[1]),
@@ -279,4 +288,4 @@ for (const file of [...pages.map((route) => `.${route}index.html`), "./404.html"
     if (!existsSync("." + target + (target.endsWith("/") ? "index.html" : ""))) throw new Error(`Broken link in ${file}: ${target}`);
   }
 }
-console.log(`Generated and checked ${pages.length} pages with sitemap, feed, and llms.txt.`);
+console.log(`Generated and checked ${allPages.length} pages with sitemap, feed, and llms.txt.`);

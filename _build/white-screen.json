@@ -1,0 +1,74 @@
+[
+  {
+    "route": "/whitescreen/",
+    "name": "White Screen",
+    "description": "Open a pure white screen online for display checks, tracing, video-call light or a plain white background.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/black-screen/",
+    "name": "Black Screen",
+    "description": "Open a full black screen online for bright-pixel checks, a distraction-free display and a dark background.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/red-screen/",
+    "name": "Red Screen",
+    "description": "Open a full red screen to compare red subpixels, view display tint, or create a solid red image.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/green-screen/",
+    "name": "Green Screen",
+    "description": "Open a pure green screen for display checks or a solid green background.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/blue-screen/",
+    "name": "Blue Screen",
+    "description": "Open a full blue background for visual display checks or download a blue PNG.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/grey-screen/",
+    "name": "Gray Screen",
+    "description": "Open a neutral gray screen to compare display uniformity, tint and dark patches.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/yellow-screen/",
+    "name": "Yellow Screen",
+    "description": "Open a bright yellow screen online and create a solid yellow PNG.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/pink-screen/",
+    "name": "Pink Screen",
+    "description": "Open a soft pink fullscreen background or download a custom pink PNG.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/orange-screen/",
+    "name": "Orange Screen",
+    "description": "Open an orange screen online for a solid colorful background or visual display comparison.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/purple-screen/",
+    "name": "Purple Screen",
+    "description": "Open a full purple screen online for a plain purple background and custom PNG downloads.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/screen-light/",
+    "name": "Screen Light",
+    "description": "Turn your display into a comfortable video-call fill light. Adjust warmth, intensity and timer without installing an app.",
+    "updated": "2026-12-29"
+  },
+  {
+    "route": "/whitescreen/dead-pixel-test/",
+    "name": "Dead Pixel Test",
+    "description": "Manually inspect your display on white, black, RGB and gray fields. No rapid flashing, installation or account required.",
+    "updated": "2026-12-29"
+  }
+]

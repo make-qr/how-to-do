@@ -87,6 +87,21 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 - [How to Tie a Tie (Easy Four-in-Hand Knot)](https://how-to-do.one/guide/how-to-tie-a-tie/): Learn the four-in-hand, the easiest tie knot, with two short videos, a picture for every step, and fixes for the usual mistakes.
 
+## Display tools
+
+- [White Screen](https://how-to-do.one/whitescreen/): Open a pure white screen online for display checks, tracing, video-call light or a plain white background.
+- [Black Screen](https://how-to-do.one/whitescreen/black-screen/): Open a full black screen online for bright-pixel checks, a distraction-free display and a dark background.
+- [Red Screen](https://how-to-do.one/whitescreen/red-screen/): Open a full red screen to compare red subpixels, view display tint, or create a solid red image.
+- [Green Screen](https://how-to-do.one/whitescreen/green-screen/): Open a pure green screen for display checks or a solid green background.
+- [Blue Screen](https://how-to-do.one/whitescreen/blue-screen/): Open a full blue background for visual display checks or download a blue PNG.
+- [Gray Screen](https://how-to-do.one/whitescreen/grey-screen/): Open a neutral gray screen to compare display uniformity, tint and dark patches.
+- [Yellow Screen](https://how-to-do.one/whitescreen/yellow-screen/): Open a bright yellow screen online and create a solid yellow PNG.
+- [Pink Screen](https://how-to-do.one/whitescreen/pink-screen/): Open a soft pink fullscreen background or download a custom pink PNG.
+- [Orange Screen](https://how-to-do.one/whitescreen/orange-screen/): Open an orange screen online for a solid colorful background or visual display comparison.
+- [Purple Screen](https://how-to-do.one/whitescreen/purple-screen/): Open a full purple screen online for a plain purple background and custom PNG downloads.
+- [Screen Light](https://how-to-do.one/whitescreen/screen-light/): Turn your display into a comfortable video-call fill light. Adjust warmth, intensity and timer without installing an app.
+- [Dead Pixel Test](https://how-to-do.one/whitescreen/dead-pixel-test/): Manually inspect your display on white, black, RGB and gray fields. No rapid flashing, installation or account required.
+
 ## About
 
 - [About how-to-do](https://how-to-do.one/about/): what the site covers and how guides are written
