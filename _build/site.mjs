@@ -208,7 +208,7 @@ function seoTags(route, title, description) {
       ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
-    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=4">`, `<script defer src="${rulerRoute}ruler.js?v=4"></script>`] : []),
+    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=4">`, `<script defer src="${rulerRoute}ruler.js?v=5"></script>`] : []),
     ...(labTools.some(t=>t.route===route) ? [`<link rel="stylesheet" href="/tools/lab.css?v=1">`, `<script type="module" src="/tools/lab.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [

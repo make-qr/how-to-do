@@ -186,7 +186,7 @@ export function renderI18n(r) {
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   ${[meta("og:site_name", "how-to-do"), meta("og:type", key && !topic.tool ? "article" : "website"), meta("og:locale", l.locale), ...alternates(r).filter(([c]) => c !== l.lang).map(([c]) => meta("og:locale:alternate", c === "en" ? "en_US" : langs.find((x) => x.lang === c).locale)), meta("og:url", url), meta("og:title", p.title), meta("og:description", p.desc), meta("og:image", image), meta("og:image:alt", p.alt || p.h1), meta("og:image:width", "1200"), meta("og:image:height", topic ? "800" : "630"), meta("twitter:card", "summary_large_image", "name")].join("\n  ")}
   ${css.map((h) => `<link rel="stylesheet" href="${h}">`).join("\n  ")}
-  ${topic?.tool === "ruler" ? '<script defer src="/tools/online-ruler/ruler.js?v=4"></script>' : screen ? '<script defer src="/whitescreen/js/studio.js?v=3"></script>' : ""}
+  ${topic?.tool === "ruler" ? '<script defer src="/tools/online-ruler/ruler.js?v=5"></script>' : screen ? '<script defer src="/whitescreen/js/studio.js?v=3"></script>' : ""}
   <script type="application/ld+json">${json({ "@context": "https://schema.org", "@graph": graph })}</script>
   ${screen ? "" : `<script>try{var e=localStorage.getItem("theme-preference")||"system";document.documentElement.dataset.theme="dark"===e||"light"!==e&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){}</script>`}
 </head>

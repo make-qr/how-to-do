@@ -23,8 +23,148 @@
       "402x874@3":153.3,"420x912@3":153.3,"428x926@3":152.7,"430x932@3":153.3,"440x956@3":153.3},
     iPad: {"744x1133@2":163,"810x1080@2":132,"820x1180@2":132,"834x1112@2":132,"834x1194@2":132,"834x1210@2":132,"1024x1366@2":132,"1032x1376@2":132}
   };
+  // Android phones: published screen diagonal in inches, matched by model code. Only models whose
+  // size was checked against a public specification are listed; foldables are left out.
+  const androidPhones = [
+    ["Samsung Galaxy S10e",5.8,/^SM-(G970)/],
+    ["Samsung Galaxy S10",6.1,/^SM-(G973)/],
+    ["Samsung Galaxy S10+",6.4,/^SM-(G975)/],
+    ["Samsung Galaxy Note10",6.3,/^SM-(N970)/],
+    ["Samsung Galaxy Note10+",6.8,/^SM-(N97[56])/],
+    ["Samsung Galaxy S20",6.2,/^SM-(G98[01])/],
+    ["Samsung Galaxy S20+",6.7,/^SM-(G98[56])/],
+    ["Samsung Galaxy S20 Ultra",6.9,/^SM-(G988)/],
+    ["Samsung Galaxy S20 FE",6.5,/^SM-(G78[01])/],
+    ["Samsung Galaxy Note20",6.7,/^SM-(N98[01])/],
+    ["Samsung Galaxy Note20 Ultra",6.9,/^SM-(N98[56])/],
+    ["Samsung Galaxy S21",6.2,/^SM-(G991)/],
+    ["Samsung Galaxy S21+",6.7,/^SM-(G996)/],
+    ["Samsung Galaxy S21 Ultra",6.8,/^SM-(G998)/],
+    ["Samsung Galaxy S21 FE",6.4,/^SM-(G990)/],
+    ["Samsung Galaxy S22",6.1,/^SM-(S901)/],
+    ["Samsung Galaxy S22+",6.6,/^SM-(S906)/],
+    ["Samsung Galaxy S22 Ultra",6.8,/^SM-(S908)/],
+    ["Samsung Galaxy S23",6.1,/^SM-(S911)/],
+    ["Samsung Galaxy S23+",6.6,/^SM-(S916)/],
+    ["Samsung Galaxy S23 Ultra",6.8,/^SM-(S918)/],
+    ["Samsung Galaxy S23 FE",6.4,/^SM-(S711)/],
+    ["Samsung Galaxy S24",6.2,/^SM-(S921)/],
+    ["Samsung Galaxy S24+",6.7,/^SM-(S926)/],
+    ["Samsung Galaxy S24 Ultra",6.8,/^SM-(S928)/],
+    ["Samsung Galaxy S24 FE",6.7,/^SM-(S721)/],
+    ["Samsung Galaxy S25",6.2,/^SM-(S931)/],
+    ["Samsung Galaxy S25+",6.7,/^SM-(S936)/],
+    ["Samsung Galaxy S25 Ultra",6.9,/^SM-(S938)/],
+    ["Samsung Galaxy S25 Edge",6.7,/^SM-(S937)/],
+    ["Samsung Galaxy S25 FE",6.7,/^SM-(S731)/],
+    ["Samsung Galaxy S26",6.3,/^SM-(S942)/],
+    ["Samsung Galaxy S26+",6.7,/^SM-(S947)/],
+    ["Samsung Galaxy S26 Ultra",6.9,/^SM-(S948)/],
+    ["Samsung Galaxy A04s",6.5,/^SM-(A047)/],
+    ["Samsung Galaxy A06",6.7,/^SM-(A06[56])/],
+    ["Samsung Galaxy A07",6.7,/^SM-(A075)/],
+    ["Samsung Galaxy A12",6.5,/^SM-(A12[57])/],
+    ["Samsung Galaxy A13",6.6,/^SM-(A13[57])/],
+    ["Samsung Galaxy A13 5G",6.5,/^SM-(A136)/],
+    ["Samsung Galaxy A14",6.6,/^SM-(A14[56])/],
+    ["Samsung Galaxy A15",6.5,/^SM-(A15[56])/],
+    ["Samsung Galaxy A16",6.7,/^SM-(A16[56])/],
+    ["Samsung Galaxy A17",6.7,/^SM-(A17[56])/],
+    ["Samsung Galaxy A21s",6.5,/^SM-(A217)/],
+    ["Samsung Galaxy A22",6.4,/^SM-(A225)/],
+    ["Samsung Galaxy A22 5G",6.6,/^SM-(A226)/],
+    ["Samsung Galaxy A23",6.6,/^SM-(A23[56])/],
+    ["Samsung Galaxy A24",6.5,/^SM-(A245)/],
+    ["Samsung Galaxy A25",6.5,/^SM-(A256)/],
+    ["Samsung Galaxy A26",6.7,/^SM-(A266)/],
+    ["Samsung Galaxy A31",6.4,/^SM-(A315)/],
+    ["Samsung Galaxy A32",6.4,/^SM-(A325)/],
+    ["Samsung Galaxy A32 5G",6.5,/^SM-(A326)/],
+    ["Samsung Galaxy A33",6.4,/^SM-(A336)/],
+    ["Samsung Galaxy A34",6.6,/^SM-(A346)/],
+    ["Samsung Galaxy A35",6.6,/^SM-(A356)/],
+    ["Samsung Galaxy A36",6.7,/^SM-(A366)/],
+    ["Samsung Galaxy A37",6.7,/^SM-(A376)/],
+    ["Samsung Galaxy A51",6.5,/^SM-(A515)/],
+    ["Samsung Galaxy A52",6.5,/^SM-(A52[56])/],
+    ["Samsung Galaxy A53",6.5,/^SM-(A536)/],
+    ["Samsung Galaxy A54",6.4,/^SM-(A546)/],
+    ["Samsung Galaxy A55",6.6,/^SM-(A556)/],
+    ["Samsung Galaxy A56",6.7,/^SM-(A566)/],
+    ["Samsung Galaxy A57",6.7,/^SM-(A576)/],
+    ["Samsung Galaxy A71",6.7,/^SM-(A715)/],
+    ["Samsung Galaxy A72",6.7,/^SM-(A725)/],
+    ["Samsung Galaxy A73",6.7,/^SM-(A736)/],
+    ["Pixel 4a",5.8,/^Pixel 4a$/],
+    ["Pixel 4a (5G)",6.2,/^Pixel 4a \(5G\)$/],
+    ["Pixel 5",6,/^Pixel 5$/],
+    ["Pixel 5a",6.34,/^Pixel 5a$/],
+    ["Pixel 6",6.4,/^Pixel 6$/],
+    ["Pixel 6 Pro",6.7,/^Pixel 6 Pro$/],
+    ["Pixel 6a",6.1,/^Pixel 6a$/],
+    ["Pixel 7",6.3,/^Pixel 7$/],
+    ["Pixel 7 Pro",6.7,/^Pixel 7 Pro$/],
+    ["Pixel 7a",6.1,/^Pixel 7a$/],
+    ["Pixel 8",6.2,/^Pixel 8$/],
+    ["Pixel 8 Pro",6.7,/^Pixel 8 Pro$/],
+    ["Pixel 8a",6.1,/^Pixel 8a$/],
+    ["Pixel 9",6.3,/^Pixel 9$/],
+    ["Pixel 9 Pro",6.3,/^Pixel 9 Pro$/],
+    ["Pixel 9 Pro XL",6.8,/^Pixel 9 Pro XL$/],
+    ["Pixel 9a",6.3,/^Pixel 9a$/],
+    ["Pixel 10",6.3,/^Pixel 10$/],
+    ["Pixel 10 Pro",6.3,/^Pixel 10 Pro$/],
+    ["Pixel 10 Pro XL",6.8,/^Pixel 10 Pro XL$/],
+    ["Pixel 10a",6.3,/^Pixel 10a$/],
+    ["Pixel 11",6.3,/^Pixel 11$/],
+    ["Pixel 11 Pro",6.3,/^Pixel 11 Pro$/],
+    ["Pixel 11 Pro XL",6.8,/^Pixel 11 Pro XL$/],
+    ["Redmi Note 10",6.43,/^M2101K7A[GI]/],
+    ["Redmi Note 10 Pro",6.67,/^M2101K6[GPI]/],
+    ["Redmi Note 11",6.43,/^2201117T[GILY]/],
+    ["Redmi Note 11 Pro",6.67,/^(?:2201116(T[GI]|S[GR]))/],
+    ["Redmi Note 12",6.67,/^(?:23021RAA(2Y|EG)|23027RAD4I|23028RA60L)/],
+    ["Redmi Note 13",6.67,/^(?:23124RA7EO|23129RA5FL|23129RAA4G|2312DRAAB[CGI])/],
+    ["Redmi Note 13 Pro",6.67,/^(?:23117RA68G|2312DRA50[CGI]|23090RA98[CGI])/],
+    ["Redmi 10",6.5,/^(?:21061119[AD]G|21121119(SG|VL)|22011119UY)/],
+    ["Redmi 12",6.79,/^23053RN02[AILY]/],
+    ["Redmi 12C",6.71,/^(?:22120RN86[GI]|22126RN91Y|2212ARNC4L)/],
+    ["Redmi 13",6.79,/^(?:24040RN64Y|24049RN28L|2404ARN45A)/],
+    ["Redmi 13C",6.74,/^(?:23100RN82L|23106RN0DA|23108RN04Y|2311DRN14I)/],
+    ["Redmi A3",6.71,/^(?:23129RN51[HX]|2312CRNCCL)/],
+    ["Redmi 15",6.9,/^25062RN2D[ELY]/],
+    ["Redmi 15C",6.9,/^25078RA3E[AELY]/],
+    ["Xiaomi 11T",6.67,/^(?:21081111RG|2107113S[GIR])/],
+    ["Xiaomi 12T",6.67,/^(?:22071212AG|22081212(C|R|UG))/],
+    ["Xiaomi 13",6.36,/^2211133[CG]/],
+    ["Xiaomi 13 Pro",6.73,/^2210132[CG]/],
+    ["Xiaomi 13T",6.67,/^(?:2306EPN60G|23078PND5G|23088PND5R)/],
+    ["Xiaomi 14",6.36,/^23127PN0C[CG]/],
+    ["Xiaomi 14T",6.67,/^(?:2406APNFAG|2407FPN8E[GR])/],
+    ["Xiaomi 15",6.36,/^24129PN74[CGI]/],
+    ["Xiaomi 15T",6.83,/^(?:25069PTEBG|2506BPN68[GR])/],
+    ["Xiaomi 17",6.3,/^25113PN0E[CGI]/],
+    ["POCO X3",6.67,/^(?:M2007J20C[GI]|M2102J20S[GI])/],
+    ["POCO F5",6.67,/^23049PCD8[GI]/],
+    ["POCO M6 Pro",6.67,/^2312FPCA6G/],
+    ["OPPO A18",6.56,/^CPH2591/],
+    ["OPPO A38",6.56,/^CPH2579/],
+    ["OPPO Reno14",6.59,/^CPH2737/],
+    ["OPPO Reno14 F",6.57,/^CPH2743/],
+    ["OPPO Reno14 Pro",6.83,/^CPH2739/]
+  ];
+  // Chrome hides the model in the user agent ("K") and gives it on request; other browsers and in-app views still print it.
+  let model = /Android[^;)]*; (?:[a-z]{2}-[a-z]{2}; )?([^;)]+?)(?: Build\/|\)|;)/.exec(navigator.userAgent)?.[1] || "";
+  function detectAndroid() {
+    const phoneInfo = androidPhones.find(row => row[2].test(model.replace(/^SAMSUNG /i, "")));
+    const short = Math.min(screen.width, screen.height), long = Math.max(screen.width, screen.height);
+    // A page zoom or a desktop-style window makes the reported screen size useless for scaling.
+    const zoomed = portrait.matches && Math.abs(window.innerWidth / short - 1) > 0.02;
+    return phoneInfo && !zoomed && long / short > 1.9 && long / short < 2.4 ? {name: phoneInfo[0], ppi: Math.hypot(short, long) / phoneInfo[1]} : null;
+  }
   function detect() {
     const ua = navigator.userAgent;
+    if (model) return detectAndroid();
     const name = /iPhone/.test(ua) ? "iPhone" : /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iPad" : "";
     const key = Math.min(screen.width, screen.height) + "x" + Math.max(screen.width, screen.height) + "@" + (window.devicePixelRatio || 1);
     const ppi = applePpi[name]?.[key];
@@ -190,6 +330,12 @@
   }
   if(phone)refType.value="53.98";
   loadScale();resetReferencePreview();draw();
+  // The model is read on the device only, to pick a scale; it is never sent anywhere.
+  if (navigator.userAgentData?.platform === "Android") navigator.userAgentData.getHighEntropyValues?.(["model"]).then(info => {
+    if (!info.model || info.model === model) return;
+    model = info.model;
+    if (method === "estimate" && drag === null && detect()) { loadScale(); resetReferencePreview(); draw(); }
+  }).catch(() => {});
   new ResizeObserver(()=>{draw();const max=refMax();if(Number(refInput.max)!==max){refInput.max=String(max);updateReferenceBar();}}).observe(track);
   new ResizeObserver(draw).observe(canvas);
   window.addEventListener("resize",onDisplayChange);window.visualViewport?.addEventListener("resize",onDisplayChange);
