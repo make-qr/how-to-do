@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "december-2026-google-search-recap",
+    "title": "December 2026 Google Search Recap: What Website Owners Should Check",
+    "description": "Confirmed Google core and spam updates, new AI Search reporting, and a practical SEO checklist for English-language how-to publishers.",
+    "published": "2026-12-29",
+    "period": "December 1–28, 2026 · inaugural recap",
+    "intro": "December brought changes to Google Search ranking systems and to the way publishers can measure AI search visibility. This inaugural roundup separates confirmed announcements from practical recommendations. The final full week of December produced no newly confirmed major ranking or backlink policy update in the sources reviewed.",
+    "sections": [
+      {
+        "heading": "December core update: completed",
+        "status": "Confirmed by Google",
+        "facts": "Google's final status record dates the rollout to December 2–18, 2026. Its earlier announcement described improvements for relevant content, complex questions and personalized results. The release applies across supported languages and locations.",
+        "impact": "Clicks and positions for individual tutorials may change. The timing alone cannot establish whether a decline was caused by this update, the overlapping spam update, seasonal demand, or another issue.",
+        "actions": ["Compare a complete post-rollout week with a comparable pre-rollout period in Search Console. Segment by country, device and landing page.", "For declining guides, check the exact task, current software version, practical steps and supporting sources before editing. Avoid site-wide changes based only on a short swing."],
+        "sources": [{"label":"Google Search Status Dashboard — December core update","url":"https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"},{"label":"Google's guidance for evaluating ranking changes","url":"https://developers.google.com/search/docs/ranking/stay-informed"}]
+      },
+      {
+        "heading": "December spam update: completed",
+        "status": "Confirmed by Google",
+        "facts": "Google reported that the global spam update ran on December 8–9. Its status notice does not identify a specific category of link abuse as the focus.",
+        "impact": "Publishers should review existing practices against Google's spam policies. A change in rankings alone is not evidence that a site's backlinks were targeted.",
+        "actions": ["Review Search Console's Manual Actions and Security Issues reports, and check automatically generated or repetitive pages for real user value.", "Review paid or exchanged links, and qualify sponsored links appropriately. Earn relevant editorial references with useful tutorials, original examples and tools; do not assume a large volume of links is the goal."],
+        "sources": [{"label":"Google Search Status Dashboard — December spam update","url":"https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"},{"label":"Google Search spam policies","url":"https://developers.google.com/search/docs/essentials/spam-policies"}]
+      },
+      {
+        "heading": "AI Search performance data in the Search Console API",
+        "status": "Confirmed by Google on December 9",
+        "facts": "Google added generative AI performance data and platform properties to the Search Console API. The Search Analytics API now supports an optional scope parameter for AI performance reporting.",
+        "impact": "Publishers with access to the relevant reporting can build a more useful picture of Search generative AI performance alongside conventional search data. This is a measurement change, not a new ranking requirement.",
+        "actions": ["Check the reports available to your verified property and establish a baseline of clicks, impressions and CTR where available.", "Use the data to identify guides with meaningful search visibility and potential content gaps. Where useful, add accurate instructions, real examples and original visual explanations."],
+        "sources": [{"label":"Google Search Central — Search Console API announcement","url":"https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"}]
+      },
+      {
+        "heading": "January 2027 core update: announced, not yet released",
+        "status": "Advance notice from Google on December 16",
+        "facts": "Google announced a planned January 2027 core update, including improvements in evaluating content freshness for longer and more complex questions. As of December 29, the notice does not provide a rollout start date.",
+        "impact": "Time-sensitive how-to guides can benefit from a review for actual accuracy. There is no basis in the announcement for treating all old pages as outdated or for changing dates alone.",
+        "actions": ["Review tutorials about app menus, device settings and software versions against the current official documentation.", "Update the visible revision date only when the underlying content has materially changed. Keep useful evergreen guides accurate without rewriting them merely to appear new."],
+        "sources": [{"label":"Google Search Status Dashboard — January 2027 core update notice","url":"https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"}]
+      }
+    ],
+    "related": [
+      {"label":"Mac screenshot shortcuts and saving tips","url":"/guide/screenshot-mac/"},
+      {"label":"Windows screenshot guide","url":"/guide/screenshot-windows/"}
+    ]
+  }
+]

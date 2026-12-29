@@ -2,10 +2,13 @@ import { readFileSync, mkdirSync, writeFileSync, existsSync } from "node:fs";
 import { createContext, runInContext } from "node:vm";
 import { fileURLToPath } from "node:url";
 import { official, alts } from "./extras.mjs";
+import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
 const origin = "https://how-to-do.one";
+const news = readNews();
+const newsAt = (route) => news.find((entry) => articleRoute(entry) === route);
 const context = createContext({ window: {}, URLSearchParams, console });
 for (const file of ["js/data.js", "js/more.js", "js/long.js", "js/app.js"]) {
   runInContext(readFileSync(file, "utf8"), context, { filename: file });
@@ -35,7 +38,8 @@ const pages = [
   "/", "/guides/", "/topics/", "/about/", "/contact/", "/privacy/", "/terms/", "/rss/",
   ...categories.map(({ slug }) => `/category/${slug}/`),
   ...series.map(({ slug }) => `/series/${slug}/`),
-  ...guides.map(({ slug }) => `/guide/${slug}/`)
+  ...guides.map(({ slug }) => `/guide/${slug}/`),
+  newsRoot, ...news.map(articleRoute)
 ];
 
 const guideUrl = ({ slug }) => `${origin}/guide/${slug}/`;
@@ -75,8 +79,26 @@ function structuredData(route, title, description) {
   ];
   const trail = [["Home", "/"]];
   const guide = guideAt(route);
+  const newsEntry = newsAt(route);
 
-  if (guide) {
+  if (newsEntry) {
+    trail.push(["SEO News", newsRoot], [newsEntry.title, route]);
+    graph.push({
+      "@type": "Article", "@id": `${url}#article`, headline: newsEntry.title,
+      description, datePublished: newsEntry.published, dateModified: newsEntry.updated || newsEntry.published,
+      image: `${origin}/assets/brand/og.png`, inLanguage: "en", author: publisher, publisher,
+      isPartOf: website, mainEntityOfPage: url, articleSection: "SEO News",
+      citation: [...new Set(newsEntry.sections.flatMap((section) => section.sources.map((source) => source.url)))]
+    });
+  } else if (route === newsRoot) {
+    trail.push(["SEO News", newsRoot]);
+    graph.push({ "@type": "CollectionPage", "@id": `${url}#page`, url, name: "SEO News", description,
+      inLanguage: "en", isPartOf: website, publisher,
+      mainEntity: { "@type": "ItemList", numberOfItems: news.length, itemListElement: news.map((entry, i) => ({
+        "@type": "ListItem", position: i + 1, url: origin + articleRoute(entry), name: entry.title
+      })) }
+    });
+  } else if (guide) {
     trail.push([categoryName(guide.category), `/category/${guide.category}/`]);
     if (guide.tocSections && guide.series) trail.push([series.find(s => s.slug === guide.series).name, `/series/${guide.series}/`]);
     trail.push([guide.title, route]);
@@ -143,12 +165,13 @@ function structuredData(route, title, description) {
 
 function seoTags(route, title, description) {
   const guide = guideAt(route);
+  const newsEntry = newsAt(route);
   const property = (name, value) => `<meta property="${name}" content="${escapeHtml(value)}">`;
   return [
     `<link rel="canonical" href="${origin}${route}">`,
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">`,
     property("og:site_name", "how-to-do"),
-    property("og:type", guide ? "article" : "website"),
+    property("og:type", guide || newsEntry ? "article" : "website"),
     property("og:locale", "en_US"),
     property("og:url", origin + route),
     property("og:title", guide ? (guide.seoTitle || guide.title) : title),
@@ -160,6 +183,10 @@ function seoTags(route, title, description) {
       ...(guide.updated ? [property("article:modified_time", guide.updated)] : []),
       property("article:section", categoryName(guide.category))
     ] : [property("og:image:width", "1200"), property("og:image:height", "630")]),
+    ...(newsEntry ? [property("article:published_time", newsEntry.published),
+      ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
+      property("article:section", "SEO News")] : []),
+    ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,
@@ -182,7 +209,8 @@ function build({ html, title, description }, head) {
 }
 
 for (const route of pages) {
-  const page = renderPage(route);
+  const page = route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
+  if (route === "/" || route === "/topics/") page.html += `\n      ${newsPromo(news, escapeHtml)}`;
   mkdirSync("." + route, { recursive: true });
   writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description)));
 }
@@ -201,7 +229,8 @@ writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
   ...pages.map((route) => {
     const guide = guideAt(route);
-    const date = guide ? (guide.updated || guide.date) : newest(listed(route) || []);
+    const newsEntry = newsAt(route);
+    const date = guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []);
     return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   "</urlset>", ""].join("\n"));
@@ -213,6 +242,7 @@ writeFileSync("feed.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   `<atom:link href="${origin}/feed.xml" rel="self" type="application/rss+xml"/>`,
   ...byDate.slice(0, 20).map((g) => `<item><title>${escapeHtml(g.title)}</title><link>${guideUrl(g)}</link><guid>${guideUrl(g)}</guid><pubDate>${new Date(g.date + "T00:00:00Z").toUTCString()}</pubDate><category>${escapeHtml(categoryName(g.category))}</category><description>${escapeHtml(g.dek)}</description></item>`),
   "</channel></rss>", ""].join("\n"));
+writeFileSync(`.${newsRoot}feed.xml`, newsFeed(news, origin, escapeHtml));
 
 writeFileSync("site.webmanifest", JSON.stringify({
   name: "how-to-do", short_name: "how-to-do", description: summary, start_url: "/", display: "browser",
