@@ -26,26 +26,18 @@ export function toolPage(route, screenTools, esc) {
   return {
     title: rulerTitle + " · how-to-do",
     description: rulerDescription,
-    html: `<div class="ruler-page">
-    <nav class="ruler-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Online ruler</nav>
-    <h1 class="page-title">Online ruler</h1><p class="lede">Measure real-world lengths in cm, mm or inches. Calibrate the scale to your own display first.</p>
+    html: `<div class="ruler-page" id="ruler-page" data-direction="horizontal">
     <section id="ruler-workspace" class="ruler-workspace" aria-label="Interactive ruler">
+      <canvas id="ruler-canvas" tabindex="0" role="img" aria-label="Interactive ruler. Drag between two points to measure. Use arrow keys to adjust the end point and Shift plus arrow keys to adjust the start."></canvas>
       <div class="ruler-toolbar">
-        <div class="ruler-control"><span id="unit-label">Units</span><div class="ruler-segment" role="group" aria-labelledby="unit-label">
-          <button type="button" data-unit="cm" aria-pressed="true">cm</button><button type="button" data-unit="mm" aria-pressed="false">mm</button><button type="button" data-unit="in" aria-pressed="false">in</button></div></div>
-        <div class="ruler-control"><span id="direction-label">Direction</span><div class="ruler-segment" role="group" aria-labelledby="direction-label">
-          <button type="button" data-direction="horizontal" aria-pressed="true">Horizontal</button><button type="button" data-direction="vertical" aria-pressed="false">Vertical</button></div></div>
-        <div class="ruler-actions"><button type="button" id="focus-calibration">Calibrate</button><button type="button" id="fullscreen-ruler">Full screen</button><button type="button" id="rotate-ruler" aria-pressed="false">Rotate 90°</button></div>
+        <div class="ruler-segment" role="group" aria-label="Units"><button type="button" data-unit="cm" aria-pressed="true">cm</button><button type="button" data-unit="in" aria-pressed="false">inch</button></div>
+        <button type="button" id="focus-calibration">Calibrate</button><button type="button" id="fullscreen-ruler">Full screen</button><button type="button" id="rotate-ruler" aria-pressed="false">Rotate</button>
       </div>
-      <div class="ruler-status" role="status"><strong id="scale-status">Estimated scale — calibrate before measuring</strong><span id="scale-details">96 CSS pixels per inch (estimate)</span></div>
-      <div class="ruler-stage" id="ruler-stage" data-direction="horizontal">
-        <canvas id="ruler-canvas" tabindex="0" role="img" aria-label="Interactive ruler. Drag between two points to measure. Use arrow keys to adjust the end point and Shift plus arrow keys to adjust the start."></canvas>
-        <div class="ruler-stage-note"><div><strong>Measure between two points</strong><p>Drag along the marked scale, or place an object beside the zero mark.</p></div><span id="ruler-length">Available length —</span></div>
-      </div>
-      <div class="ruler-readout"><div><span>Selected length</span><output id="value-mm">0.0 mm</output></div><div><span>Centimeters</span><output id="value-cm">0.00 cm</output></div><div><span>Inches</span><output id="value-in">0.00 in</output></div></div>
-      <div class="ruler-bottom"><p id="ruler-instructions">Drag to select a length. Arrow keys adjust the end; Shift + arrow adjusts the start.</p><button type="button" id="clear-ruler">Clear measurement</button><button type="button" id="copy-ruler">Copy result</button></div>
-      <p id="ruler-message" aria-live="polite"></p>
+      <p class="ruler-readout"><output id="value-main">0.00 cm</output> <output id="value-alt">0.000 in</output><span id="ruler-hint">Drag on the ruler to measure</span></p>
     </section>
+    <nav class="ruler-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Online ruler</nav>
+    <h1 class="page-title">Online ruler</h1><p class="lede">Measure real-world lengths in cm, mm or inches.</p>
+    <p class="ruler-status" id="scale-status" role="status">Estimated scale. Calibrate before measuring.</p>
     <section class="ruler-calibration" id="calibration" aria-labelledby="calibration-title">
       <div class="ruler-cal-intro"><div><h2 id="calibration-title">Calibrate your ruler</h2><p>Use a known physical size for a better match. No card information or camera is needed.</p></div><button type="button" id="reset-calibration">Reset scale</button></div>
       <div class="ruler-cal-grid">
@@ -68,18 +60,19 @@ export function toolPage(route, screenTools, esc) {
     </section>
     <article class="static prose ruler-guide">
       <h2>How to use an online ruler at actual size</h2>
-      <p>This screen ruler turns your browser into an adjustable measuring scale. The tick marks use your calibrated relationship between physical millimeters and screen pixels, rather than assuming all screens have the same physical size.</p>
-      <ol><li>Open the tool on the display you want to use. Set browser zoom to 100% and avoid pinch zoom.</li><li>Choose a standard card edge or a known physical length under <strong>Calibrate your ruler</strong>. Line up that object with the reference bar and adjust the bar until both endpoints match.</li><li>Save calibration, choose cm, mm or inches, and select the direction that fits your object.</li><li>Place the object carefully against the display and align one edge with zero, or drag from one endpoint to another. Read the measurement below the scale.</li><li>Verify the scale with a separate known length before relying on it.</li></ol>
+      <p>This <strong><em>online ruler</em></strong> turns your browser into an adjustable measuring scale. The tick marks use your calibrated relationship between <strong>physical millimeters and screen pixels</strong>, rather than assuming all screens have the same physical size.</p>
+      <ol><li>Open the tool on the display you want to use. Set browser zoom to 100% and avoid pinch zoom.</li><li>Choose a standard card edge or a known physical length under <strong>Calibrate your ruler</strong>. Line up that object with the reference bar and adjust the bar until both endpoints match.</li><li>Save calibration, choose cm or inch, and tap <strong>Rotate</strong> if a vertical ruler fits your object better. Each small metric mark is one millimeter.</li><li>Place the object against the display with one end at the screen edge, where zero is, or drag on the ruler from one endpoint to another and read the length below it.</li><li>Verify the scale with a separate known length before relying on it.</li></ol>
+      <figure class="shot"><img src="/assets/img/online-ruler-1200.webp" srcset="/assets/img/online-ruler-480.webp 480w, /assets/img/online-ruler-1200.webp 1200w" sizes="(max-width: 780px) 100vw, 780px" width="1200" height="800" alt="Bank card lined up with an online ruler, reaching from zero to 8.56 centimeters" loading="lazy" decoding="async"><figcaption>A standard card is 8.56 cm long, which makes it a handy calibration reference.</figcaption></figure>
       <h2>Why calibration matters</h2><p>Web browsers expose logical pixels, which do not tell us the exact physical size of the display. Pixel density, operating-system scaling and zoom can all affect the measurement. A 13-inch laptop and an external monitor may report similar screen resolutions but have different physical pixel sizes.</p>
-      <p>The ID-1 card size is nominally 85.60 × 53.98 mm. A card that follows this standard can be used as a convenient reference. If it does not fit the screen, choose the short edge or a smaller known object; no photo or personal card details are required.</p>
-      <h2>Measurement units</h2><p>One centimeter equals 10 millimeters. One inch equals exactly 25.4 millimeters. The ruler draws distinct subdivisions for metric and imperial measurement and displays the selected distance in all three units.</p>
+      <p>The <em>ID-1</em> card size is nominally <strong>85.60 × 53.98 mm</strong>. A card that follows this standard can be used as a convenient reference. If it does not fit the screen, choose the short edge or a smaller known object; no photo or personal card details are required.</p>
+      <h2>Measurement units</h2><p><strong>One centimeter equals 10 millimeters. One inch equals exactly 25.4 millimeters.</strong> The ruler draws distinct subdivisions for metric and imperial measurement and displays the selected distance in centimeters and inches.</p>
       <h2>Frequently asked questions</h2>
-      <h3>Is an online ruler always actual size?</h3><p>No. The initial setting is an estimate. Calibrate, then compare the ruler against a known physical object. A saved setting is not a guarantee of accuracy.</p>
-      <h3>Can I use it on a phone?</h3><p>Yes. Choose a short reference edge on narrow screens. Tap <strong>Rotate 90°</strong> to turn the ruler workspace sideways and use the long edge of a portrait phone, without changing the phone's orientation settings. Tap the same button to return. Avoid pinch zoom, and verify calibration after moving or rotating the display.</p>
+      <h3>Is an online ruler always actual size?</h3><p>No. Unless your screen is recognized or calibrated, the initial setting is an estimate. Calibrate, then compare the ruler against a known physical object. A saved setting is not a guarantee of accuracy.</p>
+      <h3>Can I use it on a phone?</h3><p>Yes. The ruler sits on the edge of the screen and zero is the very edge of the display. Tap <strong>Rotate</strong> to run it along the long side, or <strong>Full screen</strong> for a two-sided ruler with centimeters and inches. Common iPhone and iPad screens are recognized automatically; on other phones, calibrate with the short edge of a standard card. Avoid pinch zoom.</p>
       <h3>What happens when I switch monitors?</h3><p>The tool detects some changes in browser-reported screen size and pixel ratio. Different monitors can report the same values, so always check the scale again when switching displays.</p>
       <h3>Can I take precise engineering or medical measurements?</h3><p>No. Use an appropriate physical measuring instrument for tasks that require verified tolerances. Avoid pressing sharp or heavy objects against your display.</p>
       <h2>References</h2><ul><li><a href="https://webstore.iec.ch/en/publication/11595">IEC – ISO/IEC 7810 card dimensions</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio">MDN – Device pixel ratio and browser zoom</a></li></ul>
-      <h2>More useful tools</h2><p><a href="/tools/">All online tools</a> · <a href="/whitescreen/">White Screen</a> · <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a></p>
+      <h2>More useful tools</h2><p><a href="/tools/">All online tools</a> · <a href="/whitescreen/">White Screen</a> · <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a></p><p>Need to measure something in an image? Capture it first: <a href="/guide/screenshot-windows/">screenshot on Windows</a>, <a href="/guide/screenshot-mac/">on Mac</a>, <a href="/guide/screenshot-chromebook/">on a Chromebook</a> or <a href="/guide/full-page-screenshot-iphone/">a full page on iPhone</a>. The ruler also helps you set the starting length when you <a href="/guide/how-to-tie-a-tie/">tie a tie</a>.</p>
     </article><noscript><p>Enable JavaScript to use the calibrated ruler. The measurement guide remains available without it.</p></noscript>
     </div>`
   };

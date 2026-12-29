@@ -71,30 +71,152 @@ window.SITE = {
       ]
     },
     {
-      slug: "screenshot-windows",
-      title: "How to Screenshot on Windows",
-      dek: "Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.",
-      category: "windows-pc",
-      series: "screenshot-mastery",
-      minutes: 6,
-      stepsCount: 5,
-      level: "Easy",
-      date: "2026-06-18",
-      tone: 3,
-      mark: "Win",
-      outcome: "You can capture the screen and find the picture afterward.",
-      intro: "Windows 11 gives you a snip bar, a clipboard copy, and a saved file. They are three different shortcuts. Mixing them up is why a screenshot seems to vanish.",
-      steps: [
-        { h: "Snip a region with Win + Shift + S", p: "Press the Windows key, Shift, and S together. The screen dims and a small bar appears. Drag a rectangle, or pick the window and full-screen icons on that bar. The image is copied, and a preview pops up." },
-        { h: "Copy the entire screen with Print Screen", p: "Press PrtSc. Nothing flashes. The picture is on the clipboard. Open Paint or a document and press Ctrl + V to see it." },
-        { h: "Save a file with Win + Print Screen", p: "Hold the Windows key and tap Print Screen. The display blinks. Windows writes a PNG into Pictures, then Screenshots." },
-        { h: "Capture one window", p: "Click the window you want, then press Alt + Print Screen. Paste with Ctrl + V. This ignores the other monitors and the desktop around that window." },
-        { h: "Delay a shot in Snipping Tool", p: "Open Snipping Tool from Start when you need a menu that disappears on click. Set a delay of a few seconds, start the snip, open the menu, and wait for the screen to dim." }
+      "slug": "screenshot-windows",
+      "keyword": "how to screenshot on windows",
+      "title": "How to Screenshot on Windows 11 and 10",
+      "seoTitle": "How to Screenshot on Windows 11 & 10: All Shortcuts",
+      "metaDescription": "Learn how to screenshot on Windows 11 and 10: Win + Shift + S for an area, Win + PrtSc to save a file, Alt + PrtSc for one window, and where screenshots go.",
+      "dek": "Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.",
+      "category": "windows-pc",
+      "series": "screenshot-mastery",
+      "minutes": 6,
+      "stepsCount": 5,
+      "level": "Easy",
+      "date": "2026-06-18",
+      "updated": "2026-12-29",
+      "tone": 3,
+      "mark": "Win",
+      "image": "windows-screenshot-shortcuts",
+      "alt": "Three Windows screenshot shortcuts: Win + Shift + S for an area, Win + PrtSc for the full screen and Alt + PrtSc for one window",
+      "answer": "To screenshot on Windows, press Win + Shift + S and drag over the area you want. Press Win + Print Screen to save the whole screen as a file in Pictures > Screenshots, or Alt + Print Screen to copy only the active window. Paste a copied screenshot with Ctrl + V.",
+      "outcome": "You can capture the screen and find the picture afterward.",
+      "intro": "The quickest way to take a ***screenshot on Windows*** depends on what you need next: a file to keep, or a picture to paste. **Win + Shift + S** suits most jobs because you choose the area first. The other shortcuts help when you want *the full screen saved at once* or *just one window*.",
+      "takeaways": [
+        "**Win + Shift + S** captures an area, a window or the full screen.",
+        "**Win + Print Screen** saves the full screen as a file straight away.",
+        "**Alt + Print Screen** copies only the active window.",
+        "Look for saved pictures in **Pictures > Screenshots**."
       ],
-      tip: "Win + Shift + S copies. Win + Print Screen saves. If you cannot find a file, try pasting before you search the disk.",
-      faqs: [
-        { q: "Where did the file go?", a: "Only Win + Print Screen and the Snipping Tool save button write a file. Look in Pictures\\Screenshots. A plain PrtSc shot exists only on the clipboard until you paste it." },
-        { q: "Can I map Print Screen to the snip bar?", a: "Yes. In Settings, open Bluetooth & devices, then Keyboard, and turn on the option that uses the Print Screen key to open screen capture." }
+      "steps": [
+        {
+          "h": "Snip an area with Win + Shift + S",
+          "p": "Press **Win + Shift + S** together. The screen dims and a small bar appears at the top. Drag a rectangle, or choose *window*, *full screen* or *freeform* on that bar.",
+          "more": [
+            "The picture goes to the clipboard and a notification appears. Click it to crop, draw or save a copy in **Snipping Tool**."
+          ]
+        },
+        {
+          "h": "Save the full screen with Win + Print Screen",
+          "p": "Hold the Windows key and press **Print Screen** (often labeled *PrtSc* or *PrtScn*). The display dims for a moment and Windows saves a PNG in **Pictures > Screenshots**.",
+          "more": [
+            "On some laptops you also need to hold **Fn**, because Print Screen shares a key with another function."
+          ]
+        },
+        {
+          "h": "Capture one window with Alt + Print Screen",
+          "p": "Click the window you want, then press **Alt + Print Screen**. Only that window is copied. Paste it into an email, chat or document with **Ctrl + V**."
+        },
+        {
+          "h": "Use the Print Screen key by itself",
+          "p": "On current versions of Windows 11, **Print Screen** opens the same snipping bar as Win + Shift + S. On Windows 10, or with that setting off, it copies the whole screen to the clipboard.",
+          "more": [
+            "To change it, open **Settings > Accessibility > Keyboard** and look for *Use the Print Screen key to open screen capture*."
+          ]
+        },
+        {
+          "h": "Capture a menu with a delay",
+          "p": "Some menus close as soon as you press a key. Open **Snipping Tool** from Start, choose a delay such as *5 seconds*, select **New**, then open the menu and wait for the screen to dim."
+        }
+      ],
+      "tip": "If you can’t find a screenshot, press Ctrl + V in a document first. It may be on the clipboard rather than in a folder.",
+      "sections": [
+        {
+          "h": "Windows screenshot shortcuts at a glance",
+          "table": {
+            "head": [
+              "Shortcut",
+              "What it captures",
+              "Where it goes"
+            ],
+            "rows": [
+              [
+                "Win + Shift + S",
+                "Area, window or full screen",
+                "Clipboard and Snipping Tool"
+              ],
+              [
+                "Win + Print Screen",
+                "Full screen",
+                "File in Pictures > Screenshots"
+              ],
+              [
+                "Alt + Print Screen",
+                "Active window",
+                "Clipboard"
+              ],
+              [
+                "Print Screen",
+                "Snipping bar, or the full screen on older setups",
+                "Clipboard"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Where do screenshots go on Windows?",
+          "p": [
+            "Files from **Win + Print Screen** are in **Pictures > Screenshots**. Current versions of Snipping Tool also save image snips to the *Screenshots* folder automatically, and you can change the folder or turn this off in its settings.",
+            "If OneDrive backs up your Pictures folder, open **OneDrive > Pictures > Screenshots** instead."
+          ]
+        },
+        {
+          "h": "Windows screenshot not working?",
+          "list": [
+            "**Nothing happens with PrtSc:** hold **Fn** as well, or use Win + Shift + S.",
+            "**The picture is black:** some streaming apps block captures of protected video.",
+            "**The snip is missing:** open Snipping Tool, then check its settings and the Screenshots folder.",
+            "**You need a different size:** crop it in Snipping Tool, or measure the result with an [online ruler](/tools/online-ruler/)."
+          ]
+        },
+        {
+          "h": "Screenshots on other devices",
+          "p": [
+            "The keys are different elsewhere. See [how to screenshot on Mac](/guide/screenshot-mac/), [how to screenshot on a Chromebook](/guide/screenshot-chromebook/) and [how to take a full-page screenshot on iPhone](/guide/full-page-screenshot-iphone/). If a capture shows an odd dot, check your monitor with the [dead pixel test](/whitescreen/dead-pixel-test/): a screenshot never records a faulty pixel."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the shortcut to screenshot on Windows 11?",
+          "a": "Win + Shift + S. Drag over the area you want, or choose window or full screen on the bar at the top."
+        },
+        {
+          "q": "How do I screenshot on Windows without the Print Screen key?",
+          "a": "Use Win + Shift + S, or open Snipping Tool from the Start menu. Neither needs a Print Screen key."
+        },
+        {
+          "q": "How do I screenshot only one monitor?",
+          "a": "Press Win + Shift + S and drag over that monitor. Win + Print Screen captures all connected displays together."
+        },
+        {
+          "q": "Can I copy text from a screenshot?",
+          "a": "Yes, in current versions of Snipping Tool. Open the snip and select Text actions, then copy the text you need."
+        }
+      ],
+      "related": [
+        "screenshot-mac",
+        "screenshot-chromebook",
+        "record-screen-windows-11"
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Support · Use Snipping Tool to capture screenshots",
+          "url": "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b"
+        },
+        {
+          "label": "Microsoft Support · Keyboard shortcuts in Windows",
+          "url": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+        }
       ]
     },
     {
@@ -118,17 +240,17 @@ window.SITE = {
       "alt": "Illustration of a Mac laptop with screenshot selection and the Shift, Command and number keys",
       "answer": "To screenshot on Mac, press Shift + Command + 3 for the entire screen, or Shift + Command + 4 to drag over part of the screen. Press Shift + Command + 4, then Space, to capture a window. Press Shift + Command + 5 for the Screenshot toolbar, or add Control to copy a capture to your clipboard instead of saving a file.",
       "outcome": "By default the screenshot appears on your desktop; if you choose another save location or use Control, it goes there or to the clipboard.",
-      "intro": "A screenshot is useful when you need to show a colleague an error, save a receipt, or include an image in a tutorial. MacBook Air, MacBook Pro, iMac and desktop Macs use the same built-in shortcuts on a standard Mac keyboard. You do not need to install an app. Pick the capture method below for the type of screenshot you want; the methods are alternatives, not a sequence you have to complete. Keyboard and menu labels may differ by macOS version.",
+      "intro": "A ***screenshot on Mac*** is useful when you need to show a colleague an error, save a receipt, or include an image in a tutorial. MacBook Air, MacBook Pro, iMac and desktop Macs use the same built-in shortcuts on a standard Mac keyboard. You do not need to install an app. Pick the capture method below for the type of screenshot you want; the methods are alternatives, not a sequence you have to complete. Keyboard and menu labels may differ by macOS version.",
       "takeaways": [
-        "Shift + Command + 3 captures everything on the display.",
-        "Shift + Command + 4 captures only the region you select; follow it with Space for a window.",
-        "Shift + Command + 5 opens the toolbar on macOS Mojave 10.14 or newer.",
-        "Add Control to a capture shortcut if you want to paste rather than keep a file."
+        "**Shift + Command + 3** captures everything on the display.",
+        "**Shift + Command + 4** captures only the region you select; follow it with Space for a window.",
+        "**Shift + Command + 5** opens the toolbar on macOS Mojave 10.14 or newer.",
+        "Add **Control** to a capture shortcut if you want to *paste* rather than keep a file."
       ],
       "steps": [
         {
           "h": "Full-screen screenshot (Shift + Command + 3)",
-          "p": "Press Shift, Command and 3 together, then release them. macOS captures the screen immediately. On a Mac with multiple active displays, check for a separate capture for each display.",
+          "p": "Press **Shift, Command and 3** together, then release them. macOS captures the screen immediately. On a Mac with multiple active displays, check for a separate capture for each display.",
           "more": [
             "Look for the small preview near the bottom-right. Click it if you need to mark up the screenshot, or leave it alone until it saves. The Desktop is the normal location when you have not changed the Screenshot settings.",
             "Use this shortcut for a complete workspace or an error that covers the screen. Hide any passwords, private messages or account details before capturing."
@@ -141,7 +263,7 @@ window.SITE = {
         },
         {
           "h": "Screenshot a selected area (Shift + Command + 4)",
-          "p": "Press Shift + Command + 4. Your pointer switches to a crosshair. Position it near one corner of the content, hold the mouse or trackpad button and drag to the opposite corner. Release to capture that rectangle.",
+          "p": "Press **Shift + Command + 4**. Your pointer switches to a crosshair. Position it near one corner of the content, hold the mouse or trackpad button and drag to the opposite corner. Release to capture that rectangle.",
           "more": [
             "If you need to move your selection before the capture, keep the mouse button held and hold Space while dragging. Press Esc to back out and begin again.",
             "This is the most useful choice when only a chart, error dialog or short piece of text is relevant. Leave a little space around the important content so the image is easy to interpret."
@@ -175,7 +297,7 @@ window.SITE = {
         },
         {
           "h": "Use the Screenshot app (Shift + Command + 5)",
-          "p": "On macOS Mojave 10.14 and newer, press Shift + Command + 5. At the toolbar, select entire screen, selected window or selected portion, then click Capture. If you cannot use the keyboard shortcut, search Spotlight for Screenshot, or open it from Applications > Utilities.",
+          "p": "On macOS Mojave 10.14 and newer, press **Shift + Command + 5**. At the toolbar, select entire screen, selected window or selected portion, then click Capture. If you cannot use the keyboard shortcut, search Spotlight for Screenshot, or open it from Applications > Utilities.",
           "more": [
             "The toolbar also includes screen-recording tools. Be sure you are selecting a still screenshot rather than a video recording if you only want an image.",
             "Open Options to choose a timer, the save location, and whether to display the thumbnail. A short delay lets you open a menu before taking a screenshot."
@@ -188,7 +310,7 @@ window.SITE = {
         },
         {
           "h": "Save and find screenshots on Mac",
-          "p": "If you did not change the Screenshot settings, look on the Desktop in Finder. The file name contains the capture date and time. Double-click the image to inspect it in Preview. If you added Control, use Command + V in a suitable app instead; a separate saved file may not exist.",
+          "p": "If you did not change the Screenshot settings, look on the **Desktop** in Finder. The file name contains the capture date and time. Double-click the image to inspect it in Preview. If you added Control, use Command + V in a suitable app instead; a separate saved file may not exist.",
           "more": [
             "To save future screenshots to a different folder, open Shift + Command + 5, select Options, then choose a location under Save to. Choose Other Location and select a folder such as Documents/Screenshots if you want a dedicated folder. Capture a test image, then open that folder in Finder to confirm the setting.",
             "For an existing screenshot, locate it in Finder and move it to your chosen folder. If the Desktop is synced with iCloud Drive, check the Desktop folder in Finder rather than assuming the image was deleted."
@@ -244,7 +366,7 @@ window.SITE = {
           "p": [
             "To adjust an image right after taking it, open the floating thumbnail. If it has already disappeared, open the saved file in Preview. Use the Markup controls to highlight a detail or crop the image. Save a copy if you need to preserve the unedited screenshot.",
             "The standard screenshot is normally PNG. On supported models running macOS Tahoe 26 or later, the Screenshot app offers SDR (PNG) and HDR (HEIF) capture settings. If a website needs a JPEG instead, open the file in Preview, choose File > Export, and select JPEG. Verify the new file before deleting the original.",
-            "Before sharing a troubleshooting screenshot, cover personal information with solid shapes or crop it away, and check the exported image. For other devices, compare our guides to [taking a screenshot on Windows](/guide/screenshot-windows/) and [capturing a Chromebook screen](/guide/screenshot-chromebook/)."
+            "Before sharing a troubleshooting screenshot, cover personal information with solid shapes or crop it away, and check the exported image. For other devices, compare our guides to [taking a screenshot on Windows](/guide/screenshot-windows/) and [capturing a Chromebook screen](/guide/screenshot-chromebook/), or save a [full page on iPhone](/guide/full-page-screenshot-iphone/). To rule out a display fault, run the [dead pixel test](/whitescreen/dead-pixel-test/): a faulty pixel never shows up in a screenshot."
           ]
         },
         {
@@ -551,28 +673,131 @@ window.SITE = {
       ]
     },
     {
-      slug: "screenshot-chromebook",
-      title: "How to Screenshot on a Chromebook",
-      dek: "Use the same key combo for a full screen or a dragged selection, then open the file from the shelf.",
-      category: "mac-chromebook",
-      series: "screenshot-mastery",
-      minutes: 5,
-      stepsCount: 3,
-      level: "Easy",
-      date: "2026-01-20",
-      tone: 2,
-      mark: "CrOS",
-      outcome: "A PNG is saved in Downloads and a preview sits on the shelf.",
-      intro: "Chromebook keyboards print a rectangle on the key above the number row, usually where F5 would be. That is the screenshot key. External keyboards use a function-key equivalent.",
-      steps: [
-        { h: "Capture everything", p: "Press Ctrl + the overview/screenshot key. On many models that is Ctrl + F5. The screen flashes and a thumbnail appears at the bottom." },
-        { h: "Capture a region", p: "Press Ctrl + Shift + the screenshot key. The pointer changes. Drag around the area you want. Click a window to grab just that window when the highlight appears." },
-        { h: "Open the file", p: "Click the preview to annotate, or open the Files app and look in Downloads. Names start with “Screenshot”. Partial shots and full shots land in the same folder." }
+      "slug": "screenshot-chromebook",
+      "keyword": "how to screenshot on chromebook",
+      "title": "How to Screenshot on a Chromebook",
+      "seoTitle": "How to Screenshot on a Chromebook: Full or Partial",
+      "metaDescription": "Learn how to screenshot on a Chromebook with the Screenshot key or Ctrl + Show windows, capture part of the screen, and find the file in Downloads.",
+      "dek": "Capture the full screen, one window or a selected area, then find the file in Downloads.",
+      "category": "mac-chromebook",
+      "series": "screenshot-mastery",
+      "minutes": 5,
+      "stepsCount": 4,
+      "level": "Easy",
+      "date": "2026-01-20",
+      "updated": "2026-12-29",
+      "tone": 2,
+      "mark": "CrOS",
+      "image": "chromebook-screenshot-keys",
+      "alt": "Chromebook screenshot keys: the Screenshot key, Ctrl + Show windows, and Ctrl + Shift + Show windows",
+      "answer": "To screenshot on a Chromebook, press Ctrl + Show windows for the full screen. Press Ctrl + Shift + Show windows, or the Screenshot key if your keyboard has one, to choose a full, partial or window capture. The image is saved in Downloads and copied to the clipboard.",
+      "outcome": "The image is saved in Downloads and copied to your clipboard.",
+      "intro": "A ***Chromebook screenshot*** uses the **Show windows** key, the one with a *rectangle and two lines* in the top row. Newer models may also have a dedicated **Screenshot key** with a camera icon. Both work without installing anything.",
+      "takeaways": [
+        "**Ctrl + Show windows** captures the full screen.",
+        "**Ctrl + Shift + Show windows** opens the capture menu.",
+        "On an external keyboard, use **F5** in place of Show windows.",
+        "Files go to **Downloads** unless you pick another folder."
       ],
-      tip: "On an external keyboard, try Ctrl + F5 and Ctrl + Shift + F5. The overview key is the one that shows all windows.",
-      faqs: [
-        { q: "Nothing happens.", a: "You may be holding the Search key instead of Ctrl, or the function-key row is in media mode. Hold the Search key as a modifier only if your keyboard map says so in Settings, Keyboard." },
-        { q: "Can I record the screen too?", a: "Yes. Press Shift + Ctrl + the screenshot key to start a recording, then stop it from the panel." }
+      "steps": [
+        {
+          "h": "Capture the full screen",
+          "p": "Press **Ctrl + Show windows**. A preview appears in the corner when the capture is done."
+        },
+        {
+          "h": "Capture part of the screen",
+          "p": "Press the **Screenshot key**, or **Ctrl + Shift + Show windows**. In the menu at the bottom choose *partial screenshot*, drag over the area and select **Capture**.",
+          "more": [
+            "Drag the corners to adjust the area before you capture it."
+          ]
+        },
+        {
+          "h": "Capture one window",
+          "p": "Open the same menu, choose *window screenshot* and click the window you want. This leaves out the shelf and the wallpaper."
+        },
+        {
+          "h": "Find or paste the picture",
+          "p": "Open **Files > Downloads**, or press **Ctrl + V** to paste the picture where you need it. To use another folder, open the capture menu and look in its settings."
+        }
+      ],
+      "tip": "No keyboard at hand? Select the time at the bottom right, then Screen capture.",
+      "sections": [
+        {
+          "h": "Chromebook screenshot shortcuts",
+          "table": {
+            "head": [
+              "What you want",
+              "Chromebook keyboard",
+              "External keyboard"
+            ],
+            "rows": [
+              [
+                "Full screen",
+                "Ctrl + Show windows",
+                "Ctrl + F5"
+              ],
+              [
+                "Part of the screen or a window",
+                "Ctrl + Shift + Show windows",
+                "Ctrl + Shift + F5"
+              ],
+              [
+                "Capture menu",
+                "Screenshot key",
+                "Ctrl + Shift + F5"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Chromebook screenshot not working?",
+          "list": [
+            "**The page reloads:** you pressed *Refresh*, not Show windows. They sit close together.",
+            "**Nothing is saved:** check the folder chosen in the capture menu and the free space in Files.",
+            "**School or work Chromebook:** an administrator can turn screenshots off."
+          ]
+        },
+        {
+          "h": "Record the screen instead",
+          "p": [
+            "Open the capture menu with **Ctrl + Shift + Show windows**, choose *Screen record* and select the full screen, an area or a window. Stop the recording with the button at the bottom right."
+          ]
+        },
+        {
+          "h": "Screenshots on other devices",
+          "p": [
+            "Compare the steps for [Windows](/guide/screenshot-windows/), [Mac](/guide/screenshot-mac/) and [full pages on iPhone](/guide/full-page-screenshot-iphone/). To check a Chromebook display, open the [white screen](/whitescreen/)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where is the Show windows key?",
+          "a": "In the top row, usually where F5 sits on other keyboards. It shows a rectangle with two lines beside it."
+        },
+        {
+          "q": "Where do Chromebook screenshots go?",
+          "a": "To the Downloads folder in the Files app, unless you chose another folder. They are also copied to the clipboard."
+        },
+        {
+          "q": "How do I screenshot on a Chromebook with a Windows keyboard?",
+          "a": "Press Ctrl + F5 for the full screen or Ctrl + Shift + F5 for the capture menu."
+        },
+        {
+          "q": "Why can’t I take screenshots on my school Chromebook?",
+          "a": "The school may have turned the feature off. Ask the administrator; there is no personal setting that overrides it."
+        }
+      ],
+      "related": [
+        "screenshot-windows",
+        "screenshot-mac",
+        "full-page-screenshot-iphone"
+      ],
+      "sources": [
+        {
+          "label": "Google · Take a screenshot or record your screen",
+          "url": "https://support.google.com/chromebook/answer/10474268?hl=en"
+        }
       ]
     },
     {

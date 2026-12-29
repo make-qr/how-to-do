@@ -9,7 +9,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [How to Remove Liquid Glass from iPhone](https://how-to-do.one/guide/remove-liquid-glass-iphone/): There’s no off switch, but three settings make iOS 27 and iOS 26 look flat, solid, and easier to read.
 - [How to Change Siri’s Name on iPhone](https://how-to-do.one/guide/change-siri-name/): Give Siri a custom wake name with Vocal Shortcuts, and learn what the workaround can’t do.
 - [How to Turn Off Encrypted Messages on iPhone](https://how-to-do.one/guide/turn-off-encrypted-messages-iphone/): Switch off RCS encryption or iMessage in Settings, and see what you give up with each one.
-- [How to Take a Full-Page Screenshot on iPhone](https://how-to-do.one/guide/full-page-screenshot-iphone/): Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.
+- [How to Take a Full-Page Screenshot on iPhone](https://how-to-do.one/guide/full-page-screenshot-iphone/): Capture a whole Safari page, including the part below the screen, and save it as a PDF or image.
 - [How to Record a Phone Call on iPhone](https://how-to-do.one/guide/record-iphone-call/): Use the call controls Apple added in recent iOS versions, then find the audio and transcript in Notes.
 - [How to See Deleted Messages on iPhone](https://how-to-do.one/guide/deleted-messages-iphone/): Open Recently Deleted in Messages. That folder is the only built-in place iOS keeps them.
 - [How to Reset Network Settings on iPhone](https://how-to-do.one/guide/reset-network-iphone/): Wipe saved Wi-Fi passwords and VPN profiles when the phone joins a network and still has no internet.
@@ -27,7 +27,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 - [How to Repair Logitech MX Anywhere 3 Mouse Click Switch | Left/Right Click Fix](https://how-to-do.one/guide/repair-logitech-mx-anywhere-3-click-switch/): Fix double-clicking or a dead left/right button on the Logitech MX Anywhere 3. Diagnose, replace the microswitch and test the repair.
 - [How to Screen Record on Windows 11](https://how-to-do.one/guide/record-screen-windows-11/): Record part of your screen with Snipping Tool, or capture one app with Xbox Game Bar.
-- [How to Screenshot on Windows](https://how-to-do.one/guide/screenshot-windows/): Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.
+- [How to Screenshot on Windows 11 and 10](https://how-to-do.one/guide/screenshot-windows/): Grab the whole screen, one window, or a rectangle, and know which shortcut saves a file.
 - [How to Install Claude Code on Windows 11](https://how-to-do.one/guide/install-claude-code/): Put the official command-line tool on your PATH, then start it inside a project folder.
 - [How to Fix a Windows Update Error](https://how-to-do.one/guide/windows-update/): Clear a stuck download, restart the update services, and read the code before you reinstall Windows.
 - [How to Debloat Windows 11](https://how-to-do.one/guide/debloat-windows/): Remove the apps you never open and stop the startup items that only slow the sign-in.
@@ -37,7 +37,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 ## Mac & Chromebook
 
 - [How to Screenshot on Mac: Shortcuts, Saving and Fixes](https://how-to-do.one/guide/screenshot-mac/): Take a screenshot on Mac or MacBook, capture exactly what you need, then save, find, copy, or edit it.
-- [How to Screenshot on a Chromebook](https://how-to-do.one/guide/screenshot-chromebook/): Use the same key combo for a full screen or a dragged selection, then open the file from the shelf.
+- [How to Screenshot on a Chromebook](https://how-to-do.one/guide/screenshot-chromebook/): Capture the full screen, one window or a selected area, then find the file in Downloads.
 - [How to Force Quit on a Mac](https://how-to-do.one/guide/force-quit-mac/): Close one frozen app without restarting, then restart if the whole Mac stopped drawing windows.
 - [How to Fix a Slow Mac Startup](https://how-to-do.one/guide/slow-boot-mac/): See which login items delay the desktop, then remove the ones you do not need at boot.
 
@@ -109,6 +109,74 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [Screen Size Calculator](https://how-to-do.one/tools/screen-size-calculator/): Find display width, height, area, pixel density and pixel pitch from diagonal size, aspect ratio and optional resolution.
 - [Touch Screen Test](https://how-to-do.one/tools/touch-screen-test/): Check which touches reach your browser, explore screen coverage and count simultaneous touches. Works locally with no installation.
 - [All online tools](https://how-to-do.one/tools/): Browse measurement and display tools
+
+## Translations
+
+### Español
+
+- [Pantalla blanca online](https://how-to-do.one/es/pantalla-blanca/): Abre una pantalla blanca a pantalla completa, gratis y sin instalar nada. Úsala para revisar el monitor, iluminar videollamadas o calcar.
+- [Test de píxeles muertos](https://how-to-do.one/es/test-de-pixeles-muertos/): Comprueba si tu monitor, portátil o móvil tiene píxeles muertos con seis colores a pantalla completa. Gratis, manual y sin parpadeos.
+- [Regla online](https://how-to-do.one/es/regla-online/): Mide objetos en la pantalla con una regla online en centímetros, milímetros y pulgadas. Calíbrala con una tarjeta y úsala en móvil o PC.
+- [Cómo hacer el nudo de corbata](https://how-to-do.one/es/como-hacer-el-nudo-de-corbata/): Aprende a hacer el nudo de corbata simple en 7 pasos con imágenes. Incluye el largo correcto, errores comunes y el nudo Windsor.
+- [Cómo hacer una captura de pantalla en Windows](https://how-to-do.one/es/captura-de-pantalla-windows/): Haz una captura de pantalla en Windows 11 y 10 con Win + Mayús + S, Win + ImpPnt o Alt + ImpPnt. Descubre dónde se guardan las imágenes.
+- [Cómo hacer una captura de pantalla en Mac](https://how-to-do.one/es/captura-de-pantalla-mac/): Haz una captura de pantalla en Mac o MacBook: pantalla completa, zona o ventana. Atajos, portapapeles, carpeta de guardado y soluciones.
+- [Cómo hacer una captura de pantalla en Chromebook](https://how-to-do.one/es/captura-de-pantalla-chromebook/): Haz una captura de pantalla en Chromebook con Ctrl + Mostrar ventanas o la tecla de captura. Captura una parte y encuentra el archivo.
+- [Cómo hacer una captura de página entera en iPhone](https://how-to-do.one/es/captura-de-pagina-entera-iphone/): Haz una captura de pantalla larga en iPhone con Safari. Usa Página entera, guárdala en PDF o imagen y resuelve los problemas comunes.
+
+### Português (Brasil)
+
+- [Tela branca online](https://how-to-do.one/pt-br/tela-branca/): Abra uma tela branca em tela cheia, grátis e sem instalar nada. Use para testar o monitor, iluminar videochamadas ou copiar desenhos.
+- [Teste de pixel morto](https://how-to-do.one/pt-br/teste-de-pixel-morto/): Descubra se o monitor, notebook ou celular tem pixel morto com seis cores em tela cheia. Teste grátis, manual e sem piscar.
+- [Régua online](https://how-to-do.one/pt-br/regua-online/): Meça objetos na tela com a régua online em centímetros, milímetros e polegadas. Calibre com um cartão e use no celular ou no PC.
+- [Como dar nó em gravata](https://how-to-do.one/pt-br/como-dar-no-em-gravata/): Aprenda como dar nó em gravata em 7 passos com imagens. Veja o nó simples, o comprimento certo, erros comuns e o nó Windsor.
+- [Como tirar print no Windows](https://how-to-do.one/pt-br/como-tirar-print-no-windows/): Veja como tirar print no Windows 11 e 10 com Win + Shift + S, Win + PrtSc ou Alt + PrtSc e descubra onde a captura de tela fica salva.
+- [Como tirar print no Mac](https://how-to-do.one/pt-br/como-tirar-print-no-mac/): Veja como tirar print no Mac ou MacBook: tela inteira, área ou janela. Atalhos, área de transferência, pasta de destino e soluções.
+- [Como tirar print no Chromebook](https://how-to-do.one/pt-br/como-tirar-print-no-chromebook/): Veja como tirar print no Chromebook com Ctrl + Mostrar janelas ou a tecla de captura, capturar só uma parte e achar o arquivo.
+- [Como tirar print de página inteira no iPhone](https://how-to-do.one/pt-br/print-de-pagina-inteira-no-iphone/): Tire print longo no iPhone pelo Safari. Use Página Completa, salve em PDF ou imagem e resolva os problemas mais comuns.
+
+### Français
+
+- [Écran blanc en ligne](https://how-to-do.one/fr/ecran-blanc/): Affichez un écran blanc en plein écran, gratuitement et sans installation. Pour vérifier un moniteur, éclairer une visio ou décalquer.
+- [Test de pixel mort](https://how-to-do.one/fr/test-pixel-mort/): Vérifiez si votre moniteur, portable ou téléphone a un pixel mort grâce à six couleurs en plein écran. Gratuit, manuel, sans clignotement.
+- [Règle en ligne](https://how-to-do.one/fr/regle-en-ligne/): Mesurez des objets à l’écran avec une règle en ligne en centimètres, millimètres et pouces. Calibrage par carte, sur mobile ou PC.
+- [Comment faire un nœud de cravate](https://how-to-do.one/fr/comment-faire-un-noeud-de-cravate/): Apprenez à faire un nœud de cravate simple en 7 étapes illustrées : bonne longueur, erreurs courantes, demi-Windsor et Windsor.
+- [Comment faire une capture d’écran sur Windows](https://how-to-do.one/fr/capture-ecran-windows/): Faites une capture d’écran sur Windows 11 et 10 avec Win + Maj + S, Win + Impr. écran ou Alt + Impr. écran, et retrouvez vos images.
+- [Comment faire une capture d’écran sur Mac](https://how-to-do.one/fr/capture-ecran-mac/): Faites une capture d’écran sur Mac ou MacBook : écran entier, zone ou fenêtre. Raccourcis, presse-papiers, dossier et solutions.
+- [Comment faire une capture d’écran sur Chromebook](https://how-to-do.one/fr/capture-ecran-chromebook/): Faites une capture d’écran sur Chromebook avec Ctrl + Afficher les fenêtres ou la touche dédiée, puis retrouvez le fichier.
+- [Capture d’écran d’une page entière sur iPhone](https://how-to-do.one/fr/capture-page-entiere-iphone/): Faites une capture d’écran longue sur iPhone avec Safari : touchez Pleine page, enregistrez en PDF ou en image, et corrigez les soucis.
+
+### Deutsch
+
+- [Weißer Bildschirm online](https://how-to-do.one/de/weisser-bildschirm/): Weißer Bildschirm im Vollbild, kostenlos und ohne Installation. Zum Prüfen des Monitors, als Licht für Videoanrufe oder zum Abpausen.
+- [Pixeltest für tote Pixel](https://how-to-do.one/de/pixeltest/): Prüfe Monitor, Laptop oder Handy mit sechs Vollbildfarben auf tote Pixel. Der Pixeltest ist kostenlos, manuell und blinkt nicht.
+- [Online-Lineal](https://how-to-do.one/de/online-lineal/): Miss Gegenstände mit dem Online-Lineal in Zentimetern, Millimetern und Zoll. Mit Karte kalibrieren und auf Handy oder PC nutzen.
+- [Krawatte binden: einfache Anleitung](https://how-to-do.one/de/krawatte-binden/): Krawatte binden in 7 Schritten mit Bildern: einfacher Knoten, richtige Länge, typische Fehler, halber und doppelter Windsor.
+- [Screenshot unter Windows machen](https://how-to-do.one/de/screenshot-windows/): Screenshot unter Windows 11 und 10 mit Win + Umschalt + S, Win + Druck oder Alt + Druck. So findest du auch den Speicherort.
+- [Screenshot am Mac machen](https://how-to-do.one/de/screenshot-mac/): Screenshot am Mac oder MacBook: ganzer Bildschirm, Bereich oder Fenster. Mit Tastenkürzeln, Zwischenablage, Speicherort und Lösungen.
+- [Screenshot am Chromebook machen](https://how-to-do.one/de/screenshot-chromebook/): Screenshot am Chromebook mit Strg + Fenster anzeigen oder der Screenshot-Taste. Bereich wählen, Datei finden, Probleme lösen.
+- [Screenshot der ganzen Seite am iPhone](https://how-to-do.one/de/screenshot-ganze-seite-iphone/): Langer Screenshot am iPhone: ganze Seite in Safari aufnehmen, als PDF oder Bild sichern und typische Probleme lösen.
+
+### Italiano
+
+- [Schermo bianco online](https://how-to-do.one/it/schermo-bianco/): Apri uno schermo bianco a schermo intero, gratis e senza installare nulla. Per controllare il monitor, fare luce in video o ricalcare.
+- [Test dei pixel morti](https://how-to-do.one/it/test-pixel-morti/): Controlla se monitor, portatile o telefono hanno pixel morti con sei colori a schermo intero. Gratis, manuale e senza lampeggi.
+- [Righello online](https://how-to-do.one/it/righello-online/): Misura oggetti sullo schermo con il righello online in centimetri, millimetri e pollici. Si calibra con una carta, su telefono o PC.
+- [Come fare il nodo alla cravatta](https://how-to-do.one/it/come-fare-il-nodo-alla-cravatta/): Impara a fare il nodo alla cravatta semplice in 7 passi con immagini: lunghezza giusta, errori comuni, mezzo Windsor e Windsor.
+- [Come fare uno screenshot su Windows](https://how-to-do.one/it/screenshot-windows/): Fai uno screenshot su Windows 11 e 10 con Win + Maiusc + S, Win + Stamp o Alt + Stamp e scopri dove vengono salvate le immagini.
+- [Come fare uno screenshot su Mac](https://how-to-do.one/it/screenshot-mac/): Fai uno screenshot su Mac o MacBook: schermo intero, area o finestra. Scorciatoie, appunti, cartella di salvataggio e soluzioni.
+- [Come fare uno screenshot su Chromebook](https://how-to-do.one/it/screenshot-chromebook/): Fai uno screenshot su Chromebook con Ctrl + Mostra finestre o il tasto dedicato, cattura solo un’area e ritrova il file salvato.
+- [Screenshot a pagina intera su iPhone](https://how-to-do.one/it/screenshot-pagina-intera-iphone/): Fai uno screenshot lungo su iPhone con Safari: tocca Pagina intera, salva in PDF o immagine e risolvi i problemi più comuni.
+
+### Polski
+
+- [Biały ekran online](https://how-to-do.one/pl/bialy-ekran/): Włącz biały ekran na pełnym ekranie, za darmo i bez instalacji. Do sprawdzania monitora, doświetlenia wideorozmów i kalkowania.
+- [Test martwych pikseli](https://how-to-do.one/pl/test-martwych-pikseli/): Sprawdź, czy monitor, laptop lub telefon ma martwe piksele. Sześć kolorów na pełnym ekranie, za darmo, ręcznie i bez migania.
+- [Linijka online](https://how-to-do.one/pl/linijka-online/): Mierz przedmioty na ekranie linijką online w centymetrach, milimetrach i calach. Skalibruj ją kartą i używaj na telefonie lub PC.
+- [Jak zawiązać krawat](https://how-to-do.one/pl/jak-zawiazac-krawat/): Zobacz, jak zawiązać krawat w 7 krokach ze zdjęciami. Prosty węzeł, właściwa długość, częste błędy, półwindsor i windsor.
+- [Jak zrobić zrzut ekranu w Windows](https://how-to-do.one/pl/zrzut-ekranu-windows/): Zrób zrzut ekranu w Windows 11 i 10 skrótem Win + Shift + S, Win + PrtScn lub Alt + PrtScn i sprawdź, gdzie zapisują się obrazy.
+- [Jak zrobić zrzut ekranu na Macu](https://how-to-do.one/pl/zrzut-ekranu-mac/): Zrób zrzut ekranu na Macu lub MacBooku: cały ekran, fragment lub okno. Skróty, schowek, miejsce zapisu i rozwiązania problemów.
+- [Jak zrobić zrzut ekranu na Chromebooku](https://how-to-do.one/pl/zrzut-ekranu-chromebook/): Zrób zrzut ekranu na Chromebooku skrótem Ctrl + Pokaż okna lub klawiszem zrzutu, uchwyć tylko fragment i znajdź zapisany plik.
+- [Jak zrobić zrzut całej strony na iPhonie](https://how-to-do.one/pl/zrzut-calej-strony-iphone/): Zrób długi zrzut ekranu na iPhonie w Safari: wybierz Cała strona, zapisz PDF lub obraz i rozwiąż najczęstsze problemy.
 
 ## About
 

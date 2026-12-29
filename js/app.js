@@ -8,8 +8,9 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 
-  // Turns [text](url) into a link. Everything else stays plain text.
-  const rich = (s) => esc(s).replace(/\[([^\]]+)\]\(((?:https:\/)?\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
+  // Turns [text](url) into a link, **text** into bold and *text* into italics. Everything else stays plain text.
+  const rich = (s) => esc(s).replace(/\[([^\]]+)\]\(((?:https:\/)?\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*([^*]+)\*/g, "<em>$1</em>");
   const paras = (list) => (list || []).map((p) => `<p>${rich(p)}</p>`).join("");
 
   const count = (n) => `${n} ${n === 1 ? "guide" : "guides"}`;

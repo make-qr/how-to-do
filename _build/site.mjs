@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { official, alts } from "./extras.mjs";
 import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
 import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolEntries, labTools, toolsPages, toolPromo, toolPage } from "./tools.mjs";
+import { i18nRoutes, renderI18n, alternateTags, languageNav, topicImage, i18nSitemap, sitemapLinks, i18nLlms, alternates } from "./i18n.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -30,7 +31,7 @@ for (const guide of guides) {
   }
 }
 
-const plain = (text) => text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
+const plain = (text) => text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/\*+/g, "");
 const stepText = (step) => [step.p, ...(step.more || [])].map(plain).join(" ");
 const sectionText = (s) => [`### ${s.h}`, "", ...(s.p || []).map(plain), ...(s.list || []).map((item) => `- ${plain(item)}`),
   ...(s.table ? [s.table.head, s.table.head.map(() => "---"), ...s.table.rows].map((row) => `| ${row.join(" | ")} |`) : []), ""];
@@ -44,7 +45,7 @@ const pages = [
   newsRoot, ...news.map(articleRoute), ...toolsPages
 ];
 
-const allPages = [...pages, ...screenTools.map(t => t.route)];
+const allPages = [...pages, ...screenTools.map(t => t.route), ...i18nRoutes];
 const screenAt = route => screenTools.find(t => t.route === route);
 const guideUrl = ({ slug }) => `${origin}/guide/${slug}/`;
 const photoUrl = (guide) => `${origin}/assets/img/${guide.image || guide.slug}.jpg`;
@@ -129,7 +130,7 @@ function structuredData(route, title, description) {
       articleSection: categoryName(guide.category),
       ...(references.length && { citation: references })
     }, {
-      "@type": "HowTo", "@id": `${url}#howto`, name: guide.title, description: guide.answer || guide.intro,
+      "@type": "HowTo", "@id": `${url}#howto`, name: guide.title, description: guide.answer || plain(guide.intro),
       image: photoUrl(guide), totalTime: `PT${guide.minutes}M`,
       step: guide.steps.map((step, i) => ({
         "@type": "HowToStep", position: i + 1, name: step.h, text: stepText(step), url: `${url}#step-${i + 1}`,
@@ -188,6 +189,7 @@ function seoTags(route, title, description) {
   const property = (name, value) => `<meta property="${name}" content="${escapeHtml(value)}">`;
   return [
     `<link rel="canonical" href="${origin}${route}">`,
+    ...alternateTags(route),
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">`,
     property("og:site_name", "how-to-do"),
     property("og:type", guide || newsEntry ? "article" : "website"),
@@ -206,7 +208,7 @@ function seoTags(route, title, description) {
       ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
-    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=2">`, `<script defer src="${rulerRoute}ruler.js?v=2"></script>`] : []),
+    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=4">`, `<script defer src="${rulerRoute}ruler.js?v=4"></script>`] : []),
     ...(labTools.some(t=>t.route===route) ? [`<link rel="stylesheet" href="/tools/lab.css?v=1">`, `<script type="module" src="/tools/lab.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
@@ -220,12 +222,13 @@ function seoTags(route, title, description) {
   ].join("\n  ");
 }
 
-function build({ html, title, description }, head) {
+function build({ html, title, description }, head, langs = "") {
   return template
     .replace(/<title>.*?<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
     .replace(/<meta name="description" content="[^"]*">/, () => `<meta name="description" content="${escapeHtml(description)}">`)
     .replace("<!--seo-->", () => head)
     .replace('<main id="app"></main>', () => `<main id="app">${html}</main>`)
+    .replace('<div class="themes"', () => `${langs}<div class="themes"`)
     .replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, "");
 }
 
@@ -239,7 +242,11 @@ for (const route of pages) {
   if (route === "/topics/") page.html += toolPromo();
   if (route === "/" || route === "/topics/") page.html += `\n      ${newsPromo(news, escapeHtml)}`;
   mkdirSync("." + route, { recursive: true });
-  writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description)));
+  writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description), languageNav(route)));
+}
+for (const route of i18nRoutes) {
+  mkdirSync("." + route, { recursive: true });
+  writeFileSync(`.${route}index.html`, renderI18n(route).replace(/[ \t]+$/gm, ""));
 }
 writeFileSync("404.html", build(renderPage("/not-found/"), '<meta name="robots" content="noindex">'));
 
@@ -253,13 +260,14 @@ writeFileSync("js/index.js", `window.SITE=${JSON.stringify(index)};\n`);
 
 const newest = (list) => list.reduce((latest, g) => ((g.updated || g.date) > latest ? (g.updated || g.date) : latest), "");
 writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
-  ...allPages.map((route) => {
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  ...allPages.filter((route) => !i18nRoutes.includes(route)).map((route) => {
     const guide = guideAt(route);
     const newsEntry = newsAt(route);
     const date = toolsPages.includes(route) ? toolDate : screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
-    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
+    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${sitemapLinks(route)}${!guide && topicImage(route) ? `<image:image><image:loc>${origin}${topicImage(route)}</image:loc></image:image>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
+  ...i18nSitemap(),
   "</urlset>", ""].join("\n"));
 writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
 
@@ -288,6 +296,7 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
   "## Display tools", "", ...screenTools.map(t => `- [${t.name}](${origin}${t.route}): ${t.description}`), "",
   "## Online tools", "", ...toolEntries.map(t=>`- [${t.name}](${origin}${t.route}): ${t.description}`), `- [All online tools](${origin}${toolsRoot}): Browse measurement and display tools`, "",
+  ...i18nLlms(),
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
   ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, ...(g.updated ? [`Updated: ${g.updated}`] : []), "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
@@ -297,6 +306,11 @@ writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, 
     ...g.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
     ...(g.sources || []).map((s) => `Source: ${s.label}, ${s.url}`),
     ...(g.official || []).map(([label, url]) => `Official help: ${label}, ${url}`), ""])].join("\n"));
+
+// White screen pages come from white-screen.py, which must run after a new translation is added.
+for (const { route } of screenTools) for (const [, path] of alternates(route)) {
+  if (!readFileSync(`.${route}index.html`, "utf8").includes(`href="${origin}${path}"`)) throw new Error(`Run python3 _build/white-screen.py: ${route} lacks ${path}`);
+}
 
 for (const file of [...allPages.map((route) => `.${route}index.html`), "./404.html"]) {
   const output = readFileSync(file, "utf8");

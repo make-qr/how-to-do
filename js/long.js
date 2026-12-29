@@ -494,16 +494,16 @@
       category: "everyday-skills", series: null, minutes: 5, level: "Easy", date: "2026-12-24", tone: 2, mark: "Tie",
       answer: "To tie a tie, drape it around your neck with the wide end on your right, about 12 inches lower than the narrow end. Cross the wide end over the narrow end, wrap it behind, and bring it across the front again. Push it up through the neck loop, tuck it down through the loop at the front, and slide the knot up to your collar.",
       outcome: "You’ll have a neat four-in-hand knot with the tip of the tie at your belt buckle.",
-      intro: "This is the four-in-hand knot. It’s the one most guides suggest learning first, because it has only a few moves and works with an ordinary shirt and an ordinary tie. Stand in front of a mirror and leave your top button for the end if your collar feels tight. The pictures and video below work like a mirror too: when the wide end is on the right of the picture, it’s on your right. If you’d rather follow along looking down at your own shirt, there’s [a second video for that](/guide/how-to-tie-a-tie/#more-1).",
+      intro: "This is the ***four-in-hand knot***. It’s the one most guides suggest learning first, because it has only a few moves and works with an ordinary shirt and an ordinary tie. Stand in front of a mirror and leave your top button for the end if your collar feels tight. The pictures and video below work like a mirror too: when the wide end is on the right of the picture, it’s on your right. If you’d rather follow along looking down at your own shirt, there’s [a second video for that](/guide/how-to-tie-a-tie/#more-1).",
       takeaways: [
-        "Start with the wide end about 12 inches (30 cm) lower than the narrow end.",
+        "Start with the **wide end about 12 inches (30 cm) lower** than the narrow end.",
         "Only the wide end moves. The narrow end hangs still until you tighten.",
-        "The order to remember is over, behind, across, up, down, and tighten.",
+        "The order to remember is **over, behind, across, up, down, and tighten**.",
         "If the finished tie is too short or too long, change where you start, not how you tie."
       ],
       video: { id: "OskjMIj96f4", title: "How to Tie a Tie: Easy Four-in-Hand Knot, Step by Step", date: "2026-12-24T11:50:00+07:00", duration: "PT1M21S" },
       steps: [
-        { h: "Drape the tie around your neck", p: "Turn up your collar and hang the tie around your neck with the seam against your shirt. Put the wide end on your right, with its tip about 12 inches lower than the tip of the narrow end.",
+        { h: "Drape the tie around your neck", p: "Turn up your collar and hang the tie around your neck with the seam against your shirt. Put the **wide end on your right**, with its tip about 12 inches lower than the tip of the narrow end.",
           more: ["That gap decides how long the tie will be when you finish. Twelve inches suits many people, and you’ll adjust it once you’ve seen the result."],
           fig: { src: "tie-step-1", alt: "Tie draped under a raised shirt collar, with the wide end hanging much lower on the right", cap: "The wide end starts on your right and hangs lower.", note: "" } },
         { h: "Cross the wide end over the narrow end", p: "Bring the wide end across the front of the narrow end, so it now hangs on your left. The two ends make an X just below your collar.",
@@ -517,10 +517,10 @@
         { h: "Push the tip up through the neck loop", p: "Fold the tip behind the knot and push it up through the loop around your neck, from underneath. It comes out at the top, between your collar and the knot.",
           fig: { src: "tie-step-5", alt: "Tip of the tie coming up through the neck loop above the knot", cap: "Up: the tip comes out above the knot.", note: "" } },
         { h: "Tuck it down through the front loop", p: "Point the tip down and slide it behind the band you made in step 4. Pull the wide end all the way through until it lies flat.",
-          more: ["Go behind the front band only. If the tip goes behind everything, the knot falls apart when you pull it."],
+          more: ["Go **behind the front band only**. If the tip goes behind everything, the knot falls apart when you pull it."],
           fig: { src: "tie-step-6", alt: "Tip of the tie passing down through the band at the front of the knot", cap: "Down: the tip goes behind the front band only.", note: "" } },
         { h: "Tighten the knot and fold your collar down", p: "Hold the narrow end with one hand and slide the knot up with the other until it sits against your top button. Pinch the fabric just under the knot as it tightens to make a small dimple.",
-          more: ["Button the collar, fold it down, and look in the mirror. The tip should reach about the top of your belt buckle."],
+          more: ["Button the collar, fold it down, and look in the mirror. The tip should reach about the **top of your belt buckle**."],
           fig: { src: "tie-step-7", alt: "Finished tie on a white shirt with the collar down and the tip at the belt buckle", cap: "The finished knot, with the tip at the belt buckle.", note: "" } }
       ],
       sections: [
@@ -529,7 +529,7 @@
           "Two things look different from up here. Your belt is at the top of the view and your collar is at the bottom, so pushing the tip up through the neck loop means bringing it toward your chin. Left and right don’t change: the wide end starts on your right in both views."],
           video: { id: "Lv94z560WvE", title: "How to Tie Your Own Tie (First-Person View + Mirror)", date: "2026-12-24T17:34:00+07:00", duration: "PT1M15S", about: "Tie a four-in-hand knot on yourself, seen from your own eyes, with a small mirror view in the corner." } },
         { h: "How long should a tie be?", p: [
-          "The tip should finish around your belt buckle. Guides differ by a small amount: The Art of Manliness says right above the buckle, while Paul Fredrick says it should never pass the middle of it. Anywhere in that range looks right.",
+          "The tip should finish **around your belt buckle**. Guides differ by a small amount: The Art of Manliness says right above the buckle, while Paul Fredrick says it should never pass the middle of it. Anywhere in that range looks right.",
           "If it’s off, undo the knot and change your starting point by an inch or so."],
           table: { head: ["What you see", "What to change"], rows: [
             ["The tip stops above your belt", "Start with the wide end lower"],
@@ -546,7 +546,7 @@
             "The knot leans a little: that’s normal. A four-in-hand is slightly uneven by design."
           ] },
         { h: "How to make a dimple in a tie", p: [
-          "The dimple is the small fold in the middle of the tie, just below the knot. Make it while you tighten, because it’s hard to add afterward.",
+          "The *dimple* is the small fold in the middle of the tie, just below the knot. Make it while you tighten, because it’s hard to add afterward.",
           "Stop when the knot is nearly tight. Press a fingertip into the center of the wide end right under the knot, pinch the two sides around it, and slide the knot up. Take your finger away and the fold should stay."] },
         { h: "Four-in-hand, half Windsor, or Windsor?", p: ["Choose the knot by your collar. A knot should fill the space between the two collar points without pushing them apart. If you aren’t sure, use the four-in-hand."],
           table: { head: ["Knot", "Size and shape", "Good with", "Difficulty"], rows: [
@@ -564,7 +564,7 @@
           ] },
         { h: "How to take a tie off", p: [
           "Loosen the knot by sliding it down the narrow end, then undo the steps in reverse. Yanking the narrow end out through the knot is quicker, but it strains the fabric and the stitching.",
-          "Hang the tie or roll it loosely so the creases can drop out before you wear it again. If you’re dressing for a video interview, check how the knot looks on camera first. You can [take a screenshot on Windows](/guide/screenshot-windows/) or [on a Mac](/guide/screenshot-mac/) and fix it before the call."] }
+          "Hang the tie or roll it loosely so the creases can drop out before you wear it again. If you’re dressing for a video interview, check how the knot looks on camera first. You can [take a screenshot on Windows](/guide/screenshot-windows/) or [on a Mac](/guide/screenshot-mac/) and fix it before the call. A [white screen](/whitescreen/) on a second monitor works as a soft light, and an [online ruler](/tools/online-ruler/) helps with the 12-inch start."] }
       ],
       tip: "Practice twice the evening before you need it. The second try is usually faster, and you’ll already know where the wide end should start.",
       faqs: [

@@ -855,55 +855,117 @@
   });
 
   add({
-    "slug": "full-page-screenshot-iphone",
-    "title": "How to Take a Full-Page Screenshot on iPhone",
-    "dek": "Capture a whole Safari page and save it as a PDF in Files or as an image when Photos is available.",
-    "category": "iphone-ipad",
-    "series": "screenshot-mastery",
-    "image": "screen-record-iphone",
-    "mark": "Capture",
-    "outcome": "A copy of the page you can read or share without reopening Safari.",
-    "intro": "A normal screenshot captures the visible screen. Safari’s Full Page option can include content below the fold, which is useful for long articles and instructions.",
-    "tip": "To share only one part of a long page, crop it before saving. Check that the preview includes everything you intended to send.",
-    "minutes": 5,
-    "level": "Easy",
-    "date": "2026-12-15",
-    "tone": 2,
-    "steps": [
-      {
-        "h": "Open the page in Safari",
-        "p": "Wait for the text and images you need to load. Close any pop-up that covers the page before capturing it."
-      },
-      {
-        "h": "Take a screenshot",
-        "p": "On a Face ID iPhone, briefly press the side button and Volume Up together. On a model with a Home button, press Home and the side button together. If a thumbnail appears, tap it before it disappears."
-      },
-      {
-        "h": "Switch to Full Page",
-        "p": "Tap Full Page in the screenshot editor. Drag through the preview on the right to check the bottom of the page. Use the crop control if you need only a section."
-      },
-      {
-        "h": "Save and check the result",
-        "p": "Choose Done, then Save PDF to Files. Pick a folder and open the saved PDF from Files to check it. If Save to Photos appears, you can choose it for an image instead."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Why don’t I see Full Page?",
-        "a": "Try a regular webpage in Safari and open the screenshot editor immediately. Other screens and apps may only provide a normal screenshot."
-      },
-      {
-        "q": "Where did my full-page screenshot go?",
-        "a": "A PDF is in the folder you selected in Files. If you saved it as an image, look in Photos."
-      }
-    ],
-    "sources": [
-      {
-        "label": "Apple · Take a screenshot on iPhone",
-        "url": "https://support.apple.com/en-gb/guide/iphone/iphc872c0115/ios"
-      }
-    ]
-  });
+      "slug": "full-page-screenshot-iphone",
+      "keyword": "full page screenshot iphone",
+      "title": "How to Take a Full-Page Screenshot on iPhone",
+      "seoTitle": "Full-Page Screenshot on iPhone: Capture a Whole Page",
+      "metaDescription": "Take a full-page screenshot on iPhone: capture a whole Safari page, tap Full Page, then save it as a PDF or image. Includes fixes when the option is missing.",
+      "dek": "Capture a whole Safari page, including the part below the screen, and save it as a PDF or image.",
+      "category": "iphone-ipad",
+      "series": "screenshot-mastery",
+      "image": "iphone-full-page-screenshot",
+      "alt": "iPhone with both screenshot buttons highlighted beside a long page captured from top to bottom",
+      "mark": "Capture",
+      "minutes": 5,
+      "level": "Easy",
+      "date": "2026-12-15",
+      "updated": "2026-12-29",
+      "tone": 2,
+      "stepsCount": 4,
+      "answer": "To take a full-page screenshot on iPhone, open the page in Safari and press the side button and volume up together. Tap the thumbnail, choose Full Page, check the preview, then save it as a PDF or image.",
+      "outcome": "A copy of the whole page that you can read or share without reopening Safari.",
+      "intro": "A normal screenshot records only what is on the display. A ***full-page screenshot on iPhone***, sometimes called a *scrolling screenshot*, also includes the part you would have to scroll to. It is built in, so you don’t need another app.",
+      "takeaways": [
+        "It works best with **web pages in Safari**.",
+        "The **Full Page** option appears only after you open the screenshot.",
+        "You can crop the long image before saving it."
+      ],
+      "steps": [
+        {
+          "h": "Open the page in Safari",
+          "p": "Wait for the text and images to load. Scroll to the bottom once if pictures appear only as you scroll, and close any pop-up that covers the page."
+        },
+        {
+          "h": "Take a screenshot",
+          "p": "On an iPhone with Face ID, quickly press the **side button and volume up** together. On a model with a Home button, press **Home and the side button**.",
+          "more": [
+            "If a *thumbnail* appears in the lower left, tap it before it slides away."
+          ]
+        },
+        {
+          "h": "Tap Full Page",
+          "p": "Choose **Full Page** in the editor. Drag along the preview on the right to check the whole page. Use the crop handles if you need only one part."
+        },
+        {
+          "h": "Save or share it",
+          "p": "Tap **Done** or the check mark and choose where to save. A **PDF** goes to the Files app; an *image* goes to Photos when that choice is offered."
+        }
+      ],
+      "tip": "Check the last part of the preview before you share it. Pages that load more content as you scroll may be cut short.",
+      "sections": [
+        {
+          "h": "PDF or image: which should you save?",
+          "table": {
+            "head": [
+              "Format",
+              "Best for",
+              "Where to find it"
+            ],
+            "rows": [
+              [
+                "PDF",
+                "Long articles, printing, sharp text",
+                "Files, in the folder you chose"
+              ],
+              [
+                "Image",
+                "Chats and social posts",
+                "Photos"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Why is Full Page missing?",
+          "list": [
+            "**The app doesn’t offer it.** Open the same page in Safari and try again.",
+            "**The thumbnail disappeared.** Take the screenshot again and tap it at once.",
+            "**The page fits on one screen.** There is nothing more to capture."
+          ]
+        },
+        {
+          "h": "Screenshots on other devices",
+          "p": [
+            "On a computer the steps are different: see [Windows](/guide/screenshot-windows/), [Mac](/guide/screenshot-mac/) and [Chromebook](/guide/screenshot-chromebook/). You can also turn the phone into an [online ruler](/tools/online-ruler/)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I take a scrolling screenshot in any iPhone app?",
+          "a": "No. It depends on the app. Web pages in Safari are the most dependable choice."
+        },
+        {
+          "q": "Where did my full-page screenshot go?",
+          "a": "A PDF is in the folder you selected in Files. If you saved it as an image, look in Photos."
+        },
+        {
+          "q": "How do I crop a full-page screenshot?",
+          "a": "Use the crop control in the Full Page view, then drag the handles to keep only the part you need."
+        }
+      ],
+      "related": [
+        "screen-record-iphone",
+        "screenshot-mac",
+        "screenshot-windows"
+      ],
+      "sources": [
+        {
+          "label": "Apple · Take a screenshot on iPhone",
+          "url": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios"
+        }
+      ]
+    });
 
   add({
     "slug": "airpods-not-connecting-windows-11",
