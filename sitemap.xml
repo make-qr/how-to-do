@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://how-to-do.one/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://how-to-do.one/guides/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://how-to-do.one/topics/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://how-to-do.one/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://how-to-do.one/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://how-to-do.one/topics/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://how-to-do.one/about/</loc></url>
   <url><loc>https://how-to-do.one/contact/</loc></url>
   <url><loc>https://how-to-do.one/privacy/</loc></url>
@@ -10,12 +10,12 @@
   <url><loc>https://how-to-do.one/rss/</loc></url>
   <url><loc>https://how-to-do.one/category/iphone-ipad/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/category/windows-pc/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://how-to-do.one/category/mac-chromebook/</loc><lastmod>2026-06-11</lastmod></url>
+  <url><loc>https://how-to-do.one/category/mac-chromebook/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://how-to-do.one/category/apps-accounts/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://how-to-do.one/category/internet-files/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/category/airpods-watch/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://how-to-do.one/category/everyday-skills/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://how-to-do.one/series/screenshot-mastery/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://how-to-do.one/series/screenshot-mastery/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://how-to-do.one/series/apple-device-tips/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://how-to-do.one/series/tech-troubleshooting/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://how-to-do.one/series/account-deletion/</loc><lastmod>2026-07-02</lastmod></url>
@@ -38,7 +38,7 @@
   <url><loc>https://how-to-do.one/guide/record-iphone-call/</loc><lastmod>2026-08-21</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/record-iphone-call.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/delete-instagram/</loc><lastmod>2026-07-02</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/delete-instagram.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/screenshot-windows/</loc><lastmod>2026-06-18</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/screenshot-windows.jpg</image:loc></image:image></url>
-  <url><loc>https://how-to-do.one/guide/screenshot-mac/</loc><lastmod>2026-06-11</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/screenshot-mac.jpg</image:loc></image:image></url>
+  <url><loc>https://how-to-do.one/guide/screenshot-mac/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/mac-screenshot-shortcuts.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/mac-screenshot-full-screen.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/mac-screenshot-selected-area.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/mac-screenshot-window.jpg</image:loc></image:image><image:image><image:loc>https://how-to-do.one/assets/img/mac-screenshot-toolbar.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/install-claude-code/</loc><lastmod>2026-09-12</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/install-claude-code.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/java4shell/</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/java4shell.jpg</image:loc></image:image></url>
   <url><loc>https://how-to-do.one/guide/ruby2shell/</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://how-to-do.one/assets/img/ruby2shell.jpg</image:loc></image:image></url>

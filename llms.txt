@@ -36,7 +36,7 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 
 ## Mac & Chromebook
 
-- [How to Screenshot on Mac](https://how-to-do.one/guide/screenshot-mac/): Capture the full display, one window, or a selection, and change the save folder if the desktop is a mess.
+- [How to Screenshot on Mac: Shortcuts, Saving and Fixes](https://how-to-do.one/guide/screenshot-mac/): Take a screenshot on Mac or MacBook, capture exactly what you need, then save, find, copy, or edit it.
 - [How to Screenshot on a Chromebook](https://how-to-do.one/guide/screenshot-chromebook/): Use the same key combo for a full screen or a dragged selection, then open the file from the shelf.
 - [How to Force Quit on a Mac](https://how-to-do.one/guide/force-quit-mac/): Close one frozen app without restarting, then restart if the whole Mac stopped drawing windows.
 - [How to Fix a Slow Mac Startup](https://how-to-do.one/guide/slow-boot-mac/): See which login items delay the desktop, then remove the ones you do not need at boot.

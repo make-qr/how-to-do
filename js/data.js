@@ -98,29 +98,220 @@ window.SITE = {
       ]
     },
     {
-      slug: "screenshot-mac",
-      title: "How to Screenshot on Mac",
-      dek: "Capture the full display, one window, or a selection, and change the save folder if the desktop is a mess.",
-      category: "mac-chromebook",
-      series: "screenshot-mastery",
-      minutes: 6,
-      stepsCount: 4,
-      level: "Easy",
-      date: "2026-06-11",
-      tone: 4,
-      mark: "Mac",
-      outcome: "A PNG lands on the desktop, or on the clipboard if you hold Control.",
-      intro: "Mac screenshots all start with Shift + Command. The third key decides what you capture. A thumbnail appears in the corner so you can edit before the file is written.",
-      steps: [
-        { h: "Full screen", p: "Press Shift + Command + 3. Each display is saved as its own PNG on the desktop. The filename starts with “Screenshot” and the date." },
-        { h: "A selected area", p: "Press Shift + Command + 4. Drag across the region you want. Press Escape if you change your mind before you release the mouse." },
-        { h: "One window", p: "Press Shift + Command + 4, then tap the space bar. The pointer becomes a camera. Click the window. The shot includes the window shadow unless you hold Option while clicking." },
-        { h: "Copy instead of saving", p: "Add Control to any of those shortcuts. The image goes to the clipboard so you can paste it into Mail, Notes, or a chat. Change the default folder from the screenshot toolbar: press Shift + Command + 5 and pick Options." }
+      "slug": "screenshot-mac",
+      "keyword": "how to screenshot on mac",
+      "title": "How to Screenshot on Mac: Shortcuts, Saving and Fixes",
+      "seoTitle": "How to Screenshot on Mac: Shortcuts & Save Tips",
+      "metaDescription": "Learn how to screenshot on Mac or MacBook: full screen, selected area, window, clipboard, save location, and fixes for shortcuts that do not work.",
+      "dek": "Take a screenshot on Mac or MacBook, capture exactly what you need, then save, find, copy, or edit it.",
+      "category": "mac-chromebook",
+      "series": "screenshot-mastery",
+      "minutes": 6,
+      "stepsCount": 6,
+      "level": "Easy",
+      "date": "2026-06-11",
+      "updated": "2026-12-29",
+      "tocSections": true,
+      "tone": 4,
+      "mark": "Mac",
+      "image": "mac-screenshot-shortcuts",
+      "alt": "Illustration of a Mac laptop with screenshot selection and the Shift, Command and number keys",
+      "answer": "To screenshot on Mac, press Shift + Command + 3 for the entire screen, or Shift + Command + 4 to drag over part of the screen. Press Shift + Command + 4, then Space, to capture a window. Press Shift + Command + 5 for the Screenshot toolbar, or add Control to copy a capture to your clipboard instead of saving a file.",
+      "outcome": "By default the screenshot appears on your desktop; if you choose another save location or use Control, it goes there or to the clipboard.",
+      "intro": "A screenshot is useful when you need to show a colleague an error, save a receipt, or include an image in a tutorial. MacBook Air, MacBook Pro, iMac and desktop Macs use the same built-in shortcuts on a standard Mac keyboard. You do not need to install an app. Pick the capture method below for the type of screenshot you want; the methods are alternatives, not a sequence you have to complete. Keyboard and menu labels may differ by macOS version.",
+      "takeaways": [
+        "Shift + Command + 3 captures everything on the display.",
+        "Shift + Command + 4 captures only the region you select; follow it with Space for a window.",
+        "Shift + Command + 5 opens the toolbar on macOS Mojave 10.14 or newer.",
+        "Add Control to a capture shortcut if you want to paste rather than keep a file."
       ],
-      tip: "Shift + Command + 5 opens the toolbar for timers and screen recording. Use it when the thing you need is not on screen yet.",
-      faqs: [
-        { q: "The shortcut does nothing.", a: "Open System Settings, Keyboard, Keyboard Shortcuts, and Screenshots. Another app may have taken those keys. Reset them or turn the conflicting shortcut off." },
-        { q: "Can I screenshot the Touch Bar?", a: "On older MacBook Pro models, press Shift + Command + 6. Newer MacBooks do not have a Touch Bar." }
+      "steps": [
+        {
+          "h": "Full-screen screenshot (Shift + Command + 3)",
+          "p": "Press Shift, Command and 3 together, then release them. macOS captures the screen immediately. On a Mac with multiple active displays, check for a separate capture for each display.",
+          "more": [
+            "Look for the small preview near the bottom-right. Click it if you need to mark up the screenshot, or leave it alone until it saves. The Desktop is the normal location when you have not changed the Screenshot settings.",
+            "Use this shortcut for a complete workspace or an error that covers the screen. Hide any passwords, private messages or account details before capturing."
+          ],
+          "fig": {
+            "src": "mac-screenshot-full-screen",
+            "alt": "Mac display illustration with the whole screen outlined and Shift Command 3 keys",
+            "cap": "Full-screen capture: Shift + Command + 3."
+          }
+        },
+        {
+          "h": "Screenshot a selected area (Shift + Command + 4)",
+          "p": "Press Shift + Command + 4. Your pointer switches to a crosshair. Position it near one corner of the content, hold the mouse or trackpad button and drag to the opposite corner. Release to capture that rectangle.",
+          "more": [
+            "If you need to move your selection before the capture, keep the mouse button held and hold Space while dragging. Press Esc to back out and begin again.",
+            "This is the most useful choice when only a chart, error dialog or short piece of text is relevant. Leave a little space around the important content so the image is easy to interpret."
+          ],
+          "fig": {
+            "src": "mac-screenshot-selected-area",
+            "alt": "Illustration of a crosshair and selection rectangle over part of a Mac screen",
+            "cap": "Drag over the specific area rather than capturing the entire desktop."
+          }
+        },
+        {
+          "h": "Capture one window or menu (Shift + Command + 4, then Space)",
+          "p": "Open the window or menu you want. Press Shift + Command + 4, release, then tap Space. You should see a camera pointer. Move it over the desired window and click when the correct window is highlighted.",
+          "more": [
+            "For a clean rectangular image without the surrounding drop shadow, hold Option as you click. To leave this mode without taking a screenshot, press Esc.",
+            "A window capture is a good way to document an app without including your desktop background or other open windows."
+          ],
+          "fig": {
+            "src": "mac-screenshot-window",
+            "alt": "Illustration of a camera-shaped cursor highlighting a single Mac app window",
+            "cap": "Window capture: highlight the window and click."
+          }
+        },
+        {
+          "h": "Copy a screenshot and paste it on Mac",
+          "p": "Add Control to the capture shortcut. For the entire display, press Control + Shift + Command + 3. For a portion, use Control + Shift + Command + 4, then select the area. To copy a window, use the latter combination followed by Space and click the window.",
+          "more": [
+            "Switch to an app that accepts images, place the cursor where the image belongs, and press Command + V. For example, paste into a document, an email draft or Notes.",
+            "If you used the basic shortcut instead, you can also use the screenshot thumbnail: Control-click it and choose Save to Clipboard. The clipboard is temporary; copying another item can replace the image. If you need a permanent file, save it to a folder instead."
+          ]
+        },
+        {
+          "h": "Use the Screenshot app (Shift + Command + 5)",
+          "p": "On macOS Mojave 10.14 and newer, press Shift + Command + 5. At the toolbar, select entire screen, selected window or selected portion, then click Capture. If you cannot use the keyboard shortcut, search Spotlight for Screenshot, or open it from Applications > Utilities.",
+          "more": [
+            "The toolbar also includes screen-recording tools. Be sure you are selecting a still screenshot rather than a video recording if you only want an image.",
+            "Open Options to choose a timer, the save location, and whether to display the thumbnail. A short delay lets you open a menu before taking a screenshot."
+          ],
+          "fig": {
+            "src": "mac-screenshot-toolbar",
+            "alt": "Illustration of the Mac Screenshot toolbar with screen, window, area, Options and Capture controls",
+            "cap": "Screenshot toolbar for capture modes and save options."
+          }
+        },
+        {
+          "h": "Save and find screenshots on Mac",
+          "p": "If you did not change the Screenshot settings, look on the Desktop in Finder. The file name contains the capture date and time. Double-click the image to inspect it in Preview. If you added Control, use Command + V in a suitable app instead; a separate saved file may not exist.",
+          "more": [
+            "To save future screenshots to a different folder, open Shift + Command + 5, select Options, then choose a location under Save to. Choose Other Location and select a folder such as Documents/Screenshots if you want a dedicated folder. Capture a test image, then open that folder in Finder to confirm the setting.",
+            "For an existing screenshot, locate it in Finder and move it to your chosen folder. If the Desktop is synced with iCloud Drive, check the Desktop folder in Finder rather than assuming the image was deleted."
+          ]
+        }
+      ],
+      "tip": "If your goal is to share the image immediately, copy to the clipboard. If you must keep a record or send the original file later, choose a dedicated save folder.",
+      "sections": [
+        {
+          "h": "Mac screenshot shortcuts cheat sheet",
+          "table": {
+            "head": [
+              "What you want",
+              "Keyboard shortcut",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Full display",
+                "Shift + Command + 3",
+                "Image file"
+              ],
+              [
+                "Selected region",
+                "Shift + Command + 4",
+                "Draw a capture rectangle"
+              ],
+              [
+                "Window or menu",
+                "Shift + Command + 4, then Space",
+                "Click the highlighted window"
+              ],
+              [
+                "Full display to clipboard",
+                "Control + Shift + Command + 3",
+                "Paste with Command + V"
+              ],
+              [
+                "Selected area to clipboard",
+                "Control + Shift + Command + 4",
+                "Select the area, then paste"
+              ],
+              [
+                "Screenshot toolbar",
+                "Shift + Command + 5",
+                "Choose mode, save location or timer"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "How to crop, annotate or change the file format",
+          "p": [
+            "To adjust an image right after taking it, open the floating thumbnail. If it has already disappeared, open the saved file in Preview. Use the Markup controls to highlight a detail or crop the image. Save a copy if you need to preserve the unedited screenshot.",
+            "The standard screenshot is normally PNG. On supported models running macOS Tahoe 26 or later, the Screenshot app offers SDR (PNG) and HDR (HEIF) capture settings. If a website needs a JPEG instead, open the file in Preview, choose File > Export, and select JPEG. Verify the new file before deleting the original.",
+            "Before sharing a troubleshooting screenshot, cover personal information with solid shapes or crop it away, and check the exported image. For other devices, compare our guides to [taking a screenshot on Windows](/guide/screenshot-windows/) and [capturing a Chromebook screen](/guide/screenshot-chromebook/)."
+          ]
+        },
+        {
+          "h": "Mac screenshot not working? Check these first",
+          "list": [
+            "Test Shift + Command + 3 on your ordinary Desktop. If only one app is affected, the app may restrict screenshots (for example, certain video playback windows). Do not assume the keyboard is broken.",
+            "Open System Settings > Keyboard > Keyboard Shortcuts > Screenshots. Verify that the shortcuts are enabled and that another keyboard command is not using the same combination. Older macOS versions put these settings under System Preferences.",
+            "Try the Screenshot app via Spotlight. If it opens, check Options > Save to and take a test screenshot. A file in an unexpected location can look like a failed capture.",
+            "If the image went to the clipboard, paste it using Command + V. If you do not see the corner preview, check Show Floating Thumbnail in the toolbar Options.",
+            "If a key is unresponsive, test the keyboard with a simple text entry and try another working keyboard. Save open work before restarting your Mac."
+          ]
+        },
+        {
+          "h": "Choose the right method for a real task",
+          "p": [
+            "For a bug report, capture the window and include only the relevant error. For a quick note to a colleague, select an area and copy it to the clipboard. For a record you need next month, save to a dated folder. If you need a moving demonstration rather than a still picture, use the screen recording controls in Screenshot instead."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I save a screenshot on Mac?",
+          "a": "Use Shift + Command + 3 or Shift + Command + 4 without Control. The file normally saves to your Desktop. To choose another folder, open Shift + Command + 5 > Options > Save to."
+        },
+        {
+          "q": "Where are screenshots saved on Mac?",
+          "a": "The default place is the Desktop. If you changed the location in the Screenshot toolbar, check the folder you selected under Options > Save to."
+        },
+        {
+          "q": "How do I copy and paste a screenshot on a Mac?",
+          "a": "Add Control to Shift + Command + 3 for the entire display or Shift + Command + 4 for a selected area. Then paste into an app that accepts images using Command + V."
+        },
+        {
+          "q": "How do I take a screenshot on a MacBook without using shortcuts?",
+          "a": "On macOS Mojave or later, open Spotlight, search for Screenshot and open the app, or find it under Applications > Utilities. Select a capture method and click Capture."
+        },
+        {
+          "q": "What is the Mac equivalent of Print Screen?",
+          "a": "Shift + Command + 3 captures the full screen. Shift + Command + 4 captures a selected area. A Mac does not need a dedicated Print Screen key."
+        },
+        {
+          "q": "Why is my screenshot missing from the Desktop?",
+          "a": "The save location may have changed, or you may have copied the screenshot to the clipboard. Check Shift + Command + 5 > Options > Save to, then take a test screenshot."
+        },
+        {
+          "q": "Why is my screenshot black or blank?",
+          "a": "Some protected media apps prevent screen capture. Try capturing your Desktop to determine whether the shortcut itself works, and respect the affected app’s capture restrictions."
+        },
+        {
+          "q": "Can I take a screenshot of one window without its shadow?",
+          "a": "Yes. Use Shift + Command + 4, then Space. Hold Option while clicking the highlighted window to capture it without the shadow."
+        }
+      ],
+      "related": [
+        "screenshot-windows",
+        "screenshot-chromebook",
+        "force-quit-mac"
+      ],
+      "sources": [
+        {
+          "label": "Apple Support · Take a screenshot on Mac",
+          "url": "https://support.apple.com/en-us/102646"
+        },
+        {
+          "label": "Apple Mac User Guide · Take screenshots or screen recordings on Mac",
+          "url": "https://support.apple.com/guide/mac-help/take-a-screenshot-mh26782/mac"
+        }
       ]
     },
     {

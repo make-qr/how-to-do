@@ -23,6 +23,6 @@ console.log(JSON.stringify(context.window.SITE.guides.map((g) => {
     faqs: g.faqs.length,
     sources: (g.sources?.length ? g.sources : official[g.slug] || []).length,
     titleLength: g.title.length,
-    description: `${g.dek} ${g.stepsCount} steps, about ${g.minutes} minutes.`.length
+    description: (g.metaDescription || `${g.dek} ${g.stepsCount} steps, about ${g.minutes} minutes.`).length
   };
 })));

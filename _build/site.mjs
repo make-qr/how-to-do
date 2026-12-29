@@ -77,11 +77,13 @@ function structuredData(route, title, description) {
   const guide = guideAt(route);
 
   if (guide) {
-    trail.push([categoryName(guide.category), `/category/${guide.category}/`], [guide.title, route]);
+    trail.push([categoryName(guide.category), `/category/${guide.category}/`]);
+    if (guide.tocSections && guide.series) trail.push([series.find(s => s.slug === guide.series).name, `/series/${guide.series}/`]);
+    trail.push([guide.title, route]);
     const references = [...(guide.sources || []).map((s) => s.url), ...(guide.official || []).map(([, link]) => link)];
     graph.push({
       "@type": guide.category === "everyday-skills" ? "Article" : "TechArticle", "@id": `${url}#article`, headline: guide.title, description: guide.dek,
-      image: photoUrl(guide), datePublished: guide.date, dateModified: guide.date, inLanguage: "en",
+      image: photoUrl(guide), datePublished: guide.date, dateModified: guide.updated || guide.date, inLanguage: "en",
       author: publisher, publisher, isPartOf: website, mainEntityOfPage: url,
       articleSection: categoryName(guide.category),
       ...(references.length && { citation: references })
@@ -149,15 +151,23 @@ function seoTags(route, title, description) {
     property("og:type", guide ? "article" : "website"),
     property("og:locale", "en_US"),
     property("og:url", origin + route),
-    property("og:title", guide ? guide.title : title),
+    property("og:title", guide ? (guide.seoTitle || guide.title) : title),
     property("og:description", description),
     property("og:image", guide ? photoUrl(guide) : `${origin}/assets/brand/og.png`),
     property("og:image:alt", guide ? guide.alt : "how-to-do: how to do it, step by step"),
     ...(guide ? [
       property("article:published_time", guide.date),
+      ...(guide.updated ? [property("article:modified_time", guide.updated)] : []),
       property("article:section", categoryName(guide.category))
     ] : [property("og:image:width", "1200"), property("og:image:height", "630")]),
     `<meta name="twitter:card" content="summary_large_image">`,
+    ...(guide?.seoTitle ? [
+      `<meta name="twitter:title" content="${escapeHtml(title)}">`,
+      `<meta name="twitter:description" content="${escapeHtml(description)}">`,
+      `<meta name="twitter:image" content="${photoUrl(guide)}">`,
+      `<meta name="twitter:image:alt" content="${escapeHtml(guide.alt)}">`,
+      property("og:image:width", "1200"), property("og:image:height", "800")
+    ] : []),
     `<script type="application/ld+json">${structuredData(route, title, description)}</script>`
   ].join("\n  ");
 }
@@ -186,12 +196,12 @@ const index = {
 };
 writeFileSync("js/index.js", `window.SITE=${JSON.stringify(index)};\n`);
 
-const newest = (list) => list.reduce((latest, g) => (g.date > latest ? g.date : latest), "");
+const newest = (list) => list.reduce((latest, g) => ((g.updated || g.date) > latest ? (g.updated || g.date) : latest), "");
 writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
   ...pages.map((route) => {
     const guide = guideAt(route);
-    const date = guide ? guide.date : newest(listed(route) || []);
+    const date = guide ? (guide.updated || guide.date) : newest(listed(route) || []);
     return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   "</urlset>", ""].join("\n"));
@@ -221,7 +231,7 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
-  ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
+  ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, ...(g.updated ? [`Updated: ${g.updated}`] : []), "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",
     ...(g.takeaways ? [...g.takeaways.map((t) => `- ${plain(t)}`), ""] : []),
     ...g.steps.map((s, i) => `${i + 1}. ${s.h}: ${stepText(s)}`), "", `Result: ${g.outcome}`, "", `Good to know: ${g.tip}`, "",
     ...(g.sections || []).flatMap(sectionText),

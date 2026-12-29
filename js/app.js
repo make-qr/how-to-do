@@ -296,16 +296,16 @@
           <nav class="crumbs" aria-label="Breadcrumb">
             <a href="/">Home</a><span>/</span>
             <a href="${catHref(g.category)}">${esc(catName(g.category))}</a>
-            ${g.series ? `<span>/</span><a href="${seriesHref(g.series)}">${esc(seriesName(g.series))}</a>` : ""}
+            ${g.series ? `<span>/</span><a href="${seriesHref(g.series)}">${esc(seriesName(g.series))}</a>` : ""}${g.tocSections ? `<span>/</span><span aria-current="page">${esc(g.title)}</span>` : ""}
           </nav>
           <div class="pills"><span class="pill solid">${esc(catName(g.category))}</span><span class="pill ghost">${esc(g.level)} · ${g.minutes} min</span></div>
           <h1>${esc(g.title)}</h1>
           <p class="lede">${esc(g.dek)}</p>
-          <p class="meta">By <a href="/about/">how-to-do</a> · <time datetime="${g.date}">${fmtDate(g.date)}</time> · ${g.stepsCount} steps</p>
+          <p class="meta">By <a href="/about/">how-to-do</a> · <time datetime="${g.date}">${fmtDate(g.date)}</time>${g.updated ? ` · Updated <time datetime="${g.updated}">${fmtDate(g.updated)}</time>` : ""} · ${g.stepsCount} steps</p>
           <section class="quick" aria-labelledby="quick">
             <h2 id="quick">Quick answer</h2>
             ${g.answer ? `<p class="answer">${esc(g.answer)}</p>` : ""}
-            <ol>${g.steps.map((step, i) => `<li><a href="#step-${i + 1}">${esc(step.h)}</a></li>`).join("")}</ol>
+            <ol>${g.steps.map((step, i) => `<li><a href="#step-${i + 1}">${esc(step.h)}</a></li>`).join("")}${g.tocSections ? (g.sections || []).map((s, i) => `<li><a href="#more-${i + 1}">${esc(s.h)}</a></li>`).join("") : ""}</ol>
             <p>${esc(g.outcome)}</p>
           </section>
           <figure class="guide-hero">${photo(g, true, g.alt)}</figure>
@@ -448,7 +448,7 @@
       title = `${seriesName(bits[1]) || "Series"} · how-to-do`;
     } else if (key === "guide" && bits[1]) {
       html = guidePage(bits[1]);
-      title = `${guideBy[bits[1]]?.title || "Guide"} · how-to-do`;
+      title = guideBy[bits[1]]?.seoTitle || `${guideBy[bits[1]]?.title || "Guide"} · how-to-do`;
     } else if (routes["/" + key]) {
       html = routes["/" + key]();
       title = titles["/" + key] || title;
@@ -467,7 +467,7 @@
       rss: "Follow new how-to-do guides in any RSS reader, or add the latest guides to your own page."
     };
     const guide = key === "guide" && guideBy[bits[1]];
-    const description = (guide && `${guide.dek} ${guide.stepsCount} steps, about ${guide.minutes} minutes.`)
+    const description = (guide && (guide.metaDescription || `${guide.dek} ${guide.stepsCount} steps, about ${guide.minutes} minutes.`))
       || (key === "category" && catBy[bits[1]] && `${catBy[bits[1]].blurb} ${inCat(bits[1]).length} step-by-step guides.`)
       || (key === "series" && seriesBy[bits[1]] && `${seriesBy[bits[1]].blurb} ${inSeries(bits[1]).length} step-by-step guides.`)
       || descriptions[key] || `${guides.length} plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Find the task, follow the steps, and get it done.`;
