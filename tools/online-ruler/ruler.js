@@ -6,7 +6,7 @@
   const fallback = 96 / 25.4, storageKey = "how-to-do.ruler.calibration.v1";
   const minScale = 0.35, maxScale = 60, edge = 16;
   let unit = "cm", direction = "horizontal", scale = fallback, method = "estimate";
-  let start = 0, end = 0, limit = 0, drag = null, displaySignature = "", expanded = false;
+  let start = 0, end = 0, limit = 0, drag = null, displaySignature = "", expanded = false, rotated = false, rotatedFromPortrait = false;
   let width = 0, height = 0, oldPinch = false;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const signature = () => [Math.min(screen.width, screen.height), Math.max(screen.width, screen.height), (window.devicePixelRatio || 1).toFixed(4)].join("x");
@@ -53,7 +53,10 @@
   }
   function draw() {
     const rect = canvas.getBoundingClientRect();
-    width = rect.width; height = rect.height;
+    // A sideways workspace has a transformed client rectangle. Draw in its
+    // original layout coordinates without changing physical tick spacing.
+    width = rotated ? rect.height : rect.width;
+    height = rotated ? rect.width : rect.height;
     if (width < 1 || height < 1) return;
     const pixelRatio = Math.max(1, window.devicePixelRatio || 1);
     const cw = Math.round(width * pixelRatio), ch = Math.round(height * pixelRatio);
@@ -101,7 +104,12 @@
     readout(); updateStatus();
   }
   function eventValue(e) {
-    const rect = canvas.getBoundingClientRect(), px = direction === "horizontal" ? e.clientX-rect.left : e.clientY-rect.top;
+    const rect = canvas.getBoundingClientRect();
+    // Clockwise rotation maps logical x to screen y, and logical y to
+    // reversed screen x. Pointer distances remain in CSS pixels.
+    const px = rotated
+      ? (direction === "horizontal" ? e.clientY-rect.top : rect.right-e.clientX)
+      : (direction === "horizontal" ? e.clientX-rect.left : e.clientY-rect.top);
     return clamp((px-edge)/scale,0,limit);
   }
   canvas.addEventListener("pointerdown", e => {
@@ -132,14 +140,26 @@
   });
   function syncFullscreen(){id("fullscreen-ruler").textContent=(document.fullscreenElement===workspace||expanded)?"Exit full screen":"Full screen";draw();}
   async function exitFull(){ if(document.fullscreenElement===workspace)await document.exitFullscreen(); if(expanded){expanded=false;workspace.classList.remove("ruler-expanded");document.body.style.overflow="";}syncFullscreen(); }
+  function setRotated(value) {
+    rotated=value;workspace.classList.toggle("ruler-rotated",value);
+    document.body.style.overflow=value?"hidden":"";
+    const button=id("rotate-ruler");button.setAttribute("aria-pressed",String(value));button.textContent=value?"Exit rotation":"Rotate 90°";
+    if(value){rotatedFromPortrait=window.innerHeight>window.innerWidth;workspace.scrollTop=0;button.focus({preventScroll:true});}
+    draw();
+  }
+  id("rotate-ruler").addEventListener("click",async()=>{
+    if(rotated){setRotated(false);return;}
+    await exitFull();setRotated(true);
+  });
   id("fullscreen-ruler").addEventListener("click",async()=>{
+    if(rotated)setRotated(false);
     if(document.fullscreenElement===workspace||expanded){await exitFull();return;}
     try{if(!workspace.requestFullscreen)throw Error("unsupported");await workspace.requestFullscreen();}
     catch{expanded=true;workspace.classList.add("ruler-expanded");document.body.style.overflow="hidden";}syncFullscreen();
   });
   document.addEventListener("fullscreenchange",syncFullscreen);
-  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&expanded)exitFull();});
-  id("focus-calibration").addEventListener("click",async()=>{await exitFull();id("calibration").scrollIntoView({block:"start",behavior:"smooth"});id("reference-type").focus({preventScroll:true});});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(rotated)setRotated(false);else if(expanded)exitFull();}});
+  id("focus-calibration").addEventListener("click",async()=>{if(rotated)setRotated(false);await exitFull();id("calibration").scrollIntoView({block:"start",behavior:"smooth"});id("reference-type").focus({preventScroll:true});});
   const refType=id("reference-type"), refInput=id("reference-px"), custom=id("reference-mm"), track=id("calibration-track"), bar=id("reference-bar");
   function referenceMM(){return Number(refType.value==="custom"?custom.value:refType.value);}
   function refMax(){return Math.max(10,track.clientWidth-2);}
@@ -161,6 +181,7 @@
   });
   id("reset-calibration").addEventListener("click",()=>{try{localStorage.removeItem(storageKey);}catch{}loadScale();resetReferencePreview();draw();message("Calibration reset to an estimated scale.");});
   function onDisplayChange(){
+    if(rotated && (window.innerHeight>window.innerWidth)!==rotatedFromPortrait)setRotated(false);
     const changed=signature()!==displaySignature;
     if(changed){loadScale();resetReferencePreview();message("Display or zoom changed. Verify calibration before measuring.");}
     if(pinch()!==oldPinch){oldPinch=pinch();start=end=0;message(oldPinch?"Pinch zoom detected; return to the normal scale.":"Verify calibration before measuring.");}

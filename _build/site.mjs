@@ -205,7 +205,7 @@ function seoTags(route, title, description) {
       ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
-    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=1">`, `<script defer src="${rulerRoute}ruler.js?v=1"></script>`] : []),
+    ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=2">`, `<script defer src="${rulerRoute}ruler.js?v=2"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,

@@ -31,7 +31,7 @@ export function toolPage(route, screenTools, esc) {
           <button type="button" data-unit="cm" aria-pressed="true">cm</button><button type="button" data-unit="mm" aria-pressed="false">mm</button><button type="button" data-unit="in" aria-pressed="false">in</button></div></div>
         <div class="ruler-control"><span id="direction-label">Direction</span><div class="ruler-segment" role="group" aria-labelledby="direction-label">
           <button type="button" data-direction="horizontal" aria-pressed="true">Horizontal</button><button type="button" data-direction="vertical" aria-pressed="false">Vertical</button></div></div>
-        <div class="ruler-actions"><button type="button" id="focus-calibration">Calibrate</button><button type="button" id="fullscreen-ruler">Full screen</button></div>
+        <div class="ruler-actions"><button type="button" id="focus-calibration">Calibrate</button><button type="button" id="fullscreen-ruler">Full screen</button><button type="button" id="rotate-ruler" aria-pressed="false">Rotate 90°</button></div>
       </div>
       <div class="ruler-status" role="status"><strong id="scale-status">Estimated scale — calibrate before measuring</strong><span id="scale-details">96 CSS pixels per inch (estimate)</span></div>
       <div class="ruler-stage" id="ruler-stage" data-direction="horizontal">
@@ -71,7 +71,7 @@ export function toolPage(route, screenTools, esc) {
       <h2>Measurement units</h2><p>One centimeter equals 10 millimeters. One inch equals exactly 25.4 millimeters. The ruler draws distinct subdivisions for metric and imperial measurement and displays the selected distance in all three units.</p>
       <h2>Frequently asked questions</h2>
       <h3>Is an online ruler always actual size?</h3><p>No. The initial setting is an estimate. Calibrate, then compare the ruler against a known physical object. A saved setting is not a guarantee of accuracy.</p>
-      <h3>Can I use it on a phone?</h3><p>Yes. Choose a short reference edge on narrow screens. Avoid pinch zoom, and verify calibration after rotating the display.</p>
+      <h3>Can I use it on a phone?</h3><p>Yes. Choose a short reference edge on narrow screens. Tap <strong>Rotate 90°</strong> to turn the ruler workspace sideways and use the long edge of a portrait phone, without changing the phone's orientation settings. Tap the same button to return. Avoid pinch zoom, and verify calibration after moving or rotating the display.</p>
       <h3>What happens when I switch monitors?</h3><p>The tool detects some changes in browser-reported screen size and pixel ratio. Different monitors can report the same values, so always check the scale again when switching displays.</p>
       <h3>Can I take precise engineering or medical measurements?</h3><p>No. Use an appropriate physical measuring instrument for tasks that require verified tolerances. Avoid pressing sharp or heavy objects against your display.</p>
       <h2>References</h2><ul><li><a href="https://webstore.iec.ch/en/publication/11595">IEC – ISO/IEC 7810 card dimensions</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio">MDN – Device pixel ratio and browser zoom</a></li></ul>
