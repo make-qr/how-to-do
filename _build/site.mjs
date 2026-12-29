@@ -3,7 +3,7 @@ import { createContext, runInContext } from "node:vm";
 import { fileURLToPath } from "node:url";
 import { official, alts } from "./extras.mjs";
 import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
-import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolsPages, toolPromo, toolPage } from "./tools.mjs";
+import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolEntries, labTools, toolsPages, toolPromo, toolPage } from "./tools.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -85,18 +85,19 @@ function structuredData(route, title, description) {
   const guide = guideAt(route);
   const newsEntry = newsAt(route);
 
-  if (route === rulerRoute) {
-    trail.push(["Tools", toolsRoot], ["Online Ruler", rulerRoute]);
+  const tool = toolEntries.find(t=>t.route===route);
+  if (tool) {
+    trail.push(["Tools", toolsRoot], [tool.name, tool.route]);
     graph.push({
       "@type": "WebApplication", "@id": `${url}#application`, url,
-      name: "Online Ruler", description, inLanguage: "en", isPartOf: website, publisher,
+      name: tool.name, description, inLanguage: "en", isPartOf: website, publisher,
       applicationCategory: "UtilitiesApplication", operatingSystem: "Any",
       browserRequirements: "JavaScript enabled", isAccessibleForFree: true,
       offers: { "@type": "Offer", price: 0, priceCurrency: "USD" }
     });
   } else if (route === toolsRoot) {
     trail.push(["Tools", toolsRoot]);
-    const tools = [{route: rulerRoute, name: "Online Ruler"}, ...screenTools];
+    const tools = [...toolEntries, ...screenTools];
     graph.push({"@type": "CollectionPage", "@id": `${url}#page`, url, name: "Free online tools", description, inLanguage: "en", isPartOf: website, publisher,
       mainEntity: {"@type": "ItemList", numberOfItems: tools.length, itemListElement: tools.map((t,i)=>({"@type": "ListItem", position:i+1, name:t.name, url:origin+t.route}))}});
   } else if (newsEntry) {
@@ -206,6 +207,7 @@ function seoTags(route, title, description) {
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
     ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=2">`, `<script defer src="${rulerRoute}ruler.js?v=2"></script>`] : []),
+    ...(labTools.some(t=>t.route===route) ? [`<link rel="stylesheet" href="/tools/lab.css?v=1">`, `<script type="module" src="/tools/lab.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,
@@ -285,7 +287,7 @@ writeFileSync("llms.txt", ["# how-to-do", "", `> ${summary} Each guide covers on
   ...categories.flatMap((c) => [`## ${c.name}`, "",
     ...guides.filter((g) => g.category === c.slug).map((g) => `- [${g.title}](${guideUrl(g)}): ${g.dek}`), ""]),
   "## Display tools", "", ...screenTools.map(t => `- [${t.name}](${origin}${t.route}): ${t.description}`), "",
-  "## Measurement tools", "", `- [Online Ruler](${origin}${rulerRoute}): ${rulerDescription}`, `- [All online tools](${origin}${toolsRoot}): Browse measurement and display tools`, "",
+  "## Online tools", "", ...toolEntries.map(t=>`- [${t.name}](${origin}${t.route}): ${t.description}`), `- [All online tools](${origin}${toolsRoot}): Browse measurement and display tools`, "",
   "## About", "", `- [About how-to-do](${origin}/about/): what the site covers and how guides are written`, `- [RSS feed](${origin}/feed.xml): newest guides`, ""].join("\n"));
 writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, "",
   ...guides.flatMap((g) => [`## ${g.title}`, "", `URL: ${guideUrl(g)}`, `Published: ${g.date}`, ...(g.updated ? [`Updated: ${g.updated}`] : []), "", g.dek, "", ...(g.answer ? [`Quick answer: ${g.answer}`, ""] : []), plain(g.intro), "",

@@ -1,12 +1,15 @@
+import { labTools, renderLabTool } from "./lab-tools.mjs";
+export { labTools };
 export const toolsRoot = "/tools/";
 export const rulerRoute = "/tools/online-ruler/";
 export const toolDate = "2026-12-29";
 export const rulerTitle = "Online Ruler – Actual Size in CM, MM & Inches";
 export const rulerDescription = "Measure objects on your screen with a free online ruler in centimeters, millimeters and inches. Calibrate with a card, a known length or your screen diagonal.";
-export const toolsPages = [toolsRoot, rulerRoute];
+export const toolEntries = [{route:rulerRoute,name:"Online Ruler",title:rulerTitle,description:rulerDescription,group:"measurement"},...labTools];
+export const toolsPages = [toolsRoot, ...toolEntries.map(t=>t.route)];
 
 export function toolPromo() {
-  return '<section class="block prose" aria-labelledby="measurement-tools"><h2 id="measurement-tools">Free online tools</h2><p>Measure small objects against your screen with an adjustable digital ruler, or open our display tools.</p><p><a class="btn link" href="/tools/online-ruler/">Online Ruler</a> · <a href="/tools/">Browse all tools</a></p></section>';
+  return `<section class="block prose" aria-labelledby="measurement-tools"><h2 id="measurement-tools">Free online tools</h2><p>Measure lengths and angles, calculate screen dimensions, or test your touchscreen with our browser-based tools.</p><p>${toolEntries.map(t=>`<a href="${t.route}">${t.name}</a>`).join(" · ")} · <a href="/tools/">Browse all tools</a></p></section>`;
 }
 export function toolPage(route, screenTools, esc) {
   if (route === toolsRoot) return {
@@ -14,10 +17,11 @@ export function toolPage(route, screenTools, esc) {
     description: "Free browser tools for everyday measurement, display checks and solid-color backgrounds. No installation required.",
     html: `<div class="static"><p class="kicker">Tools</p><h1 class="page-title">Free online tools</h1>
     <p class="lede">Practical browser tools for measuring and checking your screen.</p>
-    <h2>Measurement</h2><div class="widget-preview"><a href="${rulerRoute}"><span>Online Ruler<br><small>Calibrate your screen and measure in cm, mm and inches.</small></span><span>Open tool →</span></a></div>
-    <h2>Display tools</h2><div class="widget-preview">${screenTools.map(t => `<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open →</span></a>`).join("")}</div>
+    <h2>Measurement</h2><div class="widget-preview">${toolEntries.filter(t=>t.group==="measurement").map(t=>`<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open tool →</span></a>`).join("")}</div>
+    <h2>Display tools</h2><div class="widget-preview">${[...toolEntries.filter(t=>t.group==="display"),...screenTools].map(t => `<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open →</span></a>`).join("")}</div>
     <p><a href="/guides/">Browse step-by-step guides</a></p></div>`
   };
+  if (labTools.some(t=>t.route===route)) return renderLabTool(route);
   if (route !== rulerRoute) throw new Error("Unknown tool: " + route);
   return {
     title: rulerTitle + " · how-to-do",

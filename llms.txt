@@ -102,9 +102,12 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [Screen Light](https://how-to-do.one/whitescreen/screen-light/): Turn your display into a comfortable video-call fill light. Adjust warmth, intensity and timer without installing an app.
 - [Dead Pixel Test](https://how-to-do.one/whitescreen/dead-pixel-test/): Manually inspect your display on white, black, RGB and gray fields. No rapid flashing, installation or account required.
 
-## Measurement tools
+## Online tools
 
 - [Online Ruler](https://how-to-do.one/tools/online-ruler/): Measure objects on your screen with a free online ruler in centimeters, millimeters and inches. Calibrate with a card, a known length or your screen diagonal.
+- [Online Protractor](https://how-to-do.one/tools/online-protractor/): Drag an interactive protractor to measure angles in degrees. Use a photo locally, rotate the workspace and read 0–180° or 0–360° angles.
+- [Screen Size Calculator](https://how-to-do.one/tools/screen-size-calculator/): Find display width, height, area, pixel density and pixel pitch from diagonal size, aspect ratio and optional resolution.
+- [Touch Screen Test](https://how-to-do.one/tools/touch-screen-test/): Check which touches reach your browser, explore screen coverage and count simultaneous touches. Works locally with no installation.
 - [All online tools](https://how-to-do.one/tools/): Browse measurement and display tools
 
 ## About
