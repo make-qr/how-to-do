@@ -5,6 +5,7 @@ import { official, alts } from "./extras.mjs";
 import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
 import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolEntries, labTools, toolsPages, toolPromo, toolPage } from "./tools.mjs";
 import { i18nRoutes, renderI18n, alternateTags, languageNav, topicImage, i18nSitemap, sitemapLinks, i18nLlms, alternates } from "./i18n.mjs";
+import { toolVideoSchema } from "./tool-videos.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -95,7 +96,7 @@ function structuredData(route, title, description) {
       applicationCategory: "UtilitiesApplication", operatingSystem: "Any",
       browserRequirements: "JavaScript enabled", isAccessibleForFree: true,
       offers: { "@type": "Offer", price: 0, priceCurrency: "USD" }
-    });
+    }, ...toolVideoSchema(route, url));
   } else if (route === toolsRoot) {
     trail.push(["Tools", toolsRoot]);
     const tools = [...toolEntries, ...screenTools];

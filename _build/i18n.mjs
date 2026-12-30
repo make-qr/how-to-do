@@ -1,6 +1,7 @@
 // Translated pages. Content lives in _build/i18n/<code>.mjs; this file renders it.
 // Text fields accept **bold**, *italic*, ***both*** and [link text](@key) links to a page in the same language.
 import { readFileSync } from "node:fs";
+import { toolVideo, toolVideoSchema } from "./tool-videos.mjs";
 import es from "./i18n/es.mjs";
 import pt from "./i18n/pt.mjs";
 import fr from "./i18n/fr.mjs";
@@ -143,7 +144,7 @@ export function renderI18n(r) {
     body = `<div class="i18n"><h1 class="page-title">${esc(p.h1)}</h1><p class="lede">${rich(p.lede)}</p><h2>${esc(ui.tools)}</h2>${cards(["white", "pixel", "ruler"])}<h2>${esc(ui.shots)}</h2>${cards(["windows", "mac", "chromebook", "iphone"])}<h2>${esc(ui.howto)}</h2>${cards(["tie"])}</div>`;
   } else {
     const parts = topic.tool ? {} : { totalTime: `PT${topic.minutes}M` };
-    if (topic.tool) graph.push({ "@type": "WebApplication", "@id": `${url}#application`, ...base, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", browserRequirements: "JavaScript", isAccessibleForFree: true, offers: { "@type": "Offer", price: 0, priceCurrency: "USD" } });
+    if (topic.tool) graph.push({ "@type": "WebApplication", "@id": `${url}#application`, ...base, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", browserRequirements: "JavaScript", isAccessibleForFree: true, offers: { "@type": "Offer", price: 0, priceCurrency: "USD" } }, ...toolVideoSchema(topic.en, url));
     else graph.push({ "@type": "Article", "@id": `${url}#article`, ...base, headline: p.h1, dateModified: updated, datePublished: updated, author: publisher, mainEntityOfPage: url, citation: topic.sources(l).map(([, u]) => u) });
     graph.push(
       { "@type": "HowTo", "@id": `${url}#howto`, name: p.h1, description: plainText(p.answer), inLanguage: l.lang, image, ...parts, step: p.steps.map(([h, text, src], i) => ({ "@type": "HowToStep", position: i + 1, name: h, text: plainText([text].flat().join(" ")), url: `${url}#step-${i + 1}`, ...(src && { image: `${origin}/assets/img/${src}.jpg` }) })) },
@@ -154,7 +155,7 @@ export function renderI18n(r) {
     const meta = `<p class="i18n-meta">${esc(ui.updated)}: <time datetime="${updated}">${new Date(updated + "T00:00:00Z").toLocaleDateString(l.lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time>${topic.minutes ? ` · ${topic.minutes} ${esc(ui.min)}` : ""}</p>`;
     const table = (t, label) => `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(label)}"><table><thead><tr>${t[0].map((c) => `<th scope="col">${rich(c)}</th>`).join("")}</tr></thead><tbody>${t.slice(1).map(([a, ...b]) => `<tr><th scope="row">${rich(a)}</th>${b.map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     const article = `<section class="i18n-quick" id="quick"><h2>${esc(ui.quick)}</h2><p>${rich(p.answer)}</p></section>
-      <figure>${picture(topic.image, p.alt, !topic.tool)}<figcaption>${esc(p.alt)}</figcaption></figure>
+      <figure>${picture(topic.image, p.alt, !topic.tool)}<figcaption>${esc(p.alt)}</figcaption></figure>${toolVideo(topic.en, ui.video)}
       <nav class="i18n-toc" aria-label="${esc(ui.contents)}"><strong>${esc(ui.contents)}</strong><ol>${p.steps.map(([h], i) => `<li><a href="#step-${i + 1}">${esc(h)}</a></li>`).join("")}${p.sections.map((s, i) => `<li><a href="#more-${i + 1}">${esc(s.h)}</a></li>`).join("")}<li><a href="#faq">${esc(ui.faq)}</a></li></ol></nav>
       ${paras(p.intro)}
       <h2>${esc(ui.points)}</h2><ul>${p.points.map((x) => `<li>${rich(x)}</li>`).join("")}</ul>
