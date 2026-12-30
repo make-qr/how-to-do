@@ -169,7 +169,7 @@ export function renderI18n(r) {
     else if (screen) body = `<div class="wrap">${crumbs}<div class="i18n-head">${heading}</div>${studioTool(l, topic)}<article class="i18n">${meta}${article}</article></div>${studioOverlay(l, topic.color)}<script type="application/json" id="tool-text">${dictionary(l.studio, studioText)}</script>`;
     else body = `<article class="i18n">${crumbs}${heading}${meta}${article}</article>`;
   }
-  const css = [...(topic?.tool === "ruler" ? ["/tools/online-ruler/ruler.css?v=4"] : []), screen ? "/whitescreen/css/studio.css?v=2" : "/css/site.css?v=11", "/css/i18n.css?v=2"];
+  const css = [...(topic?.tool === "ruler" ? ["/tools/online-ruler/ruler.css?v=5"] : []), screen ? "/whitescreen/css/studio.css?v=3" : "/css/site.css?v=12", "/css/i18n.css?v=3"];
   const meta = (n, v, a = "property") => `<meta ${a}="${n}" content="${esc(v)}">`;
   return `<!DOCTYPE html>
 <html lang="${l.lang}">

@@ -43,3 +43,10 @@
 .langs a[aria-current]{color:var(--c-fg);font-weight:700;text-decoration:none}
 .i18n-skip:not(:focus){position:absolute;left:-9999px}
 .crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;margin:18px 0 12px}
+@media (max-width: 760px), (pointer: coarse){
+.i18n-header{row-gap:4px}.i18n-header nav a{padding:10px 0}.i18n-logo{min-height:40px}
+.langs{gap:0 18px}.langs a{padding:9px 0}
+.i18n details{padding:4px 0}.i18n summary{padding:10px 0}
+.crumbs a{padding:10px 0;margin:-10px 0}
+.i18n-footer a{display:inline-block;padding:9px 0}
+}

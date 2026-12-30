@@ -65,3 +65,4 @@ main#app{width:100%;max-width:none;margin:0;padding:0}
 /* Full bleed, so the 54 mm card edge fits on a phone. */
 .ruler-page[data-direction=horizontal] .ruler-cal-card .calibration-track{margin:0;border-width:1px 0;border-radius:0}
 }
+@media (max-width: 760px), (pointer: coarse){.ruler-page select,.ruler-page input[type=number]{font-size:16px}.ruler-adjust input[type=range]{height:36px}.ruler-breadcrumb a{padding:10px 0;margin:-10px 0}}
