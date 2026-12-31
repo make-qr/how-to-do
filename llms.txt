@@ -108,6 +108,13 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 - [Online Protractor](https://how-to-do.one/tools/online-protractor/): Drag an interactive protractor to measure angles in degrees. Use a photo locally, rotate the workspace and read 0–180° or 0–360° angles.
 - [Screen Size Calculator](https://how-to-do.one/tools/screen-size-calculator/): Find display width, height, area, pixel density and pixel pitch from diagonal size, aspect ratio and optional resolution.
 - [Touch Screen Test](https://how-to-do.one/tools/touch-screen-test/): Check which touches reach your browser, explore screen coverage and count simultaneous touches. Works locally with no installation.
+- [Speaker Test](https://how-to-do.one/tools/speaker-test/): Play a tone through the left speaker, the right speaker or both. Check headphones, earbuds and stereo wiring in a few seconds, with nothing to install.
+- [Mic and Camera Test](https://how-to-do.one/tools/mic-camera-test/): See if your microphone picks up your voice, record a short clip and play it back, and preview your webcam. Sound and video stay on your device.
+- [Keyboard Test](https://how-to-do.one/tools/keyboard-test/): Press each key and watch it light up. Find dead keys, stuck keys and keys that type twice on a laptop or external keyboard.
+- [Mouse Double Click Test](https://how-to-do.one/tools/mouse-double-click-test/): Click once and see if your mouse sends two clicks. Test the left, right, middle and side buttons and the scroll wheel in your browser.
+- [HEIC to JPG Converter](https://how-to-do.one/tools/heic-to-jpg/): Turn iPhone HEIC photos into JPG or PNG files in your browser. Convert one photo or a whole batch without uploading anything.
+- [Image Compressor](https://how-to-do.one/tools/compress-image/): Make photos and screenshots smaller for email, forms and websites. Set the quality and size, compare the result and download. No upload.
+- [Stitch Screenshots](https://how-to-do.one/tools/stitch-screenshots/): Join screenshots top to bottom or side by side. Trim repeated bars, set the order and save one long PNG or JPG. Works on phone and computer.
 - [All online tools](https://how-to-do.one/tools/): Browse measurement and display tools
 
 ## Translations

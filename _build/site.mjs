@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { official, alts } from "./extras.mjs";
 import { newsRoot, articleRoute, readNews, newsDate, renderNews, newsPromo, newsFeed } from "./seo-news.mjs";
 import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolEntries, labTools, toolsPages, toolPromo, toolPage } from "./tools.mjs";
+import { kitTools, creditsRoute, renderCredits, guideTools, kitFaqSchema, htmlFaqSchema, toolShot } from "./kit-tools.mjs";
 import { i18nRoutes, renderI18n, alternateTags, languageNav, topicImage, i18nSitemap, sitemapLinks, i18nLlms, alternates } from "./i18n.mjs";
 import { toolVideoSchema } from "./tool-videos.mjs";
 
@@ -43,7 +44,7 @@ const pages = [
   ...categories.map(({ slug }) => `/category/${slug}/`),
   ...series.map(({ slug }) => `/series/${slug}/`),
   ...guides.map(({ slug }) => `/guide/${slug}/`),
-  newsRoot, ...news.map(articleRoute), ...toolsPages
+  newsRoot, ...news.map(articleRoute), ...toolsPages, creditsRoute
 ];
 
 const allPages = [...pages, ...screenTools.map(t => t.route), ...i18nRoutes];
@@ -68,7 +69,7 @@ function listed(route) {
   if (kind === "series") return guides.filter((g) => g.series === slug);
 }
 
-function structuredData(route, title, description) {
+function structuredData(route, title, description, html = "") {
   const url = origin + route;
   const [kind, slug] = route.split("/").filter(Boolean);
   const publisher = { "@id": `${origin}/#organization` };
@@ -96,12 +97,12 @@ function structuredData(route, title, description) {
       applicationCategory: "UtilitiesApplication", operatingSystem: "Any",
       browserRequirements: "JavaScript enabled", isAccessibleForFree: true,
       offers: { "@type": "Offer", price: 0, priceCurrency: "USD" }
-    }, ...toolVideoSchema(route, url));
+    }, ...toolVideoSchema(route, url), ...(kitTools.includes(tool) ? kitFaqSchema(route, url) : htmlFaqSchema(html, url)));
   } else if (route === toolsRoot) {
     trail.push(["Tools", toolsRoot]);
     const tools = [...toolEntries, ...screenTools];
     graph.push({"@type": "CollectionPage", "@id": `${url}#page`, url, name: "Free online tools", description, inLanguage: "en", isPartOf: website, publisher,
-      mainEntity: {"@type": "ItemList", numberOfItems: tools.length, itemListElement: tools.map((t,i)=>({"@type": "ListItem", position:i+1, name:t.name, url:origin+t.route}))}});
+      mainEntity: {"@type": "ItemList", numberOfItems: tools.length, itemListElement: tools.map((t,i)=>({"@type": "ListItem", position:i+1, name:t.name, url:origin+t.route}))}}, ...htmlFaqSchema(html, url));
   } else if (newsEntry) {
     trail.push(["SEO News", newsRoot], [newsEntry.title, route]);
     graph.push({
@@ -184,7 +185,8 @@ function structuredData(route, title, description) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c");
 }
 
-function seoTags(route, title, description) {
+function seoTags(route, title, description, html) {
+  const shot = toolShot(route);
   const guide = guideAt(route);
   const newsEntry = newsAt(route);
   const property = (name, value) => `<meta property="${name}" content="${escapeHtml(value)}">`;
@@ -198,19 +200,21 @@ function seoTags(route, title, description) {
     property("og:url", origin + route),
     property("og:title", guide ? (guide.seoTitle || guide.title) : title),
     property("og:description", description),
-    property("og:image", guide ? photoUrl(guide) : `${origin}/assets/brand/og.png`),
-    property("og:image:alt", guide ? guide.alt : "how-to-do: how to do it, step by step"),
+    property("og:image", guide ? photoUrl(guide) : origin + (shot?.url || "/assets/brand/og.png")),
+    property("og:image:alt", guide ? guide.alt : shot?.alt || "how-to-do: how to do it, step by step"),
     ...(guide ? [
       property("article:published_time", guide.date),
       ...(guide.updated ? [property("article:modified_time", guide.updated)] : []),
       property("article:section", categoryName(guide.category))
-    ] : [property("og:image:width", "1200"), property("og:image:height", "630")]),
+    ] : [property("og:image:width", "1200"), property("og:image:height", shot ? "750" : "630")]),
     ...(newsEntry ? [property("article:published_time", newsEntry.published),
       ...(newsEntry.updated ? [property("article:modified_time", newsEntry.updated)] : []),
       property("article:section", "SEO News")] : []),
     ...(route.startsWith(newsRoot) ? [`<link rel="alternate" type="application/rss+xml" title="how-to-do SEO News" href="${newsRoot}feed.xml">`] : []),
     ...(route === rulerRoute ? [`<link rel="stylesheet" href="${rulerRoute}ruler.css?v=5">`, `<script defer src="${rulerRoute}ruler.js?v=5"></script>`] : []),
     ...(labTools.some(t=>t.route===route) ? [`<link rel="stylesheet" href="/tools/lab.css?v=2">`, `<script type="module" src="/tools/lab.js?v=1"></script>`] : []),
+    ...(kitTools.some(t=>t.route===route) || route === creditsRoute ? [`<link rel="stylesheet" href="/tools/lab.css?v=2">`, `<link rel="stylesheet" href="/tools/kit.css?v=1">`] : []),
+    ...(kitTools.some(t=>t.route===route) ? [`<script type="module" src="/tools/kit.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,
@@ -219,7 +223,7 @@ function seoTags(route, title, description) {
       `<meta name="twitter:image:alt" content="${escapeHtml(guide.alt)}">`,
       property("og:image:width", "1200"), property("og:image:height", "800")
     ] : []),
-    `<script type="application/ld+json">${structuredData(route, title, description)}</script>`
+    `<script type="application/ld+json">${structuredData(route, title, description, html)}</script>`
   ].join("\n  ");
 }
 
@@ -233,8 +237,20 @@ function build({ html, title, description }, head, langs = "") {
     .replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, "");
 }
 
+const kitDate = "2026-12-31";
+const nameOf = (route) => {
+  const name = toolEntries.find((t) => t.route === route)?.name || guideAt(route)?.title;
+  if (!name) throw new Error("Bad related link: " + route);
+  return escapeHtml(name);
+};
+for (const slug of Object.keys(guideTools)) if (!guides.some((g) => g.slug === slug)) throw new Error("No guide for tool link: " + slug);
 for (const route of pages) {
-  const page = toolsPages.includes(route) ? toolPage(route, screenTools, escapeHtml) : route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
+  const page = toolsPages.includes(route) ? toolPage(route, screenTools, escapeHtml, nameOf) : route === creditsRoute ? renderCredits() : route.startsWith(newsRoot) ? renderNews(route, news, escapeHtml) : renderPage(route);
+  const toolLink = guideTools[guideAt(route)?.slug];
+  if (toolLink) {
+    if (!page.html.includes('<section class="faq">')) throw new Error("No place for the tool link in " + route);
+    page.html = page.html.replace('<section class="faq">', () => `<section class="block prose"><h2>Free tool for this</h2><p>${toolLink}</p></section>\n          <section class="faq">`);
+  }
   if (route === "/") {
     const promo = '<section class="block prose" aria-labelledby="screen-tools-heading"><h2 id="screen-tools-heading">Free display tools</h2><p>Open a full-screen white or colored background, check your monitor for unusual pixels, or use a spare screen as a light.</p><p><a class="btn link" href="/whitescreen/">Open White Screen</a> <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
     page.html = page.html.replace('<h2 class="section-label">More how-to guides</h2>', promo + '\n      ' + toolPromo() + '\n      <h2 class="section-label">More how-to guides</h2>');
@@ -243,7 +259,7 @@ for (const route of pages) {
   if (route === "/topics/") page.html += toolPromo();
   if (route === "/" || route === "/topics/") page.html += `\n      ${newsPromo(news, escapeHtml)}`;
   mkdirSync("." + route, { recursive: true });
-  writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description), languageNav(route)));
+  writeFileSync(`.${route}index.html`, build(page, seoTags(route, page.title, page.description, page.html), languageNav(route)));
 }
 for (const route of i18nRoutes) {
   mkdirSync("." + route, { recursive: true });
@@ -265,8 +281,8 @@ writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
   ...allPages.filter((route) => !i18nRoutes.includes(route)).map((route) => {
     const guide = guideAt(route);
     const newsEntry = newsAt(route);
-    const date = toolsPages.includes(route) ? toolDate : screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
-    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${sitemapLinks(route)}${!guide && topicImage(route) ? `<image:image><image:loc>${origin}${topicImage(route)}</image:loc></image:image>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
+    const date = route === toolsRoot || route === creditsRoute || kitTools.some(t=>t.route===route) || guideTools[guide?.slug] ? kitDate : toolsPages.includes(route) ? toolDate : screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
+    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${sitemapLinks(route)}${toolShot(route) ? `<image:image><image:loc>${origin}${toolShot(route).url}</image:loc></image:image>` : ""}${!guide && topicImage(route) ? `<image:image><image:loc>${origin}${topicImage(route)}</image:loc></image:image>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
   }),
   ...i18nSitemap(),
   "</urlset>", ""].join("\n"));

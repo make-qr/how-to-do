@@ -1,28 +1,33 @@
 import { labTools, renderLabTool } from "./lab-tools.mjs";
 import { toolVideo } from "./tool-videos.mjs";
+import { kitTools, kitGroups, kitUrl, renderKitTool } from "./kit-tools.mjs";
 export { labTools };
 export const toolsRoot = "/tools/";
 export const rulerRoute = "/tools/online-ruler/";
 export const toolDate = "2026-12-29";
 export const rulerTitle = "Online Ruler – Actual Size in CM, MM & Inches";
 export const rulerDescription = "Measure objects on your screen with a free online ruler in centimeters, millimeters and inches. Calibrate with a card, a known length or your screen diagonal.";
-export const toolEntries = [{route:rulerRoute,name:"Online Ruler",title:rulerTitle,description:rulerDescription,group:"measurement"},...labTools];
+export const toolEntries = [{route:rulerRoute,name:"Online Ruler",title:rulerTitle,description:rulerDescription,group:"measurement"},...labTools,...kitTools];
 export const toolsPages = [toolsRoot, ...toolEntries.map(t=>t.route)];
 
 export function toolPromo() {
-  return `<section class="block prose" aria-labelledby="measurement-tools"><h2 id="measurement-tools">Free online tools</h2><p>Measure lengths and angles, calculate screen dimensions, or test your touchscreen with our browser-based tools.</p><p>${toolEntries.map(t=>`<a href="${t.route}">${t.name}</a>`).join(" · ")} · <a href="/tools/">Browse all tools</a></p></section>`;
+  return `<section class="block prose" aria-labelledby="measurement-tools"><h2 id="measurement-tools">Free online tools</h2><p>Measure on your screen, test your speakers, microphone, keyboard or mouse, and convert or shrink pictures right in your browser.</p><p>${toolEntries.map(t=>`<a href="${t.route}">${t.name}</a>`).join(" · ")} · <a href="/tools/">Browse all tools</a></p></section>`;
 }
-export function toolPage(route, screenTools, esc) {
+export function toolPage(route, screenTools, esc, nameOf) {
   if (route === toolsRoot) return {
     title: "Free Online Tools · how-to-do",
-    description: "Free browser tools for everyday measurement, display checks and solid-color backgrounds. No installation required.",
+    description: "Free browser tools to measure, test your speakers, mic, keyboard, mouse and screen, and convert or shrink pictures. Nothing to install.",
     html: `<div class="static"><p class="kicker">Tools</p><h1 class="page-title">Free online tools</h1>
-    <p class="lede">Practical browser tools for measuring and checking your screen.</p>
+    <p class="lede">Practical browser tools for measuring, checking your devices and working with pictures.</p>
+    <p><a class="btn link" href="${kitUrl}">See all 800+ tools</a></p>
     <h2>Measurement</h2><div class="widget-preview">${toolEntries.filter(t=>t.group==="measurement").map(t=>`<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open tool →</span></a>`).join("")}</div>
+    ${Object.entries(kitGroups).map(([g,h])=>`<h2>${h}</h2><div class="widget-preview">${toolEntries.filter(t=>t.group===g).map(t=>`<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open tool →</span></a>`).join("")}</div>`).join("\n    ")}
     <h2>Display tools</h2><div class="widget-preview">${[...toolEntries.filter(t=>t.group==="display"),...screenTools].map(t => `<a href="${esc(t.route)}"><span>${esc(t.name)}<br><small>${esc(t.description)}</small></span><span>Open →</span></a>`).join("")}</div>
+    <div class="prose"><h2>Frequently asked questions</h2><h3>Are these online tools free?</h3><p>Yes. Every tool on this page is free, with no account and nothing to install.</p><h3>Are my photos, sound or video uploaded?</h3><p>No. The picture, microphone and camera tools work inside your browser. Your files and recordings stay on your device.</p><h3>Which tool should I use to check a used laptop?</h3><p>Start with the <a href="/tools/keyboard-test/">Keyboard Test</a>, then the <a href="/tools/speaker-test/">Speaker Test</a>, the <a href="/tools/mic-camera-test/">Mic and Camera Test</a> and the <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a>. Together they take about ten minutes.</p></div>
     <p><a href="/guides/">Browse step-by-step guides</a></p></div>`
   };
   if (labTools.some(t=>t.route===route)) return renderLabTool(route);
+  if (kitTools.some(t=>t.route===route)) return renderKitTool(route, nameOf);
   if (route !== rulerRoute) throw new Error("Unknown tool: " + route);
   return {
     title: rulerTitle + " · how-to-do",

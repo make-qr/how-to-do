@@ -1,7 +1,7 @@
 export const labTools = [
-  { route:"/tools/online-protractor/", name:"Online Protractor", title:"Online Protractor – Measure Angles on Screen & Photos", description:"Drag an interactive protractor to measure angles in degrees. Use a photo locally, rotate the workspace and read 0–180° or 0–360° angles.", group:"measurement" },
+  { route:"/tools/online-protractor/", name:"Online Protractor", title:"Online Protractor – Measure Angles on Screen", description:"Drag an interactive protractor to measure angles in degrees. Use a photo locally, rotate the workspace and read 0–180° or 0–360° angles.", group:"measurement" },
   { route:"/tools/screen-size-calculator/", name:"Screen Size Calculator", title:"Screen Size Calculator – Screen Dimensions & PPI", description:"Find display width, height, area, pixel density and pixel pitch from diagonal size, aspect ratio and optional resolution.", group:"measurement" },
-  { route:"/tools/touch-screen-test/", name:"Touch Screen Test", title:"Touch Screen Test – Online Touch & Multitouch Checker", description:"Check which touches reach your browser, explore screen coverage and count simultaneous touches. Works locally with no installation.", group:"display" }
+  { route:"/tools/touch-screen-test/", name:"Touch Screen Test", title:"Touch Screen Test – Check Touch Online", description:"Check which touches reach your browser, explore screen coverage and count simultaneous touches. Works locally with no installation.", group:"display" }
 ];
 const protractor = `<section class="lab-panel" id="lab-workspace" aria-label="Angle measurement workspace">
  <div class="lab-toolbar">
