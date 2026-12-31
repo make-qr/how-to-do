@@ -7,6 +7,8 @@ import { toolsRoot, rulerRoute, toolDate, rulerTitle, rulerDescription, toolEntr
 import { kitTools, creditsRoute, renderCredits, guideTools, kitFaqSchema, htmlFaqSchema, toolShot } from "./kit-tools.mjs";
 import { i18nRoutes, renderI18n, alternateTags, languageNav, topicImage, i18nSitemap, sitemapLinks, i18nLlms, alternates } from "./i18n.mjs";
 import { toolVideoSchema } from "./tool-videos.mjs";
+import { scarfRoute, lessonPages, lessonPage, lessonHowTo, lessonImages } from "./scarf.mjs";
+import { tyingRoute, tyingHub } from "./tying.mjs";
 
 process.chdir(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -15,7 +17,7 @@ const news = readNews();
 const screenTools = JSON.parse(readFileSync("_build/white-screen.json", "utf8"));
 const newsAt = (route) => news.find((entry) => articleRoute(entry) === route);
 const context = createContext({ window: {}, URLSearchParams, console });
-for (const file of ["js/data.js", "js/more.js", "js/long.js", "js/app.js"]) {
+for (const file of ["js/data.js", "js/more.js", "js/long.js", "js/tying.js", "js/app.js"]) {
   runInContext(readFileSync(file, "utf8"), context, { filename: file });
 }
 
@@ -124,7 +126,7 @@ function structuredData(route, title, description, html = "") {
     trail.push([categoryName(guide.category), `/category/${guide.category}/`]);
     if (guide.tocSections && guide.series) trail.push([series.find(s => s.slug === guide.series).name, `/series/${guide.series}/`]);
     trail.push([guide.title, route]);
-    const references = [...(guide.sources || []).map((s) => s.url), ...(guide.official || []).map(([, link]) => link)];
+    const references = [...(guide.sources || []).map((s) => s.url).filter(Boolean), ...(guide.official || []).map(([, link]) => link)];
     graph.push({
       "@type": guide.category === "everyday-skills" ? "Article" : "TechArticle", "@id": `${url}#article`, headline: guide.title, description: guide.dek,
       image: photoUrl(guide), datePublished: guide.date, dateModified: guide.updated || guide.date, inLanguage: "en",
@@ -144,6 +146,7 @@ function structuredData(route, title, description, html = "") {
         "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a }
       }))
     });
+    if (lessonPages[route]) graph.push(...lessonHowTo(route, lessons[route], url));
     // The main video, then any videos placed inside sections.
     [guide.video, ...(guide.sections || []).map((s) => s.video)].filter(Boolean).forEach((v, i) => {
       graph.push({
@@ -167,6 +170,7 @@ function structuredData(route, title, description, html = "") {
         }
       })
     });
+    if (route === tyingRoute) graph.push(...htmlFaqSchema(html, url));
     if (kind === "category" || kind === "series") {
       const { name } = [...categories, ...series].find((item) => item.slug === slug);
       trail.push(["Topics", "/topics/"], [name, route]);
@@ -215,6 +219,7 @@ function seoTags(route, title, description, html) {
     ...(labTools.some(t=>t.route===route) ? [`<link rel="stylesheet" href="/tools/lab.css?v=2">`, `<script type="module" src="/tools/lab.js?v=1"></script>`] : []),
     ...(kitTools.some(t=>t.route===route) || route === creditsRoute ? [`<link rel="stylesheet" href="/tools/lab.css?v=2">`, `<link rel="stylesheet" href="/tools/kit.css?v=1">`] : []),
     ...(kitTools.some(t=>t.route===route) ? [`<script type="module" src="/tools/kit.js?v=1"></script>`] : []),
+    ...(lessonPages[route] ? [`<link rel="stylesheet" href="${scarfRoute}scarf.css?v=1">`, `<script type="module" src="${scarfRoute}scarf.js?v=1"></script>`] : []),
     `<meta name="twitter:card" content="summary_large_image">`,
     ...(guide?.seoTitle ? [
       `<meta name="twitter:title" content="${escapeHtml(title)}">`,
@@ -237,6 +242,7 @@ function build({ html, title, description }, head, langs = "") {
     .replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, "");
 }
 
+const lessons = {};
 const kitDate = "2026-12-31";
 const nameOf = (route) => {
   const name = toolEntries.find((t) => t.route === route)?.name || guideAt(route)?.title;
@@ -251,6 +257,12 @@ for (const route of pages) {
     if (!page.html.includes('<section class="faq">')) throw new Error("No place for the tool link in " + route);
     page.html = page.html.replace('<section class="faq">', () => `<section class="block prose"><h2>Free tool for this</h2><p>${toolLink}</p></section>\n          <section class="faq">`);
   }
+  if (lessonPages[route]) {
+    const made = lessonPage(route, page.html, guideAt(route));
+    page.html = made.html;
+    lessons[route] = made.lessons;
+  }
+  if (route === tyingRoute) page.html += tyingHub(guides);
   if (route === "/") {
     const promo = '<section class="block prose" aria-labelledby="screen-tools-heading"><h2 id="screen-tools-heading">Free display tools</h2><p>Open a full-screen white or colored background, check your monitor for unusual pixels, or use a spare screen as a light.</p><p><a class="btn link" href="/whitescreen/">Open White Screen</a> <a href="/whitescreen/dead-pixel-test/">Dead Pixel Test</a> · <a href="/whitescreen/screen-light/">Screen Light</a></p></section>';
     page.html = page.html.replace('<h2 class="section-label">More how-to guides</h2>', promo + '\n      ' + toolPromo() + '\n      <h2 class="section-label">More how-to guides</h2>');
@@ -282,7 +294,7 @@ writeFileSync("sitemap.xml", ['<?xml version="1.0" encoding="UTF-8"?>',
     const guide = guideAt(route);
     const newsEntry = newsAt(route);
     const date = route === toolsRoot || route === creditsRoute || kitTools.some(t=>t.route===route) || guideTools[guide?.slug] ? kitDate : toolsPages.includes(route) ? toolDate : screenAt(route)?.updated || (guide ? (guide.updated || guide.date) : newsEntry ? (newsEntry.updated || newsEntry.published) : route === newsRoot ? newsDate(news) : newest(listed(route) || []));
-    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${sitemapLinks(route)}${toolShot(route) ? `<image:image><image:loc>${origin}${toolShot(route).url}</image:loc></image:image>` : ""}${!guide && topicImage(route) ? `<image:image><image:loc>${origin}${topicImage(route)}</image:loc></image:image>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}</url>`;
+    return `  <url><loc>${origin}${route}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}${sitemapLinks(route)}${toolShot(route) ? `<image:image><image:loc>${origin}${toolShot(route).url}</image:loc></image:image>` : ""}${!guide && topicImage(route) ? `<image:image><image:loc>${origin}${topicImage(route)}</image:loc></image:image>` : ""}${guide ? `<image:image><image:loc>${photoUrl(guide)}</image:loc></image:image>${guide.steps.filter((s) => s.fig).map((s) => `<image:image><image:loc>${origin}/assets/img/${s.fig.src}.jpg</image:loc></image:image>`).join("")}` : ""}${lessonPages[route] ? lessonImages(route).map((src) => `<image:image><image:loc>${origin}${src}</image:loc></image:image>`).join("") : ""}</url>`;
   }),
   ...i18nSitemap(),
   "</urlset>", ""].join("\n"));
@@ -321,7 +333,7 @@ writeFileSync("llms-full.txt", ["# how-to-do: full guides", "", `> ${summary}`, 
     ...g.steps.map((s, i) => `${i + 1}. ${s.h}: ${stepText(s)}`), "", `Result: ${g.outcome}`, "", `Good to know: ${g.tip}`, "",
     ...(g.sections || []).flatMap(sectionText),
     ...g.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
-    ...(g.sources || []).map((s) => `Source: ${s.label}, ${s.url}`),
+    ...(g.sources || []).map((s) => `Source: ${s.label}${s.url ? `, ${s.url}` : ""}`),
     ...(g.official || []).map(([label, url]) => `Official help: ${label}, ${url}`), ""])].join("\n"));
 
 // White screen pages come from white-screen.py, which must run after a new translation is added.

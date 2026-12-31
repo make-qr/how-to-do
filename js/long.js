@@ -491,7 +491,7 @@
       keyword: "how to tie a tie",
       title: "How to Tie a Tie (Easy Four-in-Hand Knot)",
       dek: "Learn the four-in-hand, the easiest tie knot, with two short videos, a picture for every step, and fixes for the usual mistakes.",
-      category: "everyday-skills", series: null, minutes: 5, level: "Easy", date: "2026-12-24", tone: 2, mark: "Tie",
+      category: "everyday-skills", series: "tying-and-folding", minutes: 5, level: "Easy", date: "2026-12-24", updated: "2026-12-31", tone: 2, mark: "Tie",
       answer: "To tie a tie, drape it around your neck with the wide end on your right, about 12 inches lower than the narrow end. Cross the wide end over the narrow end, wrap it behind, and bring it across the front again. Push it up through the neck loop, tuck it down through the loop at the front, and slide the knot up to your collar.",
       outcome: "You’ll have a neat four-in-hand knot with the tip of the tie at your belt buckle.",
       intro: "This is the ***four-in-hand knot***. It’s the one most guides suggest learning first, because it has only a few moves and works with an ordinary shirt and an ordinary tie. Stand in front of a mirror and leave your top button for the end if your collar feels tight. The pictures and video below work like a mirror too: when the wide end is on the right of the picture, it’s on your right. If you’d rather follow along looking down at your own shirt, there’s [a second video for that](/guide/how-to-tie-a-tie/#more-1).",
@@ -564,7 +564,7 @@
           ] },
         { h: "How to take a tie off", p: [
           "Loosen the knot by sliding it down the narrow end, then undo the steps in reverse. Yanking the narrow end out through the knot is quicker, but it strains the fabric and the stitching.",
-          "Hang the tie or roll it loosely so the creases can drop out before you wear it again. If you’re dressing for a video interview, check how the knot looks on camera first. You can [take a screenshot on Windows](/guide/screenshot-windows/) or [on a Mac](/guide/screenshot-mac/) and fix it before the call. A [white screen](/whitescreen/) on a second monitor works as a soft light, and an [online ruler](/tools/online-ruler/) helps with the 12-inch start."] }
+          "Hang the tie or roll it loosely so the creases can drop out before you wear it again. If you’re dressing for a video interview, check how the knot looks on camera first. You can [take a screenshot on Windows](/guide/screenshot-windows/) or [on a Mac](/guide/screenshot-mac/) and fix it before the call. A [white screen](/whitescreen/) on a second monitor works as a soft light, and an [online ruler](/tools/online-ruler/) helps with the 12-inch start.","Wearing a coat over it? Our 3D guide shows [how to tie a scarf](/guide/how-to-tie-a-scarf/) in eight ways."] }
       ],
       tip: "Practice twice the evening before you need it. The second try is usually faster, and you’ll already know where the wide end should start.",
       faqs: [
@@ -581,6 +581,121 @@
         { label: "The VOU · How to Tie a Tie in 4 Knots", url: "https://thevou.com/?p=199512" }
       ],
       alt: "Navy tie with red and white stripes tied in a four-in-hand knot on a white shirt"
+    },
+    {
+      slug: "how-to-tie-a-scarf",
+      keyword: "how to tie a scarf",
+      title: "How to Tie a Scarf: 8 Ways, Step by Step in 3D",
+      dek: "Learn eight ways to tie a scarf, with a picture for every step and a 3D model you can turn, slow down, and pause.",
+      category: "everyday-skills", series: "tying-and-folding", minutes: 5, level: "Easy", date: "2026-12-31", tone: 1, mark: "Scarf",
+      answer: "To tie a scarf, fold it in half so the two ends meet, and lay it behind your neck. Hold the fold open on one side, pull both loose ends through it, and slide the knot up toward your collar. This is the Parisian knot. It takes under a minute and works with most long scarves of about 60 to 70 inches (150 to 180 cm).",
+      outcome: "You’ll have a snug Parisian knot that stays put under a coat, and seven more styles to try after it.",
+      intro: "Start with the ***Parisian knot***. It’s easy, it stays in place, and it sits neatly inside a coat collar. The numbered steps below show it one move at a time, and the 3D model above plays the same moves. Turn the model to see what happens behind the neck, which is the part a photo can’t show. When the Parisian knot feels easy, go on to the other seven styles, including one for a **square silk scarf** and one for a **slim scarf**.",
+      takeaways: [
+        "For everyday wear, learn the **Parisian knot** or the **once around** first.",
+        "A long scarf of **60 to 70 inches (150 to 180 cm)** works for most of these styles.",
+        "Use a **square scarf** for the Nantucket knot and a **slim, slippery scarf** for the rosette.",
+        "Keep every loop loose enough to fit two fingers between the scarf and your neck."
+      ],
+      steps: [
+        { h: "Fold the scarf and drape it", p: "Fold the scarf in half so the two ends meet. Lay it behind your neck with the **fold on one side** and the two ends on the other.",
+          more: ["Smooth the two layers so they lie flat on each other. A twist here makes the knot lumpy later."],
+          fig: { src: "scarf-step-1", alt: "Folded green scarf behind the neck, with the fold on one side and both ends on the other", cap: "The fold hangs on one side and both ends on the other.", note: "" } },
+        { h: "Open the loop", p: "Put your hand through the fold to hold it open. Gather both loose ends in your other hand.",
+          fig: { src: "scarf-step-2", alt: "Fold of the green scarf held open as a loop beside both loose ends", cap: "The fold becomes a loop for the ends to pass through.", note: "" } },
+        { h: "Pull both ends through", p: "Bring the two ends across your chest and pull them through the loop. Keep them together so they come out as one flat layer.",
+          fig: { src: "scarf-step-3", alt: "Both ends of the green scarf passing through the loop", cap: "Both ends go through together.", note: "" } },
+        { h: "Slide the knot up", p: "Hold the ends with one hand and slide the loop up toward your collar with the other. Stop while you can still fit two fingers between the scarf and your neck.",
+          more: ["Tuck the ends inside your coat, or leave them out. Both are fine."],
+          fig: { src: "scarf-step-4", alt: "Finished Parisian knot in a green scarf, sitting at the base of the neck", cap: "The finished Parisian knot.", note: "" } }
+      ],
+      sections: [
+        { h: "How to wrap a scarf once around", p: ["The *once around* is the relaxed, everyday wrap. It’s warm, and it works open or closed under almost any coat."],
+          list: [
+            "**Drape it unevenly.** Hang the scarf behind your neck with one end much longer than the other.",
+            "**Cross the long end.** Lift the longer end and bring it across the front of your neck.",
+            "**Wrap it around.** Pass it behind your neck and bring it forward over the shoulder it started from.",
+            "**Even out the ends.** Let both ends hang in front, then loosen the loop until it feels comfortable."
+          ] },
+        { h: "How to do a classic drape", p: ["The *classic drape* has no knot at all. Choose it for indoors, for mild days, or to show the whole pattern."],
+          list: [
+            "**Find the middle.** Hold the middle of the scarf behind your neck, with the ends out to the sides.",
+            "**Bring the ends forward.** Lay the scarf over your shoulders and let both ends fall in front.",
+            "**Line up the ends.** Slide the scarf until the ends match, then smooth the fabric flat."
+          ] },
+        { h: "How to do a shoulder toss", p: ["The *shoulder toss* covers the front of your neck with one quick move. A heavier scarf holds it best, because its weight keeps the end behind you."],
+          list: [
+            "**Start with a drape.** Put the scarf around your neck and leave one end a little longer.",
+            "**Sweep it across.** Bring the longer end loosely across your chest to the opposite shoulder.",
+            "**Let it fall back.** Drop the end behind your shoulder and shape the fold in front."
+          ] },
+        { h: "How to do a reverse drape", p: ["The *reverse drape* keeps your front clear, with both ends down your back. Turn the 3D model around to see how they hang."],
+          list: [
+            "**Center it in front.** Hold the middle against the front of your neck, with the same length on each side.",
+            "**Take one end back.** Lift one end over the shoulder on the same side and let it fall behind you.",
+            "**Repeat on the other side.** Take the second end over your other shoulder. Don’t cross the ends.",
+            "**Shape the front.** Pull the middle down a little, then even out the lengths at the back."
+          ] },
+        { h: "How to tie an overhand knot", p: ["The *overhand knot* is a loose, flat knot at the chest. It looks good under an open jacket, and it needs a soft scarf that isn’t too thick."],
+          list: [
+            "**Start uneven.** Hang the scarf behind your neck with one end about a hand longer.",
+            "**Make a cross.** Cross the longer end over the shorter end at your chest.",
+            "**Tuck it under.** Take the long end behind the short end and up through the opening at your neck.",
+            "**Spread the top layer.** Bring the long end down over the knot and flatten it with your fingers."
+          ] },
+        { h: "How to tie a square scarf (Nantucket knot)", p: ["Use the *Nantucket knot* for a square silk or cotton scarf. A square of about **36 inches (90 cm)** leaves enough length to tie. It covers the shoulders in a triangle and closes with a small knot in front."],
+          list: [
+            "**Fold a triangle.** Fold the square corner to corner. Drape it with the point down your back and the two ends even in front.",
+            "**Cross and pull.** Cross the ends at the base of your neck. Bring one end up through the opening and pull the other one down.",
+            "**Close the knot.** Bring the raised end down, cross the ends again, tuck one through the loop, and tighten gently."
+          ] },
+        { h: "How to tie a scarf into a rosette", p: ["The *rosette* turns a long, slim scarf into a flower at the side of your neck. Smooth fabric such as silk works best, because it slides as you coil it. Allow a few tries for this one."],
+          list: [
+            "**Even out the ends.** Drape the scarf around the back of your neck so both ends hang the same length.",
+            "**Twist the ends together.** Start near your neck and twist the two ends into one rope. Leave the last few inches loose.",
+            "**Coil the rope.** Lift the rope to one side of your neck and wind it around its own base. Leave the center open.",
+            "**Thread the center.** Slip both ends under the neck band and out through the center of the coil. Pull it snug and fan out the tips like petals."
+          ] },
+        { h: "Which scarf knot should you choose?", p: ["Start from the scarf you have and the coat you’re wearing. If you aren’t sure, the Parisian knot is the safe choice."],
+          table: { head: ["Style", "Best scarf", "Good for", "Difficulty"], rows: [
+            ["Parisian knot", "Long, thin or medium", "Cold days, under a closed coat", "Easy"],
+            ["Once around", "Long, any thickness", "Everyday wear, open or closed coat", "Easy"],
+            ["Classic drape", "Long, any thickness", "Indoors, mild days, a blazer", "Easy"],
+            ["Shoulder toss", "Long and heavier", "A quick cover for your neck", "Easy"],
+            ["Reverse drape", "Long and soft", "A plain front, dresses and tops", "Easy"],
+            ["Overhand knot", "Long, soft, not bulky", "An open jacket", "Medium"],
+            ["Nantucket knot", "Square, about 36 in (90 cm)", "A shirt, a dress, or a plain sweater", "Medium"],
+            ["Rosette", "Slim and smooth", "Evenings and special occasions", "Medium"]
+          ] } },
+        { h: "How long should a scarf be?", p: [
+          "The Art of Manliness suggests **at least 60 inches (about 150 cm)** for a person of average height, and around **70 inches (about 180 cm)** for someone bigger. Wraps and folded knots use the most length, so a short scarf suits a drape better.",
+          "No label on the scarf? Lay it flat and measure it with a tape measure, or mark it off against something you know the size of with our [online ruler](/tools/online-ruler/)."] },
+        { h: "How to fix common scarf problems", p: ["Most scarves that look wrong need one small change."],
+          list: [
+            "The knot is too bulky: the scarf is thick or folded twice. Use a drape or the once around instead.",
+            "The scarf feels tight: slide the loop down until two fingers fit under it.",
+            "The ends come out uneven: undo the last step and pull the short end down before you tighten.",
+            "The knot slips open: silk is smooth. Tie the last cross twice, or tuck the ends in.",
+            "The scarf twists at the back: smooth it flat behind your neck before the first move."
+          ] },
+        { h: "More things to tie", p: ["Dressing up for work or a wedding? See [how to tie a tie](/guide/how-to-tie-a-tie/), with a picture and a video for each move of the four-in-hand knot. To check your look on a laptop, open the [mic and camera test](/tools/mic-camera-test/) and turn on the mirror.","Have a silk square? See [how to tie a silk scarf](/guide/how-to-tie-a-silk-scarf/) around your neck or on a purse handle. All ties, scarves, and rope knots are on the [Tying & Folding](/series/tying-and-folding/) page."] }
+      ],
+      tip: "The model shows someone facing you. For a mirror view, copy it as you see it. Left or right doesn’t matter in any of these styles, so start on the side that feels natural.",
+      faqs: [
+        { q: "What is the easiest way to tie a scarf?", a: "The classic drape is the easiest because it has no knot: hang the scarf around your neck and even out the ends. The easiest real knot is the Parisian knot, where you fold the scarf in half and pull both ends through the fold." },
+        { q: "What is the warmest way to tie a scarf?", a: "The once around and the Parisian knot both close the gap at your collar. Wear either one with the ends tucked inside a closed coat." },
+        { q: "How do you tie a square scarf around your neck?", a: "Fold it corner to corner into a triangle, drape it with the point down your back, and tie the two ends in front with a small double knot. A square of about 36 inches (90 cm) gives you enough length." },
+        { q: "How do you tie a silk scarf so it doesn’t slip?", a: "Cross the ends twice before you tighten, keep the knot small, and tuck the ends in. Pull gently, because a hard pull can leave creases in silk." },
+        { q: "How do you wear a scarf with a coat?", a: "With a closed coat, use the Parisian knot and tuck the ends inside. With an open coat, use the classic drape, the once around, or a loose overhand knot." },
+        { q: "Is it safe to wear a scarf everywhere?", a: "Take it off or tuck it in near machines, on a bike, and around playground equipment, where a loose end can catch. Small children are better off with a neck warmer that has no loose ends." },
+        { q: "Are the 3D models real scarves?", a: "No. They are a computer simulation of cloth, made to show the order of the moves. Your own scarf may fold a little differently, depending on its fabric and length." }
+      ],
+      sources: [
+        { label: "The Art of Manliness · A Man’s Guide to the Scarf" },
+        { label: "The VOU · 7 Ways to Tie a Scarf" },
+        { label: "MR PORTER · Ways to Wear a Scarf" }
+      ],
+      alt: "Three scarves on dress forms: a blue Nantucket knot, a green Parisian knot, and an orange once around"
     },
     {
       slug: "add-highlights-tiktok",

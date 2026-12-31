@@ -1,6 +1,6 @@
 # how-to-do
 
-> 62 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
+> 69 plain, step-by-step guides for iPhone, Windows, Mac, AirPods, and everyday apps. Each guide covers one task, with a quick answer, numbered steps, and common questions.
 
 Full text of every guide: https://how-to-do.one/llms-full.txt
 
@@ -86,6 +86,13 @@ Full text of every guide: https://how-to-do.one/llms-full.txt
 ## Everyday Skills
 
 - [How to Tie a Tie (Easy Four-in-Hand Knot)](https://how-to-do.one/guide/how-to-tie-a-tie/): Learn the four-in-hand, the easiest tie knot, with two short videos, a picture for every step, and fixes for the usual mistakes.
+- [How to Tie a Scarf: 8 Ways, Step by Step in 3D](https://how-to-do.one/guide/how-to-tie-a-scarf/): Learn eight ways to tie a scarf, with a picture for every step and a 3D model you can turn, slow down, and pause.
+- [How to Tie a Bowline Knot: 6 Steps in Pictures and 3D](https://how-to-do.one/guide/how-to-tie-a-bowline-knot/): Tie a bowline step by step: a loop at the end of a rope that holds its size and is easy to untie. With pictures and a 3D rope you can turn.
+- [How to Tie a Square Knot: Right Over Left, Then Left Over Right](https://how-to-do.one/guide/how-to-tie-a-square-knot/): Tie a square knot (reef knot) that lies flat, and tell it apart from a granny knot. Pictures for every step and a 3D rope you can turn.
+- [How to Tie a Clove Hitch: 5 Steps in Pictures and 3D](https://how-to-do.one/guide/how-to-tie-a-clove-hitch/): Tie a rope to a rail, post, or pole with a clove hitch. Five pictures, a 3D rope you can turn, and how to stop it slipping.
+- [How to Tie a Slip Knot: 4 Easy Steps, With Crochet Tips](https://how-to-do.one/guide/how-to-tie-a-slip-knot/): Tie a slip knot in four steps for rope, yarn, or crochet. See each move in pictures and in 3D, and learn how it differs from a noose.
+- [How to Tie a Palomar Knot: 5 Steps in Pictures and 3D](https://how-to-do.one/guide/how-to-tie-a-palomar-knot/): Tie a hook or lure to your fishing line with a Palomar knot. Five pictures, a 3D model you can turn, and tips for braid and fluorocarbon.
+- [How to Tie a Silk Scarf: Around Your Neck and on a Purse](https://how-to-do.one/guide/how-to-tie-a-silk-scarf/): Three ways to tie a square or slim silk scarf: a neat neck knot, a rosette, and a wrapped purse handle with a bow. Pictures and 3D for each.
 
 ## Display tools
 

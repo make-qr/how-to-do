@@ -1031,7 +1031,13 @@
     { slug: "apple-device-tips", name: "Apple Device Tips", blurb: "Short setups for iPhone, AirPods, Apple Watch, and Apple Pencil.", category: "iphone-ipad" },
     { slug: "tech-troubleshooting", name: "Tech Troubleshooting Basics", blurb: "The first fixes worth trying before you reinstall anything.", category: "windows-pc" },
     { slug: "account-deletion", name: "Account Deletion Guides", blurb: "Close the account itself, not only the app on this phone.", category: "apps-accounts" },
-    { slug: "subscription-cancellation", name: "Subscription Cancellation Guides", blurb: "Stop the next charge at the store that actually bills you.", category: "apps-accounts" }
+    { slug: "subscription-cancellation", name: "Subscription Cancellation Guides", blurb: "Stop the next charge at the store that actually bills you.", category: "apps-accounts" },
+    {
+      slug: "tying-and-folding",
+      name: "Tying & Folding",
+      blurb: "How to tie a tie, a scarf, and the knots worth knowing, with a picture for every step and 3D models you can turn.",
+      category: "everyday-skills"
+    }
   ];
 
   const order = [

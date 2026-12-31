@@ -320,7 +320,7 @@
             <h2>Common questions</h2>
             ${g.faqs.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join("")}
           </section>
-          ${g.sources?.length ? `<section class="block prose"><h2>Sources</h2><ul>${g.sources.map(({ label, url }) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></section>` : ""}
+          ${g.sources?.length ? `<section class="block prose"><h2>Sources</h2><ul>${g.sources.map(({ label, url }) => `<li>${url ? `<a href="${esc(url)}">${esc(label)}</a>` : esc(label)}</li>`).join("")}</ul></section>` : ""}
           ${g.official?.length ? `<section class="block prose"><h2>Official help</h2><ul>${g.official.map(([label, url]) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></section>` : ""}
           ${related.length ? `<section class="block"><h2 class="section-label start">Related guides</h2><div class="page-grid" style="margin-top:12px">${related.map(guideCard).join("")}</div></section>` : ""}
           ${follow()}
